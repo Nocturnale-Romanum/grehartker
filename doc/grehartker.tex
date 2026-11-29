@@ -1,0 +1,662 @@
+\documentclass[a4paper]{article}
+\usepackage[margin=1.5cm]{geometry}
+\usepackage{fontspec}
+\usepackage{luacode}
+\usepackage[allowdeprecated=false]{gregoriotex}
+\usepackage{longtable}
+\pagestyle{empty}
+\gresetnabcfont{grehartker}{8}
+\def\hneume{\begingroup\catcode`\~=12{}\catcode`\@=11{}\hneumebody}
+\def\hneumebody#1{%
+  \font\grefontnabc={name:grehartker} at 12pt\grefontnabc\begin{gre@style@nabc}%
+  \directlua{tex.sprint(gregoriotex.nabc_font_tables["grehartker"]["\luatexluaescapestring{#1}"] or "")}%
+  \end{gre@style@nabc}%
+  \endgroup}
+\begin{document}
+\begin{longtable}{l c p{11cm}}
+\textbf{Name} & \textbf{Glyph} & \textbf{Source}\\ \hline
+\endhead
+\texttt{bv} & \hneume{bv} & SG391 p. 68, Exaltare Domine\\
+\texttt{bvB} & \hneume{bv>} & SG390 p. 33, Iuravi dicit Dominus, montes\\
+\texttt{bvN} & \hneume{bv-} & SG390 p. 42, Sanctificamini filii\\
+\texttt{bvNsu2} & \hneume{bv-su2} & SG391 p. 113, Felix namque es\\
+\texttt{bvNsut2} & \hneume{bv-sut2} & SG390 p. 87\\
+\texttt{bvNsut3sux1} & \hneume{bv-sut3sux1} & SG391 p. 212, Auditu auris, favilla\\
+\texttt{cb} & \hneume{cb} & Carried over from gregall\\
+\texttt{ci} & \hneume{ci} & SG390 p. 140\\
+\texttt{ci1} & \hneume{ci1} & SG391 p. 67, Alleluia Christum Dominum\\
+\texttt{ciB} & \hneume{ci>} & Composed synthetically from base shapes\\
+\texttt{ciG} & \hneume{ciG} & SG391 p. 168, Isti sunt triumphatores\\
+\texttt{ciG1} & \hneume{ciG1} & SG390 p. 49\\
+\texttt{ciM} & \hneume{ciM} & Composed synthetically from base shapes\\
+\texttt{ciMN} & \hneume{ciM-} & SG390 p. 24, Super solium David, aeternum\\
+\texttt{ciN} & \hneume{ci-} & SG391 p. 130\\
+\texttt{ciNpp2} & \hneume{ci-pp2} & SG390 p. 22\\
+\texttt{ciNppt2} & \hneume{ci-ppt2} & SG391 p. 99, Strinxerunt corporis\\
+\texttt{ciS} & \hneume{ciS} & SG391 p. 179\\
+\texttt{ciS1} & \hneume{ciS1} & SG391 p. 88\\
+\texttt{cilsc3} & \hneume{cilsc3} & SG390 p. 112, Omnipotens adorande\\
+\texttt{cipp2} & \hneume{cipp2} & SG390 p. 29, Ecce radix Jesse\\
+\texttt{cl} & \hneume{cl} & SG390 p. 40, Rex omnis terrae\\
+\texttt{clB} & \hneume{cl>} & SG390 p. 80\\
+\texttt{clB1} & \hneume{cl>1} & SG390 p. 36, Adnuntiatum est, virginis\\
+\texttt{clBppt2} & \hneume{cl>ppt2} & SG390 p. 73, Omnes de Saba, annuntiantes\\
+\texttt{clEclB1} & \hneume{cl!cl>1} & Carried over from gregall\\
+\texttt{clEclS} & \hneume{cl!clS} & SG390 p. 26, Rogavi Dominum meum Jesum\\
+\texttt{clEclSsut2} & \hneume{cl!clSsut2} & Composed synthetically from base shapes\\
+\texttt{clEpi} & \hneume{cl!pi} & SG390 p. 102, Quis Deus magnus\\
+\texttt{clEpilsc1lst3} & \hneume{cl!pilsc1lst3} & Composed synthetically from base shapes\\
+\texttt{clEpilsc2} & \hneume{cl!pilsc2} & Composed synthetically from base shapes\\
+\texttt{clEpisu1} & \hneume{cl!pisu1} & Composed synthetically from base shapes\\
+\texttt{clEpisu1lst2} & \hneume{cl!pisu1lst2} & SG390 p. 30, Tu es qui venturus es, pauperes\\
+\texttt{clEpo} & \hneume{cl!po} & SG390 p. 137, Dixit Dominus Deus non est\\
+\texttt{clEpoB} & \hneume{cl!po>} & Carried over from gregall\\
+\texttt{clEpoBppt1} & \hneume{cl!po>ppt1} & Composed synthetically from base shapes\\
+\texttt{clEpoN1} & \hneume{cl!po-1} & SG390 p. 68, Centum quadraginta\\
+\texttt{clEpr} & \hneume{cl!pr} & SG391 p. 97, Quo progrederis sine filio\\
+\texttt{clM} & \hneume{clM} & SG390 p. 179, Judas mercator pessimus\\
+\texttt{clMN} & \hneume{clM-} & SG390 p. 184\\
+\texttt{clN} & \hneume{cl-} & SG390 p. 120\\
+\texttt{clN1su2} & \hneume{cl-1su2} & Composed synthetically from base shapes\\
+\texttt{clNB} & \hneume{cl->} & SG390 p. 136, Formavit igitur\\
+\texttt{clNB1} & \hneume{cl->1} & SG390 p. 50, Quem vidistis pastores, natum\\
+\texttt{clNEpi} & \hneume{cl-!pi} & Carried over from gregall\\
+\texttt{clNlst2} & \hneume{cl-lst2} & SG391 p. 103, Beatam me dicent, potens est\\
+\texttt{clS} & \hneume{clS} & SG390 p. 32\\
+\texttt{clS1} & \hneume{clS1} & SG391 p. 231, Magnificat, potentiam\\
+\texttt{clSN} & \hneume{clS-} & SG390 p. 112, Omnipotens adorande\\
+\texttt{clSN1} & \hneume{clS-1} & SG391 p. 234, Ascendens Iesus, navem\\
+\texttt{clSN2} & \hneume{clS-2} & SG391 p. 140, In civitate Domini, suavissimus\\
+\texttt{clSNsu2} & \hneume{clS-su2} & SG390 p. 16\\
+\texttt{clSsu1sut1} & \hneume{clSsu1sut1} & Composed synthetically from base shapes\\
+\texttt{clSsut2} & \hneume{clSsut2} & SG390 p. 85, Quam magna multitudo\\
+\texttt{clSsuu1su2} & \hneume{clSsuu1su2} & SG391 p. 196, Credo quod Redemptor, surrecturus\\
+\texttt{cllsc3} & \hneume{cllsc3} & SG390 p. 75, Videntes stellam Magi\\
+\texttt{cllsl2lsc3} & \hneume{cllsl2lsc3} & SG390 p. 26, Lucia Virgo\\
+\texttt{cllss2lsc3} & \hneume{cllss2lsc3} & SG390 p. 118, Postquam impleti sunt\\
+\texttt{cllst2} & \hneume{cllst2} & SG390 p. 63, Iste est Joannes\\
+\texttt{ds} & \hneume{ds} & SG390 p. 65, Effuderunt sanguinem sanctorum\\
+\texttt{dsB} & \hneume{ds>} & Composed synthetically from base shapes\\
+\texttt{dsN} & \hneume{ds-} & SG391 p. 189, Dilexisti justitiam\\
+\texttt{dslsx6} & \hneume{dslsx6} & Composed synthetically from base shapes\\
+\texttt{gr} & \hneume{gr} & SG391 p. 208\\
+\texttt{grN} & \hneume{gr-} & SG391 p. 219, Tua est potentia\\
+\texttt{grNlsc6} & \hneume{gr-lsc6} & SG391 p. 76, Spiritus Domini, replevit\\
+\texttt{lsal} & \hneume{lsal} & SG390 p. 28, Suscipe verbum\\
+\texttt{lsam} & \hneume{lsam} & \\
+\texttt{lsb} & \hneume{lsb} & SG391 p. 159, Dedisti Domine habitaculum\\
+\texttt{lsc} & \hneume{lsc} & SG390 p. 29, Descendet Dnus\\
+\texttt{lscm} & \hneume{lscm} & SG391 p. 113, Felix es sacra Virgo\\
+\texttt{lsco} & \hneume{lsco} & SG391 p. 29, O vos omnes\\
+\texttt{lscw} & \hneume{lscw} & SG391 p. 58, Filiae Jerusalem venite\\
+\texttt{lsd} & \hneume{lsd} & Carried over from gregall\\
+\texttt{lse} & \hneume{lse} & SG391 p. 81, Descendit Angelus Domini ad Zachariam\\
+\texttt{lseq} & \hneume{lseq} & \\
+\texttt{lsew} & \hneume{lsew} & SG390 p. 102, Benedicat nos Deus\\
+\texttt{lsfid} & \hneume{lsfid} & \\
+\texttt{lsfr} & \hneume{lsfr} & Carried over from gregall\\
+\texttt{lsg} & \hneume{lsg} & Carried over from gregall\\
+\texttt{lsi} & \hneume{lsi} & SG391 p. 28, Jerusalem luge\\
+\texttt{lsim} & \hneume{lsim} & SG390 p. 112, Omnipotens adorande\\
+\texttt{lsiv} & \hneume{lsiv} & Carried over from gregall\\
+\texttt{lsk} & \hneume{lsk} & Carried over from gregall\\
+\texttt{lsl} & \hneume{lsl} & SG391 p. 59, Filiae Jerusalem venite\\
+\texttt{lslb} & \hneume{lslb} & Composed synthetically from base shapes\\
+\texttt{lslc} & \hneume{lslc} & SG390 p. 83, Deus qui sedes\\
+\texttt{lslen} & \hneume{lslen} & \\
+\texttt{lslm} & \hneume{lslm} & SG390 p. 89, Domine exaudi orationem\\
+\texttt{lslp} & \hneume{lslp} & SG391 p. 104, Beata es Virgo Maria Dei Genitrix\\
+\texttt{lslt} & \hneume{lslt} & Composed synthetically from base shapes\\
+\texttt{lsm} & \hneume{lsm} & SG390 p. 16, Missus est Gabriel\\
+\texttt{lsmoll} & \hneume{lsmoll} & \\
+\texttt{lsp} & \hneume{lsp} & SG391 p. 155, Fiat Domine cor meum et corpus\\
+\texttt{lspar} & \hneume{lspar} & \\
+\texttt{lspfec} & \hneume{lspfec} & \\
+\texttt{lspm} & \hneume{lspm} & Composed synthetically from base shapes\\
+\texttt{lspulcre} & \hneume{lspulcre} & \\
+\texttt{lss} & \hneume{lss} & SG391 p. 173, Tradiderunt corpora sua\\
+\texttt{lssb} & \hneume{lssb} & Composed synthetically from base shapes\\
+\texttt{lssc} & \hneume{lssc} & SG390 p. 138, Ubi est Abel\\
+\texttt{lssimil} & \hneume{lssimil} & \\
+\texttt{lssimul} & \hneume{lssimul} & \\
+\texttt{lssm} & \hneume{lssm} & SG390 p. 32, Non auferetur sceptrum\\
+\texttt{lsst} & \hneume{lsst} & Composed synthetically from base shapes\\
+\texttt{lssta} & \hneume{lssta} & SG391 p. 183, Domine iste Sanctus habitabit\\
+\texttt{lst} & \hneume{lst} & SG390 p. 49, Ecce Agnus Dei\\
+\texttt{lstb} & \hneume{lstb} & Composed synthetically from base shapes\\
+\texttt{lstm} & \hneume{lstm} & SG391 p. 23, Omnes amici mei dereliquerunt\\
+\texttt{lstw} & \hneume{lstw} & SG390 p. 113, Ipsi sum desponsata\\
+\texttt{lsv} & \hneume{lsv} & Carried over from gregall\\
+\texttt{lsvol} & \hneume{lsvol} & \\
+\texttt{lsx} & \hneume{lsx} & SG390 p. 150, Si Dominus Deus\\
+\texttt{ni} & \hneume{ni} & \\
+\texttt{ob} & \hneume{ob} & Carried over from gregall\\
+\texttt{or} & \hneume{or} & SG390 p. 112, Stans a dextris, candidior\\
+\texttt{orB} & \hneume{or>} & SG391 p. 205, Gyrum caeli\\
+\texttt{pe} & \hneume{pe} & SG390 p. 120\\
+\texttt{peB} & \hneume{pe>} & SG391 p. 84\\
+\texttt{peB1} & \hneume{pe>1} & SG390 p. 69, Isti sunt qui venerunt\\
+\texttt{peB2} & \hneume{pe>2} & SG391 p. 197, Heu mihi Domine\\
+\texttt{peEvi} & \hneume{pe!vi} & Composed synthetically from base shapes\\
+\texttt{peG} & \hneume{peG} & SG391 p. 91, Qui operatus est Petro\\
+\texttt{peN} & \hneume{pe-} & SG390 p. 87\\
+\texttt{peN1} & \hneume{pe-1} & SG390 p. 86\\
+\texttt{peN1su1sut1} & \hneume{pe-1su1sut1} & SG391 p. 88\\
+\texttt{peN1su1sut2} & \hneume{pe-1su1sut2} & SG391 p. 119, Stetit Angelus super aram\\
+\texttt{peN1su1suu1} & \hneume{pe-1su1suu1} & SG391 p. 111, Hodie nata est beata\\
+\texttt{peN1su1suu2} & \hneume{pe-1su1suu2} & SG391 p. 111, Gloriosae virginis Mariae, vidente\\
+\texttt{peN1su1suw1} & \hneume{pe-1su1suw1} & SG391 p. 156, Virgo gloriosa semper Evangelium\\
+\texttt{peN1su2} & \hneume{pe-1su2} & SG390 p. 60\\
+\texttt{peN1sut1suw1} & \hneume{pe-1sut1suw1} & SG391 p. 25, Iesum tradidit impius, videret\\
+\texttt{peN1sut1sux1} & \hneume{pe-1sut1sux1} & SG390 p. 74, Tria sunt munera\\
+\texttt{peN1sut2} & \hneume{pe-1sut2} & SG390 p. 123, Agatha laetissime\\
+\texttt{peN1sut3} & \hneume{pe-1sut3} & SG390 p. 149, Ecce odor\\
+\texttt{peN1suu1su2} & \hneume{pe-1suu1su2} & SG390 p. 103, Spes nostra\\
+\texttt{peN1suw2} & \hneume{pe-1suw2} & Composed synthetically from base shapes\\
+\texttt{peNB} & \hneume{pe->} & SG390 p. 48, Beata viscera Mariae Virginis\\
+\texttt{peNB1} & \hneume{pe->1} & SG390 p. 35, Germinaverunt campi, Germinaverunt\\
+\texttt{peNsu1sut1} & \hneume{pe-su1sut1} & SG391 p. 157, Domine Jesu Christe pastor\\
+\texttt{peNsu2} & \hneume{pe-su2} & SG390 p. 49, Verbum caro factum est\\
+\texttt{peNsu2suy1} & \hneume{pe-su2suy1} & Composed synthetically from base shapes\\
+\texttt{peNsu3sut1} & \hneume{pe-su3sut1} & Composed synthetically from base shapes\\
+\texttt{peNsu4} & \hneume{pe-su4} & Composed synthetically from base shapes\\
+\texttt{peS} & \hneume{peS} & SG390 p. 40, Rex omnis terrae\\
+\texttt{peSppt2} & \hneume{peSppt2} & SG390 p. 88, Gaudebunt labia mea\\
+\texttt{peSppt2sut5} & \hneume{peSppt2sut5} & SG391 p. 207, Audi fili mi, multiplicentur\\
+\texttt{peSsu1sux1} & \hneume{peSsu1sux1} & Composed synthetically from base shapes\\
+\texttt{peSsu2} & \hneume{peSsu2} & SG391 p. 253\\
+\texttt{peSsut1su2} & \hneume{peSsut1su2} & Composed synthetically from base shapes\\
+\texttt{peSsut1suy1} & \hneume{peSsut1suy1} & SG391 p. 122, Numquid scis, erit\\
+\texttt{peSsut2} & \hneume{peSsut2} & SG390 p. 21, Jerusalem cito\\
+\texttt{peSsut3} & \hneume{peSsut3} & SG391 p. 157, Beata Caecilia dixit Tiburtio\\
+\texttt{peSsut5} & \hneume{peSsut5} & Composed synthetically from base shapes\\
+\texttt{pesu1sut1} & \hneume{pesu1sut1} & SG391 p. 157, Caecilia me misit ad vos\\
+\texttt{pesu1sut2} & \hneume{pesu1sut2} & Composed synthetically from base shapes\\
+\texttt{pesu1sut3} & \hneume{pesu1sut3} & SG390 p. 50, Confirmatum est cor\\
+\texttt{pesu1suu1} & \hneume{pesu1suu1} & SG390 p. 22, Jerusalem plantabis\\
+\texttt{pesu1suw1} & \hneume{pesu1suw1} & Composed synthetically from base shapes\\
+\texttt{pesu1sux1} & \hneume{pesu1sux1} & SG390 p. 104, Benedicamus Patrem et Filium\\
+\texttt{pesu2} & \hneume{pesu2} & SG391 p. 213, Peto Domine\\
+\texttt{pesu2lsc2} & \hneume{pesu2lsc2} & SG390 p. 17, Ecce virgo\\
+\texttt{pesu2sut1} & \hneume{pesu2sut1} & SG391 p. 55, Veniens a Libano\\
+\texttt{pesu2suv1} & \hneume{pesu2suv1} & Composed synthetically from base shapes\\
+\texttt{pesu3} & \hneume{pesu3} & SG390 p. 88\\
+\texttt{pesut2} & \hneume{pesut2} & SG390 p. 68, Centum quadraginta\\
+\texttt{pesuv1su1sut1} & \hneume{pesuv1su1sut1} & Composed synthetically from base shapes\\
+\texttt{pf} & \hneume{pf} & SG391 p. 120, In conspectu Gentium\\
+\texttt{pf1lsc2} & \hneume{pf1lsc2} & SG390 p. 61, In illo die suscipiam\\
+\texttt{pfB} & \hneume{pf>} & SG390 p. 84, Diligam te Domine virtus\\
+\texttt{pfEclMN} & \hneume{pf!clM-} & Carried over from gregall\\
+\texttt{pfEclMNppt1} & \hneume{pf!clM-ppt1} & Composed synthetically from base shapes\\
+\texttt{pfEclN} & \hneume{pf!cl-} & Carried over from gregall\\
+\texttt{pfEpi} & \hneume{pf!pi} & SG390 p. 165, Qui custodiebant\\
+\texttt{pfEpr} & \hneume{pf!pr} & Carried over from gregall\\
+\texttt{pfM} & \hneume{pfM} & Carried over from gregall\\
+\texttt{pfMsut1} & \hneume{pfMsut1} & \\
+\texttt{pfN} & \hneume{pf-} & SG391 p. 70, Ite in orbem universum\\
+\texttt{pfS} & \hneume{pfS} & SG390 p. 88, Gaudebunt labia mea\\
+\texttt{pflsc2} & \hneume{pflsc2} & SG390 p. 119\\
+\texttt{pflst2} & \hneume{pflst2} & SG390 p. 49, Ecce Agnus Dei, peccata\\
+\texttt{pi} & \hneume{pi} & SG391 p. 42, De ore prudentis\\
+\texttt{piB} & \hneume{pi>} & SG390 p. 35, Rorate\\
+\texttt{piM1} & \hneume{piM1} & Composed synthetically from base shapes\\
+\texttt{piM1sut1} & \hneume{piM1sut1} & SG390 p. 104, Benedicamus Patrem et Filium\\
+\texttt{pilsc2} & \hneume{pilsc2} & SG390 p. 102\\
+\texttt{pilst2} & \hneume{pilst2} & SG390 p. 160, Ecce mitto Angelum meum\\
+\texttt{pisu1} & \hneume{pisu1} & SG390 p. 119, Beata es Maria\\
+\texttt{pisut1} & \hneume{pisut1} & Composed synthetically from base shapes\\
+\texttt{pisux1} & \hneume{pisux1} & SG391 p. 220, In hymnis\\
+\texttt{po} & \hneume{po} & SG390 p. 171, Dominus mecum\\
+\texttt{poB} & \hneume{po>} & SG390 p. 155, Dixit Ruben\\
+\texttt{poG} & \hneume{poG} & Composed synthetically from base shapes\\
+\texttt{poGN} & \hneume{poG-} & SG390 p. 58, Intuens in caelum\\
+\texttt{poN} & \hneume{po-} & Carried over from gregall\\
+\texttt{poN1} & \hneume{po-1} & SG390 p. 33, Intuemini quantus\\
+\texttt{poN1pp2su1sux1} & \hneume{po-1pp2su1sux1} & SG391 p. 129, Domine Iesu Christe, desiderium\\
+\texttt{poN1su1sux1} & \hneume{po-1su1sux1} & Composed synthetically from base shapes\\
+\texttt{poN1su2} & \hneume{po-1su2} & SG390 p. 173, Viri impii dixerunt\\
+\texttt{poT} & \hneume{po~} & SG391 p. 81, Priusquam te formarem\\
+\texttt{polsc2} & \hneume{polsc2} & SG390 p. 48, Congratulamini...parvula\\
+\texttt{popp2} & \hneume{popp2} & SG390 p. 172, Deus Israel\\
+\texttt{posu1sut1} & \hneume{posu1sut1} & SG390 p. 85, Benedicam Dominum in omni\\
+\texttt{posu1suu1} & \hneume{posu1suu1} & SG391 p. 201\\
+\texttt{posu2} & \hneume{posu2} & SG390 p. 50, Nesciens mater\\
+\texttt{pp1} & \hneume{pp1} & Composed synthetically from base shapes\\
+\texttt{pp2} & \hneume{pp2} & Composed synthetically from base shapes\\
+\texttt{pp3} & \hneume{pp3} & Composed synthetically from base shapes\\
+\texttt{pp4} & \hneume{pp4} & Composed synthetically from base shapes\\
+\texttt{ppt1} & \hneume{ppt1} & Composed synthetically from base shapes\\
+\texttt{ppt2} & \hneume{ppt2} & Composed synthetically from base shapes\\
+\texttt{ppt3} & \hneume{ppt3} & Composed synthetically from base shapes\\
+\texttt{ppt4} & \hneume{ppt4} & Composed synthetically from base shapes\\
+\texttt{ppt5} & \hneume{ppt5} & Composed synthetically from base shapes\\
+\texttt{ppu2} & \hneume{ppu2} & Composed synthetically from base shapes\\
+\texttt{ppu3} & \hneume{ppu3} & Composed synthetically from base shapes\\
+\texttt{ppu4} & \hneume{ppu4} & Composed synthetically from base shapes\\
+\texttt{ppu5} & \hneume{ppu5} & Composed synthetically from base shapes\\
+\texttt{pq} & \hneume{pq} & SG390 p. 172, Synagoga populorum, magnifique pes quassus\\
+\texttt{pqB} & \hneume{pq>} & SG391 p. 42, De ore prudentis\\
+\texttt{pqEcl} & \hneume{pq!cl} & Carried over from gregall\\
+\texttt{pqEclB} & \hneume{pq!cl>} & Carried over from gregall\\
+\texttt{pqEclN} & \hneume{pq!cl-} & SG390 p. 154, Tollite hinc\\
+\texttt{pqN} & \hneume{pq-} & SG391 p. 157, Beata Caecilia dixit Tiburtio\\
+\texttt{pqNsu2} & \hneume{pq-su2} & Composed synthetically from base shapes\\
+\texttt{pqS} & \hneume{pqS} & SG391 p. 35\\
+\texttt{pqSB} & \hneume{pqS>} & SG391 p. 231, Magnificat, potentiam\\
+\texttt{pqSN} & \hneume{pqS-} & SG391 p. 217, Conforta me, os\\
+\texttt{pqlsfr1} & \hneume{pqlsfr1} & \\
+\texttt{pr} & \hneume{pr} & SG390 p. 22, Ecce Dominus veniet\\
+\texttt{prB} & \hneume{pr>} & SG390 p. 180, Una hora non potuistis, Judam non videtis\\
+\texttt{prM} & \hneume{prM} & SG390 p. 48, Verbum caro factum est\\
+\texttt{prN} & \hneume{pr-} & SG391 p. 205, Emitte Domine sapientiam\\
+\texttt{prNlsc3} & \hneume{pr-lsc3} & Composed synthetically from base shapes\\
+\texttt{prlsc2} & \hneume{prlsc2} & SG390 p. 112, Amo Christum\\
+\texttt{prlst2} & \hneume{prlst2} & SG390 p. 35, Rorate\\
+\texttt{pt} & \hneume{pt} & SG390 p. 104\\
+\texttt{pu} & \hneume{pu} & SG391 p. 180\\
+\texttt{qi} & \hneume{qi} & SG391 p. 222, Aspice Domine de sede\\
+\texttt{qiB} & \hneume{qi>} & SG390 p. 32, Nascetur nobis parvulus\\
+\texttt{qiBppt1} & \hneume{qi>ppt1} & SG391 p. 75, Repleti sunt omnes\\
+\texttt{qiEcl} & \hneume{qi!cl} & SG390 p. 57, Lapidabant Stephanum\\
+\texttt{qiEclB} & \hneume{qi!cl>} & SG391 p. 70, Ponit nubem\\
+\texttt{qiEclEpi} & \hneume{qi!cl!pi} & SG391 p. 206, Ne derelinquas me\\
+\texttt{qiEclN} & \hneume{qi!cl-} & SG391 p. 69, Ascendens in altum\\
+\texttt{qiEclNB} & \hneume{qi!cl->} & SG391 p. 65, O crux splendidor, sanctior\\
+\texttt{qiEclppt1} & \hneume{qi!clppt1} & Composed synthetically from base shapes\\
+\texttt{qiEpo} & \hneume{qi!po} & SG390 p. 29, Docebit nos Dnus\\
+\texttt{qiEpoB} & \hneume{qi!po>} & SG391 p. 53, Audivi vocem in caelo tamquam\\
+\texttt{qiEpoN1} & \hneume{qi!po-1} & SG390 p. 150, Si Dominus Deus\\
+\texttt{qiEpoppt1} & \hneume{qi!poppt1} & SG390 p. 34, Clama in fortitudine\\
+\texttt{qiEvs} & \hneume{qi!vs} & SG390 p. 57, Impii super justum\\
+\texttt{qiEvsppt1} & \hneume{qi!vsppt1} & Composed synthetically from base shapes\\
+\texttt{qiEvsppt1su1sut2} & \hneume{qi!vsppt1su1sut2} & SG391 p. 198, Libera me Domine de viis, viderent\\
+\texttt{qiEvsppt1su2} & \hneume{qi!vsppt1su2} & SG390 p. 74, Illuminare, illuminare, Domini\\
+\texttt{qiEvssu1sut2} & \hneume{qi!vssu1sut2} & Composed synthetically from base shapes\\
+\texttt{qiEvssu2} & \hneume{qi!vssu2} & Composed synthetically from base shapes\\
+\texttt{qiEvssut2} & \hneume{qi!vssut2} & Composed synthetically from base shapes\\
+\texttt{qiN} & \hneume{qi-} & SG391 p. 97, Puer meus noli timere qui\\
+\texttt{qiNppt1su1sut2} & \hneume{qi-ppt1su1sut2} & SG391 p. 75, Repleti sunt omnes, magnalia\\
+\texttt{qiNppt1su2} & \hneume{qi-ppt1su2} & SG391 p. 163, Expandi manus meas\\
+\texttt{qiNppt1suu1su1sut2} & \hneume{qi-ppt1suu1su1sut2} & SG391 p. 198, Libera me Domine de viis, visitasti\\
+\texttt{qiNsu1sut2} & \hneume{qi-su1sut2} & SG391 p. 54, Plateae tuae Jerusalem\\
+\texttt{qiNsu1sux1} & \hneume{qi-su1sux1} & SG390 p. 111, Diem festum... Agnes\\
+\texttt{qiNsu2} & \hneume{qi-su2} & SG390 p. 42, Sanctificamini filii\\
+\texttt{qiNsut2} & \hneume{qi-sut2} & SG391 p. 203, Praeparate corda vestra\\
+\texttt{qiNsut3} & \hneume{qi-sut3} & SG391 p. 80, Fuit homo missus a Deo cui nomen\\
+\texttt{qiNsuu1su1sut2} & \hneume{qi-suu1su1sut2} & Composed synthetically from base shapes\\
+\texttt{qippt1} & \hneume{qippt1} & SG391 p. 111, Gloriosae... Maternitatem\\
+\texttt{qippt1su2sut1} & \hneume{qippt1su2sut1} & SG391 p. 80\\
+\texttt{qippt1sut3} & \hneume{qippt1sut3} & SG391 p. 157\\
+\texttt{qippt2sut2} & \hneume{qippt2sut2} & SG391 p. 103, Beatam me dicent, generationes\\
+\texttt{qisu2} & \hneume{qisu2} & SG391 p. 197, Peccantem me quotidie\\
+\texttt{qisu2sut1} & \hneume{qisu2sut1} & SG391 p. 80\\
+\texttt{qisut1sux1} & \hneume{qisut1sux1} & SG391 p. 69, Non conturbetur cor vestrum\\
+\texttt{qisut2} & \hneume{qisut2} & SG391 p. 84, Haec est vera fraternitas\\
+\texttt{qisut3} & \hneume{qisut3} & SG391 p. 86\\
+\texttt{ql} & \hneume{ql} & SG390 p. 58, Stephanus servus\\
+\texttt{qlB} & \hneume{ql>} & SG390 p. 45, Hodie nobis caelorum Rex\\
+\texttt{qlBppt1} & \hneume{ql>ppt1} & SG391 p. 55, Veniens a Libano\\
+\texttt{qlEcl} & \hneume{ql!cl} & SG391 p. 53, Dignus es Domine\\
+\texttt{qlEclB} & \hneume{ql!cl>} & SG390 p. 85, Benedicam Dominum in omni\\
+\texttt{qlEclB1} & \hneume{ql!cl>1} & SG391 p. 217, Domine rex, nomen\\
+\texttt{qlEclBppt1} & \hneume{ql!cl>ppt1} & SG390 p. 73, Omnes de Saba, aurum\\
+\texttt{qlEclEclB} & \hneume{ql!cl!cl>} & SG391 p. 196, Domine quando veneris\\
+\texttt{qlEclEclBppt1} & \hneume{ql!cl!cl>ppt1} & Composed synthetically from base shapes\\
+\texttt{qlEclEpi} & \hneume{ql!cl!pi} & Carried over from gregall\\
+\texttt{qlEclEpippt1} & \hneume{ql!cl!pippt1} & Composed synthetically from base shapes\\
+\texttt{qlEclM} & \hneume{ql!clM} & Carried over from gregall\\
+\texttt{qlEclMppt1} & \hneume{ql!clMppt1} & Composed synthetically from base shapes\\
+\texttt{qlEclN} & \hneume{ql!cl-} & SG390 p. 44, Elevamini\\
+\texttt{qlEclNB} & \hneume{ql!cl->} & Carried over from gregall\\
+\texttt{qlEclNBppt1} & \hneume{ql!cl->ppt1} & Composed synthetically from base shapes\\
+\texttt{qlEclNppt1} & \hneume{ql!cl-ppt1} & Composed synthetically from base shapes\\
+\texttt{qlEclNppt2} & \hneume{ql!cl-ppt2} & SG390 p. 16, Missus est Gabriel\\
+\texttt{qlEclS} & \hneume{ql!clS} & Carried over from gregall\\
+\texttt{qlEclS1} & \hneume{ql!clS1} & SG391 p. 224, Genti peccatrici\\
+\texttt{qlEclSN2} & \hneume{ql!clS-2} & Carried over from gregall\\
+\texttt{qlEclSN2ppt1} & \hneume{ql!clS-2ppt1} & Composed synthetically from base shapes\\
+\texttt{qlEclSN2ppt1sut1} & \hneume{ql!clS-2ppt1sut1} & Composed synthetically from base shapes\\
+\texttt{qlEclSN2sut1} & \hneume{ql!clS-2sut1} & Composed synthetically from base shapes\\
+\texttt{qlEclSppt1} & \hneume{ql!clSppt1} & SG391 p. 45, Redemptor noster, qui\\
+\texttt{qlEclppt1} & \hneume{ql!clppt1} & Composed synthetically from base shapes\\
+\texttt{qlEclppt2} & \hneume{ql!clppt2} & SG391 p. 56, Narrabo nomen tuum\\
+\texttt{qlEpf} & \hneume{ql!pf} & Carried over from gregall\\
+\texttt{qlEpfN} & \hneume{ql!pf-} & \\
+\texttt{qlEpo} & \hneume{ql!po} & SG391 p. 210, Paucitas dierum meorum\\
+\texttt{qlEpoB} & \hneume{ql!po>} & SG390 p. 58, Intuens in caelum\\
+\texttt{qlEpoBppt1} & \hneume{ql!po>ppt1} & SG391 p. 58, Beatus vir qui metuit Dominum\\
+\texttt{qlEpoN1} & \hneume{ql!po-1} & SG390 p. 66, Cantabant sancti\\
+\texttt{qlEpoN1ppt1} & \hneume{ql!po-1ppt1} & Composed synthetically from base shapes\\
+\texttt{qlEpoT} & \hneume{ql!po~} & SG391 p. 42, Isti sunt agni novelli\\
+\texttt{qlEpoTppt1} & \hneume{ql!po~ppt1} & SG390 p. 179, Liberavit Dominus, pauperem\\
+\texttt{qlEpoppt1} & \hneume{ql!poppt1} & Composed synthetically from base shapes\\
+\texttt{qlEvs} & \hneume{ql!vs} & SG390 p. 123, Agatha laetissime\\
+\texttt{qlEvsppt1} & \hneume{ql!vsppt1} & Composed synthetically from base shapes\\
+\texttt{qlEvsppt1su2} & \hneume{ql!vsppt1su2} & SG390 p. 73, Omnes de Saba, Domino\\
+\texttt{qlEvsppt1sut2} & \hneume{ql!vsppt1sut2} & SG390 p. 73, Stella ista, gaudio\\
+\texttt{qlEvssu2} & \hneume{ql!vssu2} & Composed synthetically from base shapes\\
+\texttt{qlEvssu3} & \hneume{ql!vssu3} & SG391 p. 249, Venite exsultemus, ei\\
+\texttt{qlEvssut2} & \hneume{ql!vssut2} & Composed synthetically from base shapes\\
+\texttt{qlN} & \hneume{ql-} & SG390 p. 42, Constantes estote\\
+\texttt{qlNB} & \hneume{ql->} & SG390 p. 43, Orietur sicut sol, Salvator\\
+\texttt{qlNppt1} & \hneume{ql-ppt1} & SG390 p. 104, Benedicamus Patrem et Filium\\
+\texttt{qlNppt1su1sut1} & \hneume{ql-ppt1su1sut1} & SG391 p. 161\\
+\texttt{qlNppt1su1sut2} & \hneume{ql-ppt1su1sut2} & SG390 p. 48, Sine tactu pudoris\\
+\texttt{qlNppt1su1suu1} & \hneume{ql-ppt1su1suu1} & SG391 p. 111, Hodie nata est, David\\
+\texttt{qlNppt1su1sux1} & \hneume{ql-ppt1su1sux1} & SG391 p. 184, Amavit eum Dominus\\
+\texttt{qlNppt1su2} & \hneume{ql-ppt1su2} & SG390 p. 154, Memento mei\\
+\texttt{qlNppt1su3} & \hneume{ql-ppt1su3} & SG391 p. 82, Inuebant patri ejus\\
+\texttt{qlNppt1sut2su1} & \hneume{ql-ppt1sut2su1} & SG391 p. 221, Exaudiat Dominus, faciat\\
+\texttt{qlNppt1sut2suu1} & \hneume{ql-ppt1sut2suu1} & SG390 p. 16, Missus est Gabriel, altissimi\\
+\texttt{qlNppt1suu2} & \hneume{ql-ppt1suu2} & SG390 p. 72, Hodie in Iordane, Hic\\
+\texttt{qlNppt2} & \hneume{ql-ppt2} & SG390 p. 75, In columbae specie\\
+\texttt{qlNppt2su1suv1su2} & \hneume{ql-ppt2su1suv1su2} & SG391 p. 112, Nativitas gloriosae, illustrat\\
+\texttt{qlNppt2su2} & \hneume{ql-ppt2su2} & SG390 p. 32, Me oportet minui\\
+\texttt{qlNppt2sut2} & \hneume{ql-ppt2sut2} & SG391 p. 23, Vinea mea\\
+\texttt{qlNsu1sut1} & \hneume{ql-su1sut1} & SG391 p. 113, Felix namque, iustitiae\\
+\texttt{qlNsu1sut2} & \hneume{ql-su1sut2} & SG391 p. 56, Viderunt te aquae Deus\\
+\texttt{qlNsu1suu1} & \hneume{ql-su1suu1} & SG391 p. 164, O Bona Crux\\
+\texttt{qlNsu1suu2} & \hneume{ql-su1suu2} & SG390 p. 34, Festina ne tardaveris, facinora\\
+\texttt{qlNsu1suv1su2} & \hneume{ql-su1suv1su2} & Composed synthetically from base shapes\\
+\texttt{qlNsu1sux1} & \hneume{ql-su1sux1} & SG390 p. 139, Quadraginta dies et noctes\\
+\texttt{qlNsu2} & \hneume{ql-su2} & SG390 p. 166, In proximo est\\
+\texttt{qlNsu3} & \hneume{ql-su3} & SG391 p. 218, Spem in alium\\
+\texttt{qlNsut1sux1} & \hneume{ql-sut1sux1} & SG390 p. 72, Hodie in Iordane, complacui\\
+\texttt{qlNsut2} & \hneume{ql-sut2} & SG390 p. 72, Stella ista, cedebat\\
+\texttt{qlNsut2suu1} & \hneume{ql-sut2suu1} & Composed synthetically from base shapes\\
+\texttt{qlNsut3} & \hneume{ql-sut3} & Composed synthetically from base shapes\\
+\texttt{qlNsuu2} & \hneume{ql-suu2} & SG390 p. 89, Domine exaudi orationem\\
+\texttt{qlppt1} & \hneume{qlppt1} & SG390 p. 48, Congratulamini...parvula\\
+\texttt{qlppt1su2} & \hneume{qlppt1su2} & Composed synthetically from base shapes\\
+\texttt{qlppt1sut3} & \hneume{qlppt1sut3} & SG391 p. 201, Dominus qui eripuit me\\
+\texttt{qlppt2} & \hneume{qlppt2} & SG391 p. 157, Beata Caecilia dixit Tiburtio\\
+\texttt{qlppt2sut2} & \hneume{qlppt2sut2} & SG391 p. 88, Tu es pastor ovium\\
+\texttt{qlsu2} & \hneume{qlsu2} & SG391 p. 156, Virgo gloriosa semper Evangelium\\
+\texttt{qlsut2} & \hneume{qlsut2} & SG391 p. 88, Tu es pastor ovium\\
+\texttt{qlsut3} & \hneume{qlsut3} & SG391 p. 167, Tollite jugum meum super vos\\
+\texttt{sa} & \hneume{sa} & SG390 p. 29, Descendet Dnus\\
+\texttt{sa1} & \hneume{sa1} & SG390 p. 32, Nascetur nobis parvulus\\
+\texttt{sa1EclB} & \hneume{sa1!cl>} & Composed synthetically from base shapes\\
+\texttt{sa1EclNB} & \hneume{sa1!cl->} & SG390 p. 32, Nascetur nobis, eius\\
+\texttt{saB} & \hneume{sa>} & SG390 p. 180, Una hora non potuistis\\
+\texttt{saB2} & \hneume{sa>2} & SG390 p. 73, Stella ista, viderunt\\
+\texttt{saEcl} & \hneume{sa!cl} & Composed synthetically from base shapes\\
+\texttt{saEclB} & \hneume{sa!cl>} & Composed synthetically from base shapes\\
+\texttt{saEclN} & \hneume{sa!cl-} & Composed synthetically from base shapes\\
+\texttt{saEclS1} & \hneume{sa!clS1} & Composed synthetically from base shapes\\
+\texttt{saEclS1lsc2} & \hneume{sa!clS1lsc2} & Composed synthetically from base shapes\\
+\texttt{saEclSN1} & \hneume{sa!clS-1} & Composed synthetically from base shapes\\
+\texttt{saG} & \hneume{saG} & SG390 p. 18, Ecce dies veniunt\\
+\texttt{saM} & \hneume{saM} & SG390 p. 16, Ave Maria, venient\\
+\texttt{saM1} & \hneume{saM1} & SG390 p. 23, Egredietur Dominus de Samaria, homo\\
+\texttt{saM2} & \hneume{saM2} & SG390 p. 112, Omnipotens adorande\\
+\texttt{saM3} & \hneume{saM3} & Composed synthetically from base shapes\\
+\texttt{saM4} & \hneume{saM4} & SG390 p. 150, Erit mihi Dominus\\
+\texttt{saM5} & \hneume{saM5} & SG391 p. 198, Libera me Domine de morte\\
+\texttt{saM5ppt1} & \hneume{saM5ppt1} & SG391 p. 198, Libera me Domine de morte, de\\
+\texttt{saM6} & \hneume{saM6} & SG390 p. 153, Vado ad patrem, dicam\\
+\texttt{saM7} & \hneume{saM7} & SG391 p. 38, Maria Magdalene et altera Maria, alleluia\\
+\texttt{saM8} & \hneume{saM8} & SG391 p. 119, Stetit Angelus super aram\\
+\texttt{saMN1} & \hneume{saM-1} & SG391 p. 103, Quae est ista quae processit, Jerusalem\\
+\texttt{saMN4} & \hneume{saM-4} & Composed synthetically from base shapes\\
+\texttt{saN} & \hneume{sa-} & SG390 p. 103, Spes nostra\\
+\texttt{saN1} & \hneume{sa-1} & SG391 p. 190, Specie tua\\
+\texttt{saNB1} & \hneume{sa->1} & SG390 p. 77, Ab Oriente, magi\\
+\texttt{saNlsfr1} & \hneume{sa-lsfr1} & \\
+\texttt{saNsu1sut1} & \hneume{sa-su1sut1} & SG391 p. 103, Sicut cedrus exaltata, electa\\
+\texttt{saNsu2sut1} & \hneume{sa-su2sut1} & Composed synthetically from base shapes\\
+\texttt{salsfr1} & \hneume{salsfr1} & \\
+\texttt{sapp1} & \hneume{sapp1} & SG390 p. 72, Christus apparuit nobis\\
+\texttt{sc} & \hneume{sc} & SG391 p. 107, Joannes Baptista arguebat\\
+\texttt{sc1} & \hneume{sc1} & Composed synthetically from base shapes\\
+\texttt{scB} & \hneume{sc>} & SG391 p. 198, Libera me Domine de morte\\
+\texttt{scG} & \hneume{scG} & SG390 p. 179, Iudas mercator, Iudas\\
+\texttt{scG1} & \hneume{scG1} & SG390 p. 69, Isti sunt qui venerunt\\
+\texttt{scGN1} & \hneume{scG-1} & SG390 p. 66, Cantabant sancti\\
+\texttt{scM1} & \hneume{scM1} & SG390 p. 35\\
+\texttt{scM2} & \hneume{scM2} & SG391 p. 157, Beata Caecilia dixit Tiburtio\\
+\texttt{scN} & \hneume{sc-} & Composed synthetically from base shapes\\
+\texttt{scS} & \hneume{scS} & SG390 p. 102, Benedictus Dominus Deus Israel\\
+\texttt{sf} & \hneume{sf} & Composed synthetically from base shapes\\
+\texttt{sfM} & \hneume{sfM} & Composed synthetically from base shapes\\
+\texttt{sfN} & \hneume{sf-} & Composed synthetically from base shapes\\
+\texttt{sfS} & \hneume{sfS} & Composed synthetically from base shapes\\
+\texttt{sflsc3} & \hneume{sflsc3} & SG390 p. 145\\
+\texttt{st} & \hneume{st} & SG391 p. 203, Diffusa est gratia\\
+\texttt{stB} & \hneume{st>} & SG391 p. 53\\
+\texttt{stN} & \hneume{st-} & SG391 p. 202, Domine si conversus, Domine\\
+\texttt{stS} & \hneume{stS} & Carried over from gregall\\
+\texttt{su1} & \hneume{su1} & Composed synthetically from base shapes\\
+\texttt{su1sut1} & \hneume{su1sut1} & Composed synthetically from base shapes\\
+\texttt{su1sut1su1sut1} & \hneume{su1sut1su1sut1} & Composed synthetically from base shapes\\
+\texttt{su1sut1su2} & \hneume{su1sut1su2} & Composed synthetically from base shapes\\
+\texttt{su1sut1sux1} & \hneume{su1sut1sux1} & Composed synthetically from base shapes\\
+\texttt{su1sut1suy1} & \hneume{su1sut1suy1} & Composed synthetically from base shapes\\
+\texttt{su1sut2} & \hneume{su1sut2} & Composed synthetically from base shapes\\
+\texttt{su1sut2su1} & \hneume{su1sut2su1} & Composed synthetically from base shapes\\
+\texttt{su1sut3} & \hneume{su1sut3} & Composed synthetically from base shapes\\
+\texttt{su1suu1} & \hneume{su1suu1} & Composed synthetically from base shapes\\
+\texttt{su1suu1su1} & \hneume{su1suu1su1} & Composed synthetically from base shapes\\
+\texttt{su1suu1su2} & \hneume{su1suu1su2} & Composed synthetically from base shapes\\
+\texttt{su1suu2} & \hneume{su1suu2} & Composed synthetically from base shapes\\
+\texttt{su1suv1} & \hneume{su1suv1} & Composed synthetically from base shapes\\
+\texttt{su1suv1su2} & \hneume{su1suv1su2} & Composed synthetically from base shapes\\
+\texttt{su1suw1} & \hneume{su1suw1} & Composed synthetically from base shapes\\
+\texttt{su1sux1} & \hneume{su1sux1} & Composed synthetically from base shapes\\
+\texttt{su2} & \hneume{su2} & Composed synthetically from base shapes\\
+\texttt{su2sut1} & \hneume{su2sut1} & Composed synthetically from base shapes\\
+\texttt{su2suv1} & \hneume{su2suv1} & Composed synthetically from base shapes\\
+\texttt{su2suw1} & \hneume{su2suw1} & Composed synthetically from base shapes\\
+\texttt{su2sux1} & \hneume{su2sux1} & Composed synthetically from base shapes\\
+\texttt{su2suy1} & \hneume{su2suy1} & Composed synthetically from base shapes\\
+\texttt{su3} & \hneume{su3} & Composed synthetically from base shapes\\
+\texttt{su3sut1} & \hneume{su3sut1} & Composed synthetically from base shapes\\
+\texttt{su4} & \hneume{su4} & Composed synthetically from base shapes\\
+\texttt{su5} & \hneume{su5} & Composed synthetically from base shapes\\
+\texttt{sut1} & \hneume{sut1} & Composed synthetically from base shapes\\
+\texttt{sut1su2} & \hneume{sut1su2} & Composed synthetically from base shapes\\
+\texttt{sut1suu1} & \hneume{sut1suu1} & Composed synthetically from base shapes\\
+\texttt{sut1suw1} & \hneume{sut1suw1} & Composed synthetically from base shapes\\
+\texttt{sut1sux1} & \hneume{sut1sux1} & Composed synthetically from base shapes\\
+\texttt{sut2} & \hneume{sut2} & Composed synthetically from base shapes\\
+\texttt{sut2su2} & \hneume{sut2su2} & Composed synthetically from base shapes\\
+\texttt{sut2suu1} & \hneume{sut2suu1} & Composed synthetically from base shapes\\
+\texttt{sut2suy1} & \hneume{sut2suy1} & Composed synthetically from base shapes\\
+\texttt{sut3} & \hneume{sut3} & Composed synthetically from base shapes\\
+\texttt{sut3suw1} & \hneume{sut3suw1} & Composed synthetically from base shapes\\
+\texttt{sut3sux1} & \hneume{sut3sux1} & Composed synthetically from base shapes\\
+\texttt{sut3suy1} & \hneume{sut3suy1} & Composed synthetically from base shapes\\
+\texttt{sut4} & \hneume{sut4} & Composed synthetically from base shapes\\
+\texttt{sut5} & \hneume{sut5} & Composed synthetically from base shapes\\
+\texttt{suu1su1sut2} & \hneume{suu1su1sut2} & Composed synthetically from base shapes\\
+\texttt{suu1su2} & \hneume{suu1su2} & Composed synthetically from base shapes\\
+\texttt{suu1sut1su2} & \hneume{suu1sut1su2} & Composed synthetically from base shapes\\
+\texttt{suu2} & \hneume{suu2} & Composed synthetically from base shapes\\
+\texttt{suu2su2} & \hneume{suu2su2} & Composed synthetically from base shapes\\
+\texttt{suu3} & \hneume{suu3} & Composed synthetically from base shapes\\
+\texttt{suu5} & \hneume{suu5} & Composed synthetically from base shapes\\
+\texttt{suv1} & \hneume{suv1} & SG391 p. 112\\
+\texttt{suv1su1sut1} & \hneume{suv1su1sut1} & Composed synthetically from base shapes\\
+\texttt{suv1su2} & \hneume{suv1su2} & Composed synthetically from base shapes\\
+\texttt{suw2} & \hneume{suw2} & Composed synthetically from base shapes\\
+\texttt{ta} & \hneume{ta} & SG390 p. 100\\
+\texttt{taB} & \hneume{ta>} & SG390 p. 16\\
+\texttt{taN} & \hneume{ta-} & SG390 p. 160\\
+\texttt{talsc3} & \hneume{talsc3} & SG390 p. 164, Isti sunt dies\\
+\texttt{talst2} & \hneume{talst2} & Composed synthetically from base shapes\\
+\texttt{tg} & \hneume{tg} & SG390 p. 49, Ecce Agnus Dei\\
+\texttt{tg1} & \hneume{tg1} & Composed synthetically from base shapes\\
+\texttt{tgM} & \hneume{tgM} & Composed synthetically from base shapes\\
+\texttt{tgS} & \hneume{tgS} & SG390 p. 121, Dum torqueretur\\
+\texttt{tgS1} & \hneume{tgS1} & Composed synthetically from base shapes\\
+\texttt{tgS3} & \hneume{tgS3} & SG391 p. 113, Felix es sacra Virgo\\
+\texttt{tgS4} & \hneume{tgS4} & Composed synthetically from base shapes\\
+\texttt{tgSN} & \hneume{tgS-} & SG391 p. 160, Omnes una voce dixerunt\\
+\texttt{tgSNsuu1} & \hneume{tgS-suu1} & SG390 p. 62, Hic est discipulus\\
+\texttt{tgSsuu1} & \hneume{tgSsuu1} & Composed synthetically from base shapes\\
+\texttt{tgsuu1} & \hneume{tgsuu1} & Composed synthetically from base shapes\\
+\texttt{to} & \hneume{to} & SG391 p. 180\\
+\texttt{toB} & \hneume{to>} & SG390 p. 122, Quis es tu qui venisti\\
+\texttt{toB1} & \hneume{to>1} & SG391 p. 230\\
+\texttt{toB2} & \hneume{to>2} & SG391 p. 155, Cilicio Caecilia\\
+\texttt{toBpp2} & \hneume{to>pp2} & SG391 p. 197, Heu mihi Domine\\
+\texttt{toEciG} & \hneume{to!ciG} & Composed synthetically from base shapes\\
+\texttt{toEciGhh} & \hneume{to!ciGhh} & Carried over from gregall\\
+\texttt{toEcl} & \hneume{to!cl} & SG390 p. 136, Formavit igitur\\
+\texttt{toEclB} & \hneume{to!cl>} & SG391 p. 213, Peto Domine, huius\\
+\texttt{toEclEcl} & \hneume{to!cl!cl} & Carried over from gregall\\
+\texttt{toEclEclEcl} & \hneume{to!cl!cl!cl} & Carried over from gregall\\
+\texttt{toEclEpi} & \hneume{to!cl!pi} & Carried over from gregall\\
+\texttt{toEclEpo} & \hneume{to!cl!po} & Carried over from gregall\\
+\texttt{toEclEpoN1} & \hneume{to!cl!po-1} & Carried over from gregall\\
+\texttt{toEclM} & \hneume{to!clM} & Carried over from gregall\\
+\texttt{toEclMlss8} & \hneume{to!clMlss8} & SG391 p. 212, Desiderium meum, mihi\\
+\texttt{toEclN} & \hneume{to!cl-} & SG390 p. 145, Angelis suis mandavit de te\\
+\texttt{toEclN1} & \hneume{to!cl-1} & Carried over from gregall\\
+\texttt{toEclNB} & \hneume{to!cl->} & SG390 p. 50, Confirmatum est cor Virginis, aeternum\\
+\texttt{toEclNEclN} & \hneume{to!cl-!cl-} & Carried over from gregall\\
+\texttt{toEclS} & \hneume{to!clS} & Carried over from gregall\\
+\texttt{toEpi} & \hneume{to!pi} & SG390 p. 164, Isti sunt dies\\
+\texttt{toEpisu1} & \hneume{to!pisu1} & Composed synthetically from base shapes\\
+\texttt{toEpo} & \hneume{to!po} & Carried over from gregall\\
+\texttt{toEposu2} & \hneume{to!posu2} & Carried over from gregall\\
+\texttt{toEpr} & \hneume{to!pr} & Carried over from gregall\\
+\texttt{toG} & \hneume{toG} & SG391 p. 178, Iste Sanctus pro lege\\
+\texttt{toM} & \hneume{toM} & Composed synthetically from base shapes\\
+\texttt{toM1} & \hneume{toM1} & SG391 p. 205\\
+\texttt{toM3} & \hneume{toM3} & SG391 p. 156, Virgo gloriosa semper Evangelium\\
+\texttt{toN} & \hneume{to-} & SG390 p. 87, Adjutor meus tibi psallam\\
+\texttt{toN1} & \hneume{to-1} & SG391 p. 75, Dum complerentur dies\\
+\texttt{toN1su1} & \hneume{to-1su1} & SG391 p. 129, Beatus Gallus cum, Gallus\\
+\texttt{toN1su2} & \hneume{to-1su2} & SG391 p. 137, Sancti mei qui in isto\\
+\texttt{toN1sut2} & \hneume{to-1sut2} & SG391 p. 214\\
+\texttt{toN1suu1} & \hneume{to-1suu1} & SG390 p. 173, Insurrexerunt in me, me\\
+\texttt{toN1suu1su2} & \hneume{to-1suu1su2} & SG391 p. 130, Vir Deo plenus, cognovi\\
+\texttt{toNB} & \hneume{to->} & SG391 p. 38, Surgens Jesus\\
+\texttt{toS} & \hneume{toS} & SG390 p. 72, Hodie in Jordane\\
+\texttt{toS1} & \hneume{toS1} & SG390 p. 156, Nuntiaverunt Jacob dicentes\\
+\texttt{toS2} & \hneume{toS2} & SG390 p. 42, Constantes estote\\
+\texttt{toS2su2} & \hneume{toS2su2} & SG390 p. 153, Videntes Joseph\\
+\texttt{toS2sut1} & \hneume{toS2sut1} & SG390 p. 35\\
+\texttt{toS2sut2} & \hneume{toS2sut2} & SG390 p. 63, In medio ecclesiae aperuit\\
+\texttt{toS2sux1} & \hneume{toS2sux1} & SG390 p. 26, Grata facta est a Domino\\
+\texttt{toS3} & \hneume{toS3} & SG391 p. 220, Hic est fratrum amator\\
+\texttt{toS3lst2} & \hneume{toS3lst2} & SG391 p. 88\\
+\texttt{toSEcl} & \hneume{toS!cl} & SG391 p. 203, Factum est dum tolleret\\
+\texttt{toSEclN} & \hneume{toS!cl-} & SG391 p. 204, Emitte Domine sapientiam, Domine\\
+\texttt{toSEclNlsi8} & \hneume{toS!cl-lsi8} & SG391 p. 204, Emitte Domine sapientiam, Domine\\
+\texttt{toSEcllsi8} & \hneume{toS!cllsi8} & SG391 p. 204, Emitte Domine sapientiam, sapientiam\\
+\texttt{toSsu2} & \hneume{toSsu2} & SG390 p. 45, Hodie nobis caelorum Rex\\
+\texttt{tolsc3} & \hneume{tolsc3} & SG390 p. 111, Dexteram meam et collum\\
+\texttt{tolsc4lst3} & \hneume{tolsc4lst3} & Composed synthetically from base shapes\\
+\texttt{tolst2} & \hneume{tolst2} & Composed synthetically from base shapes\\
+\texttt{topp2} & \hneume{topp2} & SG391 p. 41, Tulerunt Dominum meum\\
+\texttt{toppu1} & \hneume{toppu1} & SG391 p. 54, Ostendit mihi angelus\\
+\texttt{tr} & \hneume{tr} & SG390 p. 140, Tentavit Deus Abraham\\
+\texttt{trB} & \hneume{tr>} & SG390 p. 85, Benedicam Dominum in omni\\
+\texttt{trG} & \hneume{trG} & SG391 p. 196, Qui Lazarum\\
+\texttt{trG1} & \hneume{trG1} & Composed synthetically from base shapes\\
+\texttt{trG2} & \hneume{trG2} & Composed synthetically from base shapes\\
+\texttt{trM} & \hneume{trM} & SG390 p. 65, Effuderunt sanguinem sanctorum\\
+\texttt{trN1} & \hneume{tr-1} & SG390 p. 74, Illuminare illuminare Jerusalem\\
+\texttt{trN1su2} & \hneume{tr-1su2} & SG391 p. 188, Haec est virgo sapiens\\
+\texttt{trN3} & \hneume{tr-3} & SG391 p. 180, Hic est vere Martyr\\
+\texttt{trNT} & \hneume{tr-~} & Carried over from gregall\\
+\texttt{trNT1} & \hneume{tr-~1} & SG390 p. 42, Sanctificamini filii\\
+\texttt{trS} & \hneume{trS} & SG391 p. 157, Caeciliam intra cubiculum\\
+\texttt{trS1} & \hneume{trS1} & Carried over from gregall\\
+\texttt{trSN} & \hneume{trS-} & SG390 p. 26\\
+\texttt{trSNsut2} & \hneume{trS-sut2} & SG391 p. 143, Beatus Martinus obitum\\
+\texttt{trSsut2} & \hneume{trSsut2} & SG391 p. 157, Caeciliam intra cubiculum\\
+\texttt{trT} & \hneume{tr~} & SG391 p. 104, Beata es Virgo Maria Dei Genitrix\\
+\texttt{trlst2} & \hneume{trlst2} & Composed synthetically from base shapes\\
+\texttt{trsu3} & \hneume{trsu3} & Composed synthetically from base shapes\\
+\texttt{ts} & \hneume{ts} & SG390 p. 32, Me oportet minui\\
+\texttt{tsB} & \hneume{ts>} & SG390 p. 32, Me oportet minui\\
+\texttt{tsM} & \hneume{tsM} & SG391 p. 55, Vidi portam civitatis\\
+\texttt{tsMB} & \hneume{tsM>} & SG390 p. 45, Hodie nobis caelorum, aeterna\\
+\texttt{tsMN} & \hneume{tsM-} & SG390 p. 45, Hodie nobis caelorum Rex\\
+\texttt{tsN} & \hneume{ts-} & SG390 p. 75, Videntes stellam Magi\\
+\texttt{tslsx6} & \hneume{tslsx6} & Composed synthetically from base shapes\\
+\texttt{tv} & \hneume{tv} & Composed synthetically from base shapes\\
+\texttt{tvN} & \hneume{tv-} & SG390 p. 161, Vos qui transituri estis\\
+\texttt{vi} & \hneume{vi} & SG390 p. 120\\
+\texttt{viB} & \hneume{vi>} & SG391 p. 180\\
+\texttt{viBppt2} & \hneume{vi>ppt2} & SG390 p. 75, Videntes stellam, apertis\\
+\texttt{viBppt3} & \hneume{vi>ppt3} & Composed synthetically from base shapes\\
+\texttt{viN} & \hneume{vi-} & SG391 p. 70\\
+\texttt{viNB} & \hneume{vi->} & SG390 p. 94, Magnus dominus\\
+\texttt{viNEci} & \hneume{vi-!ci} & Composed synthetically from base shapes\\
+\texttt{viNEviEvi} & \hneume{vi-!vi!vi} & Composed synthetically from base shapes\\
+\texttt{viNEviNEvi} & \hneume{vi-!vi-!vi} & SG390 p. 27, Ecce apparebit\\
+\texttt{viNlst3} & \hneume{vi-lst3} & SG391 p. 80, Ecce dedi veba mea in ore tuo ecce\\
+\texttt{viNpp2} & \hneume{vi-pp2} & SG390 p. 150\\
+\texttt{viNpp4} & \hneume{vi-pp4} & Composed synthetically from base shapes\\
+\texttt{viNppt3} & \hneume{vi-ppt3} & Composed synthetically from base shapes\\
+\texttt{viNsu1sut1} & \hneume{vi-su1sut1} & SG391 p. 80, Elizabeth Zachariae\\
+\texttt{viNsu1sut1su2} & \hneume{vi-su1sut1su2} & Composed synthetically from base shapes\\
+\texttt{viNsu1sut2} & \hneume{vi-su1sut2} & SG391 p. 60\\
+\texttt{viNsu1sut2su1} & \hneume{vi-su1sut2su1} & Composed synthetically from base shapes\\
+\texttt{viNsu1suu1} & \hneume{vi-su1suu1} & SG391 p. 102\\
+\texttt{viNsu1suu1su1} & \hneume{vi-su1suu1su1} & Composed synthetically from base shapes\\
+\texttt{viNsu1suu1su2} & \hneume{vi-su1suu1su2} & SG391 p. 232\\
+\texttt{viNsu1suu2} & \hneume{vi-su1suu2} & SG390 p. 88, Repleatur os meum laude\\
+\texttt{viNsu1sux1} & \hneume{vi-su1sux1} & Composed synthetically from base shapes\\
+\texttt{viNsu2sut1} & \hneume{vi-su2sut1} & SG390 p. 148\\
+\texttt{viNsu2sux1} & \hneume{vi-su2sux1} & Composed synthetically from base shapes\\
+\texttt{viNsu3} & \hneume{vi-su3} & SG391 p. 113, Felix namque, natalem\\
+\texttt{viNsu4} & \hneume{vi-su4} & Composed synthetically from base shapes\\
+\texttt{viNsut1su2} & \hneume{vi-sut1su2} & SG390 p. 150\\
+\texttt{viNsut1suu1} & \hneume{vi-sut1suu1} & Composed synthetically from base shapes\\
+\texttt{viNsut2} & \hneume{vi-sut2} & SG390 p. 120, Beata es Maria\\
+\texttt{viNsut3} & \hneume{vi-sut3} & SG390 p. 150, Dum exiret\\
+\texttt{viNsut3sux1} & \hneume{vi-sut3sux1} & Composed synthetically from base shapes\\
+\texttt{viNsut4} & \hneume{vi-sut4} & SG390 p. 16, Aspiciebam in visu, servient\\
+\texttt{viNsuu1su2} & \hneume{vi-suu1su2} & SG390 p. 50, Ecce Agnus Dei\\
+\texttt{viNsuu1sut1su2} & \hneume{vi-suu1sut1su2} & SG391 p. 134, Fundata est domus, tibi\\
+\texttt{viNsuu2} & \hneume{vi-suu2} & SG391 p. 180, Hic est vere Martyr\\
+\texttt{viNsuu2su2} & \hneume{vi-suu2su2} & SG390 p. 103, Spes nostra salus, o\\
+\texttt{viNsuu3} & \hneume{vi-suu3} & SG390 p. 16, Aspiciebam in visu\\
+\texttt{vilsc3} & \hneume{vilsc3} & SG390 p. 123, Beata Agatha\\
+\texttt{vilst1} & \hneume{vilst1} & Composed synthetically from base shapes\\
+\texttt{vipp4} & \hneume{vipp4} & Composed synthetically from base shapes\\
+\texttt{vippt1su1sut1} & \hneume{vippt1su1sut1} & Composed synthetically from base shapes\\
+\texttt{vippt1su2} & \hneume{vippt1su2} & Composed synthetically from base shapes\\
+\texttt{vippt1su2lsc3} & \hneume{vippt1su2lsc3} & SG391 p. 87, Surge Petre\\
+\texttt{vippt2suu5} & \hneume{vippt2suu5} & SG391 p. 211, Scio Domine, me\\
+\texttt{vippt3} & \hneume{vippt3} & Composed synthetically from base shapes\\
+\texttt{vippu1su2} & \hneume{vippu1su2} & SG391 p. 57\\
+\texttt{vippu1su2lsc3} & \hneume{vippu1su2lsc3} & SG391 p. 35, Angelus Domini locutus est mulieribus, alleluia\\
+\texttt{visu1sut1su1sut1} & \hneume{visu1sut1su1sut1} & Composed synthetically from base shapes\\
+\texttt{visu1sut1su2} & \hneume{visu1sut1su2} & Composed synthetically from base shapes\\
+\texttt{visu1sut1sux1} & \hneume{visu1sut1sux1} & Composed synthetically from base shapes\\
+\texttt{visu1sut1suy1} & \hneume{visu1sut1suy1} & Composed synthetically from base shapes\\
+\texttt{visu1sut2} & \hneume{visu1sut2} & SG391 p. 180\\
+\texttt{visu1suu1} & \hneume{visu1suu1} & SG391 p. 144, Martinus Abrahae sinu\\
+\texttt{visu1suu1lsc2} & \hneume{visu1suu1lsc2} & SG391 p. 218, Spem in alium\\
+\texttt{visu1suu1su2} & \hneume{visu1suu1su2} & Composed synthetically from base shapes\\
+\texttt{visu1suv1} & \hneume{visu1suv1} & Composed synthetically from base shapes\\
+\texttt{visu2suw1} & \hneume{visu2suw1} & Composed synthetically from base shapes\\
+\texttt{visu2sux1} & \hneume{visu2sux1} & SG390 p. 48, Beata et venerabilis, mater\\
+\texttt{visu5} & \hneume{visu5} & Composed synthetically from base shapes\\
+\texttt{visut1su2} & \hneume{visut1su2} & SG391 p. 80\\
+\texttt{visut1sux1} & \hneume{visut1sux1} & Composed synthetically from base shapes\\
+\texttt{visut2su2} & \hneume{visut2su2} & Composed synthetically from base shapes\\
+\texttt{visut2suy1} & \hneume{visut2suy1} & Composed synthetically from base shapes\\
+\texttt{visut3} & \hneume{visut3} & SG391 p. 81\\
+\texttt{visut3suw1} & \hneume{visut3suw1} & Composed synthetically from base shapes\\
+\texttt{visut3suy1} & \hneume{visut3suy1} & Composed synthetically from base shapes\\
+\texttt{visut4} & \hneume{visut4} & Composed synthetically from base shapes\\
+\texttt{visuu1su2} & \hneume{visuu1su2} & Composed synthetically from base shapes\\
+\texttt{visuu2su2} & \hneume{visuu2su2} & SG390 p. 103, Spes nostra salus, salus\\
+\texttt{visuu3} & \hneume{visuu3} & SG391 p. 122, Numquid scis, erit\\
+\texttt{visuu5} & \hneume{visuu5} & Composed synthetically from base shapes\\
+\texttt{visuv1su2} & \hneume{visuv1su2} & Composed synthetically from base shapes\\
+\texttt{vs} & \hneume{vs} & SG390 p. 117, Gaude Maria Virgo\\
+\texttt{vsB} & \hneume{vs>} & SG390 p. 48, Sine tactu pudoris, que sine tactu\\
+\texttt{vsN} & \hneume{vs-} & SG391 p. 133, Erit mihi\\
+\texttt{vsNB} & \hneume{vs->} & Carried over from gregall\\
+\texttt{vslsc3} & \hneume{vslsc3} & SG390 p. 49, Ecce Agnus Dei\\
+\texttt{vslst2} & \hneume{vslst2} & Composed synthetically from base shapes\\
+\end{longtable}
+\end{document}
