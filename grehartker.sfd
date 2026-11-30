@@ -22,7 +22,7 @@ OS2Version: 4
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1388509729
-ModificationTime: 1795990791
+ModificationTime: 1796041279
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -747,7 +747,7 @@ DisplaySize: -96
 AntiAlias: 1
 FitToEm: 1
 ExtremaBound: 10
-WinInfo: 58406 19 8
+WinInfo: 58615 19 8
 BeginPrivate: 0
 EndPrivate
 TeXData: 1 0 0 346030 173015 115343 717226 1048576 115343 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
@@ -770,7 +770,6 @@ Width: 995
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 12 24 m 28
@@ -902,7 +901,6 @@ Width: 942
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 51 113 m 0
@@ -1015,11 +1013,10 @@ Width: 1064
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 412 58824 N 1 0 0 1 268 103 2
 Refer: 412 58824 N 1 0 0 1 33 108 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 316 75 m 1,0,1
@@ -1063,11 +1060,10 @@ Width: 1162
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 428 58848 N 1 0 0 1 287 31 2
 Refer: 428 58848 N 1 0 0 1 -12 33 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 302 14 m 0,0,1
@@ -1123,7 +1119,6 @@ Width: 1214
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 791 418 m 0
@@ -1213,11 +1208,10 @@ Width: 952
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 431 -27 2
 Refer: 32 58402 N 1 0 0 1 126 102 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 450 -46 m 0,0,1
@@ -1256,7 +1250,6 @@ Width: 934
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 121 150 m 0
@@ -1325,7 +1318,6 @@ Width: 940
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 100 176 m 0
@@ -1415,12 +1407,11 @@ Width: 1534
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 N 1 0 0 1 558 852 2
 Refer: 35 58405 N 1 0 0 1 596 20 2
 Refer: 35 58405 N 1 0 0 1 54 -12 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 802 948 m 0,0,1
@@ -1474,12 +1465,11 @@ Width: 1500
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 130 58512 N 1 0 0 1 400 802 2
 Refer: 35 58405 N 1 0 0 1 596 20 2
 Refer: 35 58405 N 1 0 0 1 54 -12 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 829 1186 m 0,0,1
@@ -1586,7 +1576,6 @@ Width: 1410
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 336 135 m 1
@@ -1764,7 +1753,6 @@ Width: 1196
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 338 256 m 0
@@ -2060,11 +2048,10 @@ Width: 1158
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 S 1 0 0 1 402 802 2
 Refer: 12 58379 N 1 0 0 1 12 10 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 338 960 m 0,0,1
@@ -3061,7 +3048,6 @@ Width: 1324
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 708 522 m 0
@@ -3170,7 +3156,6 @@ Width: 1644
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 338 263 m 0
@@ -3294,7 +3279,6 @@ Width: 1868
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 367 295 m 0
@@ -3440,7 +3424,6 @@ Width: 1284
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 581 532 m 0
@@ -3631,7 +3614,7 @@ SplineSet
  512 514 510 506 509 499 c 0
 EndSplineSet
 Refer: 496 58913 N 1 0 0 1 1108 310 2
-Validated: 99361
+Validated: 33825
 Layer: 2
 SplineSet
 1081 22 m 0,0,1
@@ -3698,7 +3681,6 @@ Width: 1350
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 694 428 m 16
@@ -3773,7 +3755,7 @@ SplineSet
  647 388 668 402 694 428 c 16
 EndSplineSet
 Refer: 496 58913 S 1 0 0 1 1186 321 2
-Validated: 98337
+Validated: 32801
 Layer: 2
 SplineSet
 911 -38 m 0,0,1
@@ -3830,7 +3812,7 @@ Fore
 Refer: 130 58512 N 1 0 0 1 612 816 2
 Refer: 94 58476 N 1 0 0 1 24 782 2
 Refer: 25 58394 N 1 0 0 1 -4 -12 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1381 844 m 0,0,1
@@ -3914,7 +3896,6 @@ Width: 1392
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 447 2 m 0
@@ -3993,7 +3974,7 @@ SplineSet
  525 50 490 18 447 2 c 0
 EndSplineSet
 Refer: 496 58913 N 1 0 0 1 1153 472 2
-Validated: 98337
+Validated: 32801
 Layer: 2
 SplineSet
 1025 134 m 0,0,1
@@ -4039,7 +4020,7 @@ LayerCount: 3
 Fore
 Refer: 94 58476 N 1 0 0 1 596 822 2
 Refer: 26 58395 N 1 0 0 1 0 0 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 731 1130 m 0,0,1
@@ -4104,7 +4085,6 @@ Width: 914
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 754 203 m 0
@@ -4165,7 +4145,6 @@ Width: 1098
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 123 29 m 0
@@ -4245,7 +4224,6 @@ Width: 654
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 119 282 m 24
@@ -4327,7 +4305,6 @@ Width: 900
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 646 81 m 0
@@ -4434,12 +4411,11 @@ Width: 1005
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 502 -427 2
 Refer: 190 58579 S 1 0 0 1 420 -206 2
 Refer: 33 58403 N 1 0 0 1 65 95 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 389 -368 m 0,0,1
@@ -4483,7 +4459,6 @@ Width: 629
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 126 67 m 4
@@ -4496,10 +4471,10 @@ SplineSet
  209 380 222 396 263 444 c 4
  283 467 283 467 337 511 c 4
  361 530 418 563 421 564 c 4
- 432 569 441 571 449 571 c 0
+ 432 569 441 571 449 571 c 4
  453 571 458 571 461 569 c 4
  468 566 479 555 490 536 c 4
- 498 522 500 510 500 501 c 0
+ 498 522 500 510 500 501 c 4
  500 494 499 463 485 430 c 4
  451 349 395 228 318 69 c 4
  317 67 311 59 300 47 c 4
@@ -4511,7 +4486,7 @@ SplineSet
  218 58 228 75 242 98 c 4
  273 148 326 232 338 263 c 4
  350 293 360 324 366 355 c 4
- 367 361 368 367 368 373 c 0
+ 367 361 368 367 368 373 c 4
  368 382 367 392 365 401 c 4
  364 410 361 420 354 425 c 4
  350 428 344 425 340 423 c 4
@@ -4560,11 +4535,10 @@ Width: 930
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 N 1 0 0 1 604 570 2
 Refer: 35 58405 N 1 0 0 1 -2 -14 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 943 1091 m 0,0,1
@@ -4617,11 +4591,10 @@ Width: 948
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 130 58512 N 1 0 0 1 200 884 2
 Refer: 35 58405 N 1 0 0 1 0 -20 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 -46 1004 m 0,0,1
@@ -4691,7 +4664,7 @@ LayerCount: 3
 Fore
 Refer: 412 58824 N 1 0 0 1 696 127 2
 Refer: 44 58418 N 1 0 0 1 -14 -16 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 675 92 m 0,0,1
@@ -4756,11 +4729,10 @@ Width: 1638
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 428 58848 N 1 0 0 1 689 -13 2
 Refer: 44 58418 N 1 0 0 1 168 30 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 821 242 m 0,0,1
@@ -4818,7 +4790,6 @@ Width: 922
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 445 -456 2
 Refer: 190 58579 N 1 0 0 1 383 -206 2
@@ -4916,12 +4887,11 @@ Width: 1203
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 432 -53 2
 Refer: 366 58773 N 1 0 0 1 413 -285 2
 Refer: 32 58402 N 1 0 0 1 196 145 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 799 -260 m 0,0,1
@@ -4977,7 +4947,7 @@ Fore
 Refer: 190 58579 N 1 0 0 1 486 -464 2
 Refer: 190 58579 N 1 0 0 1 464 -158 2
 Refer: 33 58403 N 1 0 0 1 206 204 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 481 -368 m 0,0,1
@@ -5026,14 +4996,13 @@ Width: 925
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
-32 78 m 0
- 43 96 54 113 70 140 c 128
- 86 167 101 188 111 204 c 128
- 121 220 137 239 152 262 c 128
- 167 285 185 313 202 336 c 0
+32 78 m 4
+ 43 96 54 113 70 140 c 132
+ 86 167 101 188 111 204 c 132
+ 121 220 137 239 152 262 c 132
+ 167 285 185 313 202 336 c 4
  231 375 259 419 304 455 c 4
  311 460 320 465 332 470 c 132
  344 475 353 479 359 483 c 4
@@ -5068,38 +5037,38 @@ SplineSet
  521 499 521 496 520 494 c 4
  519 490 516 484 512 476 c 132
  508 468 506 460 505 453 c 4
- 504 447 503 437 504 422 c 128
- 505 407 504 398 501 393 c 0
- 474 326 436 248 386 158 c 0
- 368 126 349 101 329 82 c 0
- 315 69 289 53 251 34 c 0
- 240 29 232 28 229 33 c 0
- 225 38 227 47 235 58 c 0
- 245 73 258 92 276 113 c 128
- 294 134 308 152 317 166 c 0
- 328 183 340 205 352 232 c 0
- 361 251 373 282 388 324 c 0
- 399 353 405 373 408 386 c 0
- 410 394 411 400 411 406 c 0
- 411 413 409 419 406 422 c 0
- 403 425 399 427 392 427 c 0
- 387 427 381 426 374 424 c 0
- 367 422 358 416 349 407 c 0
- 344 402 338 395 332 386 c 128
- 326 377 320 370 317 366 c 0
- 312 361 302 349 284 330 c 128
- 266 311 252 295 242 282 c 0
- 235 273 230 261 222 246 c 128
- 213 228 210 221 206 215 c 0
- 199 202 189 187 176 168 c 128
- 163 149 153 133 146 120 c 0
- 143 116 141 110 138 101 c 128
- 135 92 131 86 127 81 c 0
- 117 69 102 56 81 42 c 0
- 68 33 56 27 45 24 c 128
- 34 21 30 23 25 28 c 0
- 22 31 20 40 22 53 c 0
- 23 62 26 68 32 78 c 0
+ 504 447 503 437 504 422 c 132
+ 505 407 504 398 501 393 c 4
+ 474 326 436 248 386 158 c 4
+ 368 126 349 101 329 82 c 4
+ 315 69 289 53 251 34 c 4
+ 240 29 232 28 229 33 c 4
+ 225 38 227 47 235 58 c 4
+ 245 73 258 92 276 113 c 132
+ 294 134 308 152 317 166 c 4
+ 328 183 340 205 352 232 c 4
+ 361 251 373 282 388 324 c 4
+ 399 353 405 373 408 386 c 4
+ 410 394 411 400 411 406 c 4
+ 411 413 409 419 406 422 c 4
+ 403 425 399 427 392 427 c 4
+ 387 427 381 426 374 424 c 4
+ 367 422 358 416 349 407 c 4
+ 344 402 338 395 332 386 c 132
+ 326 377 320 370 317 366 c 4
+ 312 361 302 349 284 330 c 132
+ 266 311 252 295 242 282 c 4
+ 235 273 230 261 222 246 c 132
+ 213 228 210 221 206 215 c 4
+ 199 202 189 187 176 168 c 132
+ 163 149 153 133 146 120 c 4
+ 143 116 141 110 138 101 c 132
+ 135 92 131 86 127 81 c 4
+ 117 69 102 56 81 42 c 4
+ 68 33 56 27 45 24 c 132
+ 34 21 30 23 25 28 c 4
+ 22 31 20 40 22 53 c 4
+ 23 62 26 68 32 78 c 4
 EndSplineSet
 Validated: 33
 Layer: 2
@@ -5154,7 +5123,6 @@ Width: 1442
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 130 58512 S 1 0 0 1 513 774 2
 Refer: 44 58418 N 1 0 0 1 69 -18 2
@@ -5216,7 +5184,6 @@ Width: 1120
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 76 27 m 5
@@ -5322,7 +5289,6 @@ Width: 997
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 682 453 m 4
@@ -5408,7 +5374,6 @@ Width: 1034
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 650 -109 2
 Refer: 190 58579 N 1 0 0 1 461 105 2
@@ -5470,7 +5435,7 @@ LayerCount: 3
 Fore
 Refer: 190 58579 N 1 0 0 1 774 -386 2
 Refer: 520 58425 N 1 0 0 1 24 252 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1452 -334 m 0,0,1
@@ -5524,7 +5489,7 @@ Refer: 428 58848 N 1 0 0 1 90 63 2
 Refer: 190 58579 N 1 0 0 1 604 185 2
 Refer: 384 58795 N 1 0 0 1 584 -6 2
 Refer: 190 58579 N 1 0 0 1 934 -374 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1084 -318 m 0,0,1
@@ -5573,7 +5538,6 @@ Width: 1244
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 S 1 0 0 1 538 -234 2
 Refer: 384 58795 N 1 0 0 1 429 29 2
@@ -5697,7 +5661,7 @@ Refer: 190 58579 N 1 0 0 1 594 75 2
 Refer: 366 58773 N 1 0 0 1 677 -121 2
 Refer: 366 58773 N 1 0 0 1 724 -319 2
 Refer: 190 58579 N 1 0 0 1 891 -605 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1041 -602 m 0,0,1
@@ -5752,13 +5716,12 @@ Width: 1000
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 634 -376 2
 Refer: 190 58579 N 1 0 0 1 534 -106 2
 Refer: 384 58795 N 1 0 0 1 298 241 2
 Refer: 428 58848 N 1 0 0 1 -19 52 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 720 -334 m 0,0,1
@@ -5806,11 +5769,10 @@ Width: 1050
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 395 58806 S 1 0 0 1 664 156 2
 Refer: 428 58848 N 1 0 0 1 -30 43 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 860 -380 m 0,0,1
@@ -5863,12 +5825,11 @@ Width: 1016
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 510 -134 2
 Refer: 366 58773 N 1 0 0 1 425 116 2
 Refer: 428 58848 N 1 0 0 1 -41 -54 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 432 -126 m 0,0,1
@@ -5909,7 +5870,7 @@ Fore
 Refer: 412 58824 N 1 0 0 1 139 220 2
 Refer: 190 58579 S 1 0 0 1 505 178 2
 Refer: 86 58468 N 1 0 0 1 685 -14 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 691 -64 m 0,0,1
@@ -5959,12 +5920,11 @@ Width: 1136
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 699 -240 2
 Refer: 190 58579 N 1 0 0 1 519 -11 2
 Refer: 412 58824 N 1 0 0 1 159 28 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 777 24 m 0,0,1
@@ -6007,11 +5967,10 @@ Width: 1240
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 N 1 0 0 1 930 554 2
 Refer: 58 58439 N 1 0 0 1 -6 -12 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1124 1438 m 0,0,1
@@ -6081,7 +6040,7 @@ Refer: 412 58824 N 1 0 0 1 131 105 2
 Refer: 190 58579 N 1 0 0 1 469 65 2
 Refer: 190 58579 N 1 0 0 1 622 -134 2
 Refer: 86 58468 N 1 0 0 1 797 -242 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 809 -276 m 0,0,1
@@ -6122,13 +6081,12 @@ Width: 1220
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 884 -334 2
 Refer: 190 58579 N 1 0 0 1 715 -123 2
 Refer: 190 58579 N 1 0 0 1 557 88 2
 Refer: 412 58824 N 1 0 0 1 238 105 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 142 86 m 0,0,1
@@ -6177,7 +6135,7 @@ Refer: 190 58579 N 1 0 0 1 710 76 2
 Refer: 190 58579 N 1 0 0 1 903 -164 2
 Refer: 190 58579 N 1 0 0 1 1102 -411 2
 Refer: 190 58579 S 1 0 0 1 1309 -657 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1626 -578 m 0,0,1
@@ -6227,7 +6185,7 @@ Fore
 Refer: 412 58824 S 1 0 0 1 96 138 2
 Refer: 190 58579 N 1 0 0 1 490 130 2
 Refer: 320 58723 N 1 0 0 1 588 -194 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 541 -128 m 0,0,1
@@ -6263,12 +6221,11 @@ Width: 1260
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 548 -74 2
 Refer: 190 58579 S 1 0 0 1 460 154 2
 Refer: 412 58824 N 1 0 0 1 96 186 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 706 66 m 0,0,1
@@ -6316,7 +6273,6 @@ Width: 1258
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 N 1 0 0 1 407 -58 2
 Refer: 190 58579 S 1 0 0 1 471 157 2
@@ -6370,7 +6326,7 @@ Refer: 190 58579 S 1 0 0 1 516 120 2
 Refer: 384 58795 N 1 0 0 1 581 -32 2
 Refer: 190 58579 N 1 0 0 1 916 -384 2
 Refer: 190 58579 N 1 0 0 1 1105 -624 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1219 -590 m 0,0,1
@@ -6423,7 +6379,7 @@ Refer: 412 58824 N 1 0 0 1 180 211 2
 Refer: 190 58579 S 1 0 0 1 542 167 2
 Refer: 366 58773 N 1 0 0 1 693 -35 2
 Refer: 88 58470 N 1 0 0 1 835 -206 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 923.888 -244 m 0,0,1
@@ -6476,7 +6432,7 @@ Refer: 190 58579 N 1 0 0 1 571 249 2
 Refer: 366 58773 S 1 0 0 1 650 -7 2
 Refer: 190 58579 N 1 0 0 1 811 -311 2
 Refer: 190 58579 N 1 0 0 1 956 -546 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1029 -526 m 0,0,1
@@ -6527,7 +6483,7 @@ Refer: 190 58579 N 1 0 0 1 561 110 2
 Refer: 366 58773 N 1 0 0 1 682 -88 2
 Refer: 190 58579 N 1 0 0 1 843 -394 2
 Refer: 366 58773 S 1 0 0 1 964 -606 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1119 -638 m 0,0,1
@@ -6576,7 +6532,7 @@ Refer: 412 58824 S 1 0 0 1 189 290 2
 Refer: 384 58795 N 1 0 0 1 454 275 2
 Refer: 190 58579 N 1 0 0 1 692 -113 2
 Refer: 190 58579 N 1 0 0 1 749 -426 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 734 -360 m 0,0,1
@@ -6648,11 +6604,10 @@ Width: 1066
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 395 58806 S 1 0 0 1 688 146 2
 Refer: 412 58824 N 1 0 0 1 73 149 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 812 -374 m 0,0,1
@@ -6708,7 +6663,7 @@ Fore
 Refer: 412 58824 N 1 0 0 1 90 251 2
 Refer: 366 58773 S 1 0 0 1 523 251 2
 Refer: 320 58723 S 1 0 0 1 598 -28 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 741 64 m 1,0,1
@@ -6749,12 +6704,11 @@ Width: 1106
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 477 -198 2
 Refer: 366 58773 N 1 0 0 1 443 13 2
 Refer: 412 58824 N 1 0 0 1 145 -10 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 688 -116 m 0,0,1
@@ -6805,7 +6759,7 @@ Refer: 366 58773 S 1 0 0 1 557 -104 2
 Refer: 366 58773 S 1 0 0 1 537 101 2
 Refer: 412 58824 S 1 0 0 1 245 82 2
 Refer: 88 58470 N 1 0 0 1 703 -301 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 961 -350 m 0,0,1
@@ -6856,7 +6810,7 @@ Refer: 366 58773 N 1 0 0 1 378 187 2
 Refer: 366 58773 N 1 0 0 1 425 -11 2
 Refer: 190 58579 N 1 0 0 1 582 -263 2
 Refer: 190 58579 S 1 0 0 1 685 -497 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 743 -394 m 0,0,1
@@ -6902,13 +6856,12 @@ Width: 1106
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 473 -355 2
 Refer: 366 58773 S 1 0 0 1 463 -150 2
 Refer: 366 58773 S 1 0 0 1 463 35 2
 Refer: 412 58824 S 1 0 0 1 141 71 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 773 -238 m 0,0,1
@@ -6957,7 +6910,7 @@ Refer: 366 58773 S 1 0 0 1 468 148 2
 Refer: 366 58773 S 1 0 0 1 531 -122 2
 Refer: 366 58773 S 1 0 0 1 651 -382 2
 Refer: 86 58468 S 1 0 0 1 731 -610 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 714 -706 m 0,0,1
@@ -7009,7 +6962,7 @@ Refer: 366 58773 N 1 0 0 1 488 248 2
 Refer: 366 58773 N 1 0 0 1 565 20 2
 Refer: 366 58773 N 1 0 0 1 665 -200 2
 Refer: 88 58470 S 1 0 0 1 811 -368 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1146 -408 m 0,0,1
@@ -7067,7 +7020,7 @@ Refer: 366 58773 N 1 0 0 1 376 69 2
 Refer: 366 58773 N 1 0 0 1 423 -129 2
 Refer: 366 58773 N 1 0 0 1 471 -327 2
 Refer: 366 58773 N 1 0 0 1 518 -525 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1013 -564 m 0,0,1
@@ -7116,7 +7069,6 @@ Width: 604
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 317 58720 S 1 0 0 1 26 103 2
 Refer: 317 58720 N 1 0 0 1 321 143 2
@@ -7242,7 +7194,6 @@ Width: 849
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 318 58721 S 1 0 0 1 326 132 2
 Refer: 317 58720 N 1 0 0 1 2 108 2
@@ -7342,7 +7293,6 @@ Width: 584
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 40 139 m 12
@@ -7413,7 +7363,6 @@ Width: 664
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 166 100 m 4
@@ -7478,7 +7427,6 @@ Width: 482
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 42 -24 m 0
@@ -7518,7 +7466,6 @@ Width: 1136
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 N 1 0 0 1 618 14 2
 Refer: 88 58470 S 1 0 0 1 12 -20 2
@@ -7565,7 +7512,6 @@ Width: 620
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 171 -194 m 0
@@ -7613,7 +7559,6 @@ Width: 1154
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 317 58720 N 1 0 0 1 724 478 2
 Refer: 317 58720 N 1 0 0 1 434 472 2
@@ -7674,7 +7619,6 @@ Width: 1544
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 318 58721 N 1 0 0 1 960 934 2
 Refer: 317 58720 S 1 0 0 1 620 916 2
@@ -7729,7 +7673,6 @@ Width: 1034
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 164 170 m 28
@@ -7919,7 +7862,6 @@ Width: 1010
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 314 686 m 0
@@ -8044,7 +7986,6 @@ Width: 498
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 131 253 m 28
@@ -8119,7 +8060,6 @@ Width: 1088
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 116 58498 N 1 0 0 1 489 173 2
 Refer: 94 58476 S 1 0 0 1 -26 37 2
@@ -8216,7 +8156,6 @@ Width: 1230
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 569 584 m 0
@@ -8332,7 +8271,6 @@ Width: 1768
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 226 207 m 24
@@ -8527,7 +8465,6 @@ Width: 724
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 159 196 m 4
@@ -8682,7 +8619,6 @@ Width: 2278
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 182 256 m 4
@@ -9054,7 +8990,6 @@ Width: 388
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 114 263 m 28
@@ -9119,7 +9054,6 @@ Width: 1242
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 116 58498 N 1 0 0 1 484 137 2
 Refer: 105 58487 S 1 0 0 1 127 82 2
@@ -9280,7 +9214,7 @@ StartChar: lsk
 Encoding: 58490 58490 108
 Width: 786
 VWidth: 0
-Flags: HWO
+Flags: HW
 LayerCount: 3
 Fore
 SplineSet
@@ -9405,7 +9339,6 @@ Width: 450
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 173 708 m 4
@@ -9583,7 +9516,6 @@ Width: 886
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 S 1 0 0 1 406 159 2
 Refer: 109 58491 S 1 0 0 1 6 97 2
@@ -9748,7 +9680,6 @@ Width: 1084
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 116 58498 N 1 0 0 1 360 38 2
 Refer: 109 58491 N 1 0 0 1 3 -39 2
@@ -9838,7 +9769,6 @@ Width: 770
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 118 58500 S 1 0 0 1 248 91 2
 Refer: 109 58491 N 1 0 0 1 -84 -18 2
@@ -9937,7 +9867,6 @@ Width: 767
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 50 247 m 12
@@ -10208,7 +10137,6 @@ Width: 710
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 154 166 m 24
@@ -10684,7 +10612,6 @@ Width: 571
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 67 48 m 24
@@ -10880,7 +10807,6 @@ Width: 848
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 N 1 0 0 1 436 94 2
 Refer: 122 58504 S 1 0 0 1 -15 137 2
@@ -11192,7 +11118,6 @@ Width: 1118
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 116 58498 N 1 0 0 1 329 68 2
 Refer: 122 58504 N 1 0 0 1 -7 113 2
@@ -11377,7 +11302,6 @@ Width: 902
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 226 507 m 28
@@ -11553,7 +11477,6 @@ Width: 888
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 69 263 m 28
@@ -11748,7 +11671,6 @@ Width: 1712
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 116 58498 S 1 0 0 1 864 46 2
 Refer: 130 58512 N 1 0 0 1 153 41 2
@@ -11816,7 +11738,6 @@ Width: 1924
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 317 200 m 28
@@ -12101,7 +12022,6 @@ Width: 750
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 91 14 m 4
@@ -12223,7 +12143,6 @@ Width: 658
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 92 41 m 28
@@ -12292,7 +12211,6 @@ Width: 896
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 380 518 m 24
@@ -12383,7 +12301,6 @@ Width: 1016
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 325 247 m 0
@@ -12505,11 +12422,10 @@ Width: 2050
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 412 58824 S 1 0 0 1 1070 653 2
 Refer: 139 58521 N 1 0 0 1 10 45 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1184 702 m 0,0,1
@@ -12569,7 +12485,6 @@ Width: 1182
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 768 496 m 0
@@ -12664,7 +12579,6 @@ Width: 1071
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 727 -143 2
 Refer: 190 58579 N 1 0 0 1 523 78 2
@@ -12721,7 +12635,7 @@ Refer: 190 58579 N 1 0 0 1 699 256 2
 Refer: 190 58579 N 1 0 0 1 844 20 2
 Refer: 190 58579 N 1 0 0 1 989 -215 2
 Refer: 366 58773 N 1 0 0 1 1158 -425 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1277 -310 m 0,0,1
@@ -12776,7 +12690,6 @@ Width: 836
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 155 -60 m 12
@@ -12930,7 +12843,6 @@ Width: 1204
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 627 -211 2
 Refer: 190 58579 N 1 0 0 1 476 -23 2
@@ -13051,13 +12963,12 @@ Width: 1520
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 1070 -294 2
 Refer: 190 58579 N 1 0 0 1 872 -94 2
 Refer: 190 58579 N 1 0 0 1 714 98 2
 Refer: 139 58521 N 1 0 0 1 196 30 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1255 -368 m 0,0,1
@@ -13103,12 +13014,11 @@ Width: 1334
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 N 1 0 0 1 534 -30 2
 Refer: 190 58579 N 1 0 0 1 567 186 2
 Refer: 139 58521 N 1 0 0 1 65 162 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 847 -20 m 0,0,1
@@ -13153,14 +13063,13 @@ Width: 1424
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 941 -537 2
 Refer: 366 58773 N 1 0 0 1 876 -284 2
 Refer: 366 58773 N 1 0 0 1 784 -60 2
 Refer: 190 58579 S 1 0 0 1 699 188 2
 Refer: 139 58521 N 1 0 0 1 171 149 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 993 -534 m 0,0,1
@@ -13210,7 +13119,6 @@ Width: 1152
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 144 276 m 12
@@ -13276,7 +13184,6 @@ Width: 1267
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 680 378 m 0
@@ -13359,12 +13266,11 @@ Width: 1342
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 938 -177 2
 Refer: 190 58579 N 1 0 0 1 677 25 2
 Refer: 153 58539 N 1 0 0 1 -1 -1 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 903 -114 m 0,0,1
@@ -13432,12 +13338,11 @@ Width: 1560
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 N 1 0 0 1 637 -74 2
 Refer: 190 58579 S 1 0 0 1 672 93 2
 Refer: 153 58539 N 1 0 0 1 133 153 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1029 -106 m 0,0,1
@@ -13489,12 +13394,11 @@ Width: 1243
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 320 58723 N 1 0 0 1 826 -144 2
 Refer: 366 58773 S 1 0 0 1 700 153 2
 Refer: 153 58539 N 1 0 0 1 -22 55 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 810 -126 m 1,0,1
@@ -13545,12 +13449,11 @@ Width: 1303
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 770 -64 2
 Refer: 366 58773 N 1 0 0 1 709 151 2
 Refer: 153 58539 N 1 0 0 1 1 67 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 745 -110 m 0,0,1
@@ -13596,7 +13499,6 @@ Width: 1089
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 668 665 m 24
@@ -13705,7 +13607,6 @@ Width: 1182
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 434 203 m 28
@@ -13815,7 +13716,6 @@ Width: 1164
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 745 653 m 24
@@ -13957,12 +13857,11 @@ Width: 1428
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 901 -52 2
 Refer: 190 58579 N 1 0 0 1 739 165 2
 Refer: 152 58538 N 1 0 0 1 53 86 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1156 -54 m 0,0,1
@@ -14042,12 +13941,11 @@ Width: 1356
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 795 -34 2
 Refer: 366 58773 N 1 0 0 1 752 192 2
 Refer: 152 58538 N 1 0 0 1 67 79 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1077 -68 m 0,0,1
@@ -14089,7 +13987,6 @@ Width: 1393
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 898 -311 2
 Refer: 366 58773 N 1 0 0 1 787 -109 2
@@ -14183,7 +14080,6 @@ Width: 1160
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 235 516 m 24
@@ -14465,7 +14361,6 @@ Width: 1192
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 817 524 m 24
@@ -14569,7 +14464,6 @@ Width: 1092
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 709 662 m 24
@@ -14690,7 +14584,6 @@ Width: 1229
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 331 172 m 0
@@ -14784,12 +14677,11 @@ Width: 955
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 510 -105 2
 Refer: 366 58773 N 1 0 0 1 470 125 2
 Refer: 139 58521 N 1 0 0 1 -20 15 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 533 -88 m 0,0,1
@@ -14828,7 +14720,6 @@ Width: 1132
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 366 348 m 0
@@ -14926,11 +14817,10 @@ Width: 1150
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 S 1 0 0 1 296 783 2
 Refer: 172 58559 N 1 0 0 1 -10 -6 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 230 1176 m 0,0,1
@@ -15004,7 +14894,6 @@ Width: 1114
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 932 568 m 0
@@ -15223,7 +15112,6 @@ Width: 1244
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 328 299 m 0
@@ -15359,12 +15247,11 @@ Width: 1124
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 858 -221 2
 Refer: 190 58579 N 1 0 0 1 715 57 2
 Refer: 172 58559 N 1 0 0 1 73 22 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 854 -188 m 0,0,1
@@ -15410,7 +15297,6 @@ Width: 1016
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 691 -293 2
 Refer: 190 58579 N 1 0 0 1 452 -59 2
@@ -15463,11 +15349,10 @@ Width: 1340
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 858 372 2
 Refer: 433 58854 N 1 0 0 1 101 -14 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 919 296 m 0,0,1
@@ -15526,12 +15411,11 @@ Width: 1158
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 S 1 0 0 1 711 1026 2
 Refer: 190 58579 N 1 0 0 1 712 447 2
 Refer: 433 58854 N 1 0 0 1 -20 25 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 328 1222 m 0,0,1
@@ -15589,12 +15473,11 @@ Width: 1274
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 433 58854 N 1 0 0 1 4 35 2
 Refer: 190 58579 S 1 0 0 1 805 450 2
 Refer: 130 58512 N 1 0 0 1 413 1159 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 596 1606 m 0,0,1
@@ -15648,11 +15531,10 @@ Width: 1202
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 748 463 2
 Refer: 436 58857 N 1 0 0 1 -7 45 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 863 540 m 0,0,1
@@ -15740,7 +15622,7 @@ Fore
 Refer: 436 58857 N 1 0 0 1 30 59 2
 Refer: 190 58579 N 1 0 0 1 799 481 2
 Refer: 94 58476 S 1 0 0 1 808 1121 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 895 1522 m 0,0,1
@@ -15826,11 +15708,10 @@ Width: 1400
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 86 58468 N 1 0 0 1 919 456 2
 Refer: 433 58854 N 1 0 0 1 75 -7 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1046 462 m 0,0,1
@@ -15874,11 +15755,10 @@ Width: 1071
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 320 58723 S 1 0 0 1 630 307 2
 Refer: 433 58854 N 1 0 0 1 -28 -79 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 654 194 m 0,0,1
@@ -15916,7 +15796,6 @@ Width: 884
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 475 -59 2
 Refer: 621 -1 N 1 0 0 1 0 0 2
@@ -15985,7 +15864,6 @@ Width: 913
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 S 1 0 0 1 159 590 2
 Refer: 190 58579 N 1 0 0 1 463 0 2
@@ -16070,12 +15948,11 @@ Width: 1104
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 130 58512 N 1 0 0 1 441 441 2
 Refer: 190 58579 N 1 0 0 1 539 -141 2
 Refer: 621 -1 N 1 0 0 1 49 -100 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 237 888 m 0,0,1
@@ -16163,11 +16040,10 @@ Width: 908
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 621 -1 N 1 0 0 1 27 55 2
 Refer: 320 58723 S 1 0 0 1 435 -7 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 17 46 m 0,0,1
@@ -16204,7 +16080,6 @@ Width: 337
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 48 157 m 4
@@ -16245,7 +16120,7 @@ LayerCount: 3
 Fore
 Refer: 190 58579 S 1 0 0 1 -267 -42 2
 Refer: 86 58468 S 1 0 0 1 -113 -211 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 157 -64 m 0,0,1
@@ -16285,7 +16160,7 @@ LayerCount: 3
 Fore
 Refer: 190 58579 S 1 0 0 1 -254 -41 2
 Refer: 320 58723 S 1 0 0 1 -209 -334 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 16 -128 m 0,0,1
@@ -16317,7 +16192,7 @@ Fore
 Refer: 190 58579 S 1 0 0 1 -207 -41 2
 Refer: 366 58773 S 1 0 0 1 -26 -224 2
 Refer: 320 58723 S 1 0 0 1 44 -497 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 209 -368 m 0,0,1
@@ -16359,7 +16234,7 @@ Fore
 Refer: 190 58579 S 1 0 0 1 -247 -52 2
 Refer: 366 58773 S 1 0 0 1 -79 -277 2
 Refer: 366 58773 S 1 0 0 1 21 -553 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 307.837 -257.881 m 0,0,1
@@ -16397,7 +16272,7 @@ Refer: 190 58579 S 1 0 0 1 -219 -44 2
 Refer: 366 58773 S 1 0 0 1 -77 -274 2
 Refer: 366 58773 S 1 0 0 1 -8 -524 2
 Refer: 366 58773 S 1 0 0 1 78 -758 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 265 -534 m 0,0,1
@@ -16437,7 +16312,7 @@ LayerCount: 3
 Fore
 Refer: 190 58579 S 1 0 0 1 -212 -48 2
 Refer: 366 58773 S 1 0 0 1 -39 -231 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 204 66 m 0,0,1
@@ -16474,7 +16349,7 @@ LayerCount: 3
 Fore
 Refer: 190 58579 S 1 0 0 1 -219 -42 2
 Refer: 384 58795 S 1 0 0 1 -174 -152 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 193 -80 m 0,0,1
@@ -16511,7 +16386,7 @@ LayerCount: 3
 Fore
 Refer: 85 58467 S 1 0 0 1 -213 -264 2
 Refer: 190 58579 S 1 0 0 1 -213 -46 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 328.173 -54 m 0,0,1
@@ -16584,7 +16459,7 @@ LayerCount: 3
 Fore
 Refer: 190 58579 S 1 0 0 1 -251 -24 2
 Refer: 190 58579 S 1 0 0 1 -96 -254 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 206 24 m 0,0,1
@@ -16620,7 +16495,7 @@ Fore
 Refer: 190 58579 S 1 0 0 1 -262 -39 2
 Refer: 190 58579 S 1 0 0 1 -90 -225 2
 Refer: 86 58468 S 1 0 0 1 102 -329 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 359 -276 m 0,0,1
@@ -16656,7 +16531,7 @@ Fore
 Refer: 85 58467 S 1 0 0 1 -150 -498 2
 Refer: 190 58579 S 1 0 0 1 -106 -270 2
 Refer: 190 58579 S 1 0 0 1 -254 -30 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 167 -542 m 0,0,1
@@ -16735,7 +16610,7 @@ Fore
 Refer: 190 58579 S 1 0 0 1 -274 -25 2
 Refer: 190 58579 S 1 0 0 1 -110 -275 2
 Refer: 190 58579 S 1 0 0 1 38 -521 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 350 -332 m 0,0,1
@@ -16772,7 +16647,7 @@ Refer: 190 58579 S 1 0 0 1 -254 -36 2
 Refer: 190 58579 S 1 0 0 1 -86 -237 2
 Refer: 190 58579 S 1 0 0 1 73 -427 2
 Refer: 366 58773 S 1 0 0 1 236 -619 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 547 -310 m 0,0,1
@@ -16812,7 +16687,7 @@ Refer: 190 58579 N 1 0 0 1 291 -910 2
 Refer: 190 58579 N 1 0 0 1 536 -730 2
 Refer: 190 58579 N 1 0 0 1 781 -550 2
 Refer: 190 58579 N 1 0 0 1 1026 -370 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1159 -300 m 0,0,1
@@ -16851,7 +16726,7 @@ Refer: 190 58579 S 1 0 0 1 -247 -32 2
 Refer: 190 58579 S 1 0 0 1 -102 -268 2
 Refer: 190 58579 S 1 0 0 1 43 -503 2
 Refer: 190 58579 S 1 0 0 1 188 -739 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 812 -334 m 0,0,1
@@ -16891,7 +16766,7 @@ Refer: 190 58579 S 1 0 0 1 -99 -264 2
 Refer: 190 58579 S 1 0 0 1 46 -499 2
 Refer: 190 58579 S 1 0 0 1 191 -735 2
 Refer: 190 58579 S 1 0 0 1 336 -970 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1121 -578 m 0,0,1
@@ -16935,7 +16810,7 @@ Refer: 190 58579 S 1 0 0 1 -249 -31 2
 Refer: 366 58773 S 1 0 0 1 -86 -247 2
 Refer: 366 58773 S 1 0 0 1 25 -511 2
 Refer: 190 58579 S 1 0 0 1 176 -819 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 461 -602 m 0,0,1
@@ -16978,7 +16853,7 @@ Fore
 Refer: 190 58579 S 1 0 0 1 -265 -24 2
 Refer: 366 58773 S 1 0 0 1 -104 -214 2
 Refer: 88 58470 S 1 0 0 1 59 -392 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 333.888 -244 m 0,0,1
@@ -17020,7 +16895,7 @@ Refer: 190 58579 S 1 0 0 1 -251 -42 2
 Refer: 366 58773 S 1 0 0 1 -124 -304 2
 Refer: 190 58579 S 1 0 0 1 31 -601 2
 Refer: 190 58579 S 1 0 0 1 160 -879 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 419 -526 m 0,0,1
@@ -17061,7 +16936,7 @@ Refer: 190 58579 S 1 0 0 1 -240 -30 2
 Refer: 366 58773 S 1 0 0 1 -125 -304 2
 Refer: 190 58579 S 1 0 0 1 42 -590 2
 Refer: 366 58773 S 1 0 0 1 157 -864 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 489 -638 m 0,0,1
@@ -17102,7 +16977,7 @@ Fore
 Refer: 190 58579 S 1 0 0 1 -247 -33 2
 Refer: 384 58795 S 1 0 0 1 -233 -220 2
 Refer: 384 58795 S 1 0 0 1 -115 -538 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 179 -296 m 0,0,1
@@ -17149,7 +17024,7 @@ Refer: 190 58579 S 1 0 0 1 -219 -44 2
 Refer: 384 58795 S 1 0 0 1 -161 -194 2
 Refer: 190 58579 S 1 0 0 1 77 -556 2
 Refer: 190 58579 S 1 0 0 1 246 -802 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 649 -590 m 0,0,1
@@ -17194,7 +17069,7 @@ Fore
 Refer: 190 58579 S 1 0 0 1 -230 -29 2
 Refer: 384 58795 S 1 0 0 1 -154 -177 2
 Refer: 190 58579 S 1 0 0 1 66 -585 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 389 -318 m 0,0,1
@@ -17230,7 +17105,6 @@ Width: 1379
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 576 132 m 4
@@ -17401,7 +17275,6 @@ Width: 1154
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 956 550 m 0
@@ -17524,7 +17397,6 @@ Width: 1288
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 947 358 m 0
@@ -17686,7 +17558,6 @@ Width: 1074
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 568 193 m 24
@@ -17796,7 +17667,6 @@ Width: 1093
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 592 178 m 24
@@ -17909,12 +17779,11 @@ Width: 1153
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 845 -232 2
 Refer: 190 58579 N 1 0 0 1 727 -12 2
 Refer: 220 58612 N 1 0 0 1 24 -22 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 983 -150 m 0,0,1
@@ -17967,7 +17836,6 @@ Width: 1248
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 870 683 m 24
@@ -18108,7 +17976,7 @@ LayerCount: 3
 Fore
 Refer: 200 58589 N 1 0 0 1 1032 91 2
 Refer: 464 58615 N 1 0 0 1 0 0 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1154 -80 m 0,0,1
@@ -18160,7 +18028,6 @@ Width: 1472
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 563 338 m 0
@@ -18300,7 +18167,6 @@ Width: 1482
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 817 342 m 132
@@ -18707,7 +18573,6 @@ Width: 1334
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1136 455 m 0
@@ -19581,7 +19446,6 @@ Width: 1516
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1209 505 m 0
@@ -19888,7 +19752,7 @@ SplineSet
  1042 647 1030 632 1019 616 c 0
 EndSplineSet
 Refer: 496 58913 N 1 0 0 1 1731 466 2
-Validated: 99361
+Validated: 33825
 Layer: 2
 SplineSet
 1819.35 221.815 m 0,0,1
@@ -19972,7 +19836,6 @@ Width: 1322
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 730 247 m 0
@@ -20110,7 +19973,6 @@ Width: 1352
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1219 479 m 24
@@ -20290,12 +20152,11 @@ Width: 1694
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 1208 -247 2
 Refer: 190 58579 N 1 0 0 1 1028 5 2
 Refer: 235 58629 N 1 0 0 1 55 17 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1226 -218 m 0,0,1
@@ -20359,13 +20220,12 @@ Width: 1486
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 1067 -394 2
 Refer: 366 58773 N 1 0 0 1 1007 -180 2
 Refer: 190 58579 N 1 0 0 1 976 72 2
 Refer: 235 58629 N 1 0 0 1 15 58 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1051.84 -357 m 0,0,1
@@ -20433,12 +20293,11 @@ Width: 1473
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 235 58629 N 1 0 0 1 -56 23 2
 Refer: 190 58579 N 1 0 0 1 991 59 2
 Refer: 320 58723 S 1 0 0 1 1108 -232 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1069.54 -76.666 m 0,0,1
@@ -20499,12 +20358,11 @@ Width: 1542
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 1037 -131 2
 Refer: 366 58773 N 1 0 0 1 1038 105 2
 Refer: 235 58629 N 1 0 0 1 23 31 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1036 -91 m 0,0,1
@@ -20566,12 +20424,11 @@ Width: 1535
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 320 58723 S 1 0 0 1 1080 -170 2
 Refer: 366 58773 N 1 0 0 1 1024 103 2
 Refer: 235 58629 N 1 0 0 1 -21 33 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1130 -85 m 0,0,1
@@ -20640,12 +20497,11 @@ Width: 1597
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 S 1 0 0 1 975 -50 2
 Refer: 384 58795 N 1 0 0 1 911 199 2
 Refer: 235 58629 N 1 0 0 1 22 40 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1071 -27 m 0,0,1
@@ -20721,7 +20577,6 @@ Width: 1468
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1056 680 m 24
@@ -20875,7 +20730,6 @@ Width: 1632
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 570 30 m 8
@@ -21028,7 +20882,7 @@ Fore
 Refer: 190 58579 N 1 0 0 1 1236 -8 2
 Refer: 190 58579 S 1 0 0 1 1138 248 2
 Refer: 243 58637 N 1 0 0 1 -34 40 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1140.72 76.5596 m 0,0,1
@@ -21095,7 +20949,7 @@ Fore
 Refer: 366 58773 N 1 0 0 1 1223 279 2
 Refer: 366 58773 N 1 0 0 1 1270 81 2
 Refer: 243 58637 N 1 0 0 1 0 0 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1261 72 m 0,0,1
@@ -21159,7 +21013,6 @@ Width: 1755
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 627 47 m 8
@@ -21323,7 +21176,6 @@ Width: 1902
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1183 268 m 24
@@ -21511,7 +21363,6 @@ Width: 1896
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 933 420 m 4
@@ -21718,12 +21569,11 @@ Width: 1664
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 412 58824 N 1 0 0 1 794 603 2
 Refer: 190 58579 S 1 0 0 1 68 -81 2
 Refer: 622 -1 N 1 0 0 1 0 0 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 857 492 m 0,0,1
@@ -21858,7 +21708,7 @@ Fore
 Refer: 1 58368 N 1 0 0 1 688 794 2
 Refer: 190 58579 N 1 0 0 1 64 -21 2
 Refer: 622 -1 N 1 0 0 1 -46 142 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 864 734 m 0,0,1
@@ -21910,7 +21760,7 @@ Fore
 Refer: 623 -1 N 1 0 0 1 -105 89 2
 Refer: 190 58579 N 1 0 0 1 77 -7 2
 Refer: 1 58368 N 1 0 0 1 598 630 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 777 562 m 0,0,1
@@ -21964,7 +21814,7 @@ Fore
 Refer: 35 58405 N 1 0 0 1 598 739 2
 Refer: 622 -1 N 1 0 0 1 -138 102 2
 Refer: 190 58579 N 1 0 0 1 -14 -17 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 869 594 m 0,0,1
@@ -22013,7 +21863,7 @@ Fore
 Refer: 622 -1 N 1 0 0 1 -138 102 2
 Refer: 190 58579 N 1 0 0 1 -14 -17 2
 Refer: 44 58418 N 1 0 0 1 547 718 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 627 462 m 0,0,1
@@ -22072,7 +21922,7 @@ Fore
 Refer: 622 -1 N 1 0 0 1 -138 102 2
 Refer: 190 58579 N 1 0 0 1 -14 -17 2
 Refer: 30 58400 N 1 0 0 1 631 748 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1150 722 m 0,0,1
@@ -22143,7 +21993,7 @@ Refer: 622 -1 N 1 0 0 1 -138 102 2
 Refer: 190 58579 N 1 0 0 1 -14 -17 2
 Refer: 30 58400 N 1 0 0 1 631 748 2
 Refer: 94 58476 N 1 0 0 1 989 1571 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1606 1934 m 0,0,1
@@ -22205,7 +22055,7 @@ Fore
 Refer: 31 58401 N 1 0 0 1 615 879 2
 Refer: 622 -1 N 1 0 0 1 -120 147 2
 Refer: 190 58579 N 1 0 0 1 -14 -17 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1185 696 m 0,0,1
@@ -22263,12 +22113,11 @@ Width: 1482
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 428 58848 N 1 0 0 1 602 656 2
 Refer: 622 -1 N 1 0 0 1 -87 86 2
 Refer: 190 58579 N 1 0 0 1 -16 -55 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1015 346 m 0,0,1
@@ -22453,12 +22302,11 @@ Width: 1314
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 428 58848 N 1 0 0 1 418 477 2
 Refer: 623 -1 N 1 0 0 1 -137 61 2
 Refer: 190 58579 N 1 0 0 1 -11 -37 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 656 454 m 0,0,1
@@ -22506,7 +22354,7 @@ Fore
 Refer: 428 58848 N 1 0 0 1 1062 941 2
 Refer: 428 58848 N 1 0 0 1 -33 -87 2
 Refer: 623 -1 N 1 0 0 1 391 554 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1436 1130 m 0,0,1
@@ -22563,12 +22411,11 @@ Width: 1424
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 622 -1 N 1 0 0 1 -45 116 2
 Refer: 190 58579 N 1 0 0 1 29 -23 2
 Refer: 431 58852 N 1 0 0 1 733 721 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1275 1152 m 0,0,1
@@ -22648,12 +22495,11 @@ Width: 1636
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 412 58824 N 1 0 0 1 794 603 2
 Refer: 190 58579 N 1 0 0 1 100 -94 2
 Refer: 623 -1 N 1 0 0 1 0 0 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 889 508 m 0,0,1
@@ -22719,12 +22565,11 @@ Width: 1358
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 623 -1 N 1 0 0 1 -3 36 2
 Refer: 366 58773 N 1 0 0 1 62 2 2
 Refer: 431 58852 N 1 0 0 1 739 496 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1031 1058 m 0,0,1
@@ -22774,11 +22619,10 @@ Width: 1718
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 168 58555 S 1 0 0 1 512 -74 2
 Refer: 366 58773 N 1 0 0 1 161 19 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 645 0 m 0,0,1
@@ -22827,12 +22671,11 @@ Width: 2258
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 622 -1 N 0.939693 -0.34202 0.34202 0.939693 358 628 2
 Refer: 412 58824 N 1 0 0 1 64 29 2
 Refer: 428 58848 N 1 0 0 1 1254 895 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1152 1054 m 0,0,1
@@ -22879,7 +22722,6 @@ Width: 1877
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 623 -1 N 0.939693 -0.34202 0.34202 0.939693 312 617 2
 Refer: 428 58848 N 1 0 0 1 -23 -79 2
@@ -22937,12 +22779,11 @@ Width: 1848
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 623 -1 N 1 0 0 1 326 536 2
 Refer: 428 58848 S 1 0 0 1 -33 -56 2
 Refer: 412 58824 N 1 0 0 1 1010 994 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1247 1262 m 0,0,1
@@ -22993,11 +22834,10 @@ Width: 2144
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 165 58552 N 1 0 0 1 965 544 2
 Refer: 412 58824 N 1 0 0 1 180 30 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1083 604 m 0,0,1
@@ -23043,7 +22883,7 @@ Fore
 Refer: 190 58579 N 1 0 0 1 -40 -47 2
 Refer: 190 58579 N 1 0 0 1 199 181 2
 Refer: 35 58405 N 1 0 0 1 519 432 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 817 386 m 0,0,1
@@ -23103,13 +22943,12 @@ Width: 1417
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 N 1 0 0 1 1091 1100 2
 Refer: 35 58405 N 1 0 0 1 521 371 2
 Refer: 190 58579 N 1 0 0 1 179 75 2
 Refer: 190 58579 N 1 0 0 1 -53 -108 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 977 1466 m 0,0,1
@@ -23195,7 +23034,7 @@ Refer: 190 58579 N 1 0 0 1 256 158 2
 Refer: 190 58579 N 1 0 0 1 501 338 2
 Refer: 190 58579 N 1 0 0 1 746 518 2
 Refer: 412 58824 N 1 0 0 1 1174 830 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1514 882 m 0,0,1
@@ -23244,7 +23083,7 @@ Refer: 190 58579 N 1 0 0 1 262 158 2
 Refer: 190 58579 N 1 0 0 1 507 338 2
 Refer: 190 58579 N 1 0 0 1 752 518 2
 Refer: 428 58848 N 1 0 0 1 1009 712 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1796 820 m 0,0,1
@@ -23298,7 +23137,7 @@ Refer: 190 58579 N 1 0 0 1 492 400 2
 Refer: 190 58579 N 1 0 0 1 251 205 2
 Refer: 190 58579 N 1 0 0 1 -9 -14 2
 Refer: 412 58824 N 1 0 0 1 881 714 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1202.84 669.391 m 0,0,1
@@ -23336,12 +23175,11 @@ Width: 1461
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 108 -45 2
 Refer: 190 58579 N 1 0 0 1 340 186 2
 Refer: 412 58824 N 1 0 0 1 642 463 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 584.264 434.789 m 0,0,1
@@ -23372,12 +23210,11 @@ Width: 1405
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 428 58848 N 1 0 0 1 504 272 2
 Refer: 190 58579 N 1 0 0 1 219 86 2
 Refer: 190 58579 N 1 0 0 1 -1 -92 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 579 466 m 0,0,1
@@ -23431,7 +23268,6 @@ Width: 1312
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 431 58852 S 1 0 0 1 616 534 2
 Refer: 190 58579 S 1 0 0 1 167 152 2
@@ -23493,7 +23329,7 @@ LayerCount: 3
 Fore
 Refer: 369 58779 N 1 0 0 1 -56 204 2
 Refer: 16 58385 N 1 0 0 1 460 308 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 479 370 m 0,0,1
@@ -23579,7 +23415,7 @@ LayerCount: 3
 Fore
 Refer: 19 58388 N 1 0 0 1 442 338 2
 Refer: 369 58779 N 1 0 0 1 -60 208 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1740.42 1142 m 0,0,1
@@ -23649,7 +23485,6 @@ Width: 1244
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 84 58466 N 1 0 0 1 557 99 2
 Refer: 366 58773 S 1 0 0 1 146 -37 2
@@ -23700,11 +23535,10 @@ Width: 1822
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 321 58724 N 1 0 0 1 887 207 2
 Refer: 384 58795 N 1 0 0 1 73 34 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 971 404 m 0,0,1
@@ -23755,7 +23589,6 @@ Width: 1568
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 139 58521 S 1 0 0 1 513 134 2
 Refer: 366 58773 N 1 0 0 1 44 36 2
@@ -23796,7 +23629,7 @@ LayerCount: 3
 Fore
 Refer: 366 58773 N 1 0 0 1 54 10 2
 Refer: 217 58609 N 1 0 0 1 514 262 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 541 270 m 0,0,1
@@ -23845,11 +23678,10 @@ Width: 1731
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 219 58611 N 1 0 0 1 535 218 2
 Refer: 366 58773 N 1 0 0 1 98 43 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 664 282 m 0,0,1
@@ -23889,11 +23721,10 @@ Width: 1719
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 222 58614 N 1 0 0 1 485 89 2
 Refer: 366 58773 N 1 0 0 1 63 13 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1616 982 m 0,0,1
@@ -23952,7 +23783,7 @@ LayerCount: 3
 Fore
 Refer: 366 58773 N 1 0 0 1 22 2 2
 Refer: 464 58615 N 1 0 0 1 516 108 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 560 100 m 0,0,1
@@ -24000,11 +23831,10 @@ Width: 1965
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 200 58589 N 1 0 0 1 1778 281 2
 Refer: 286 58687 N 1 0 0 1 32 -6 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1674 10 m 0,0,1
@@ -24063,13 +23893,12 @@ Width: 2283
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 56 66 2
 Refer: 366 58773 N 1 0 0 1 1756 376 2
 Refer: 366 58773 N 1 0 0 1 1806 114 2
 Refer: 243 58637 N 1 0 0 1 484 138 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1786 142 m 0,0,1
@@ -24141,13 +23970,12 @@ Width: 2133
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 320 58723 S 1 0 0 1 1577 -40 2
 Refer: 190 58579 N 1 0 0 1 1377 177 2
 Refer: 235 58629 N 1 0 0 1 370 135 2
 Refer: 366 58773 N 1 0 0 1 -122 9 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1460 -62 m 0,0,1
@@ -24214,7 +24042,6 @@ Width: 1918
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 62 -13 2
 Refer: 225 58618 S 1 0 0 1 436 58 2
@@ -24356,7 +24183,7 @@ LayerCount: 3
 Fore
 Refer: 366 58773 N 1 0 0 1 100 24 2
 Refer: 227 58620 N 1 0 0 1 456 204 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 566 252 m 0,0,1
@@ -24422,7 +24249,7 @@ LayerCount: 3
 Fore
 Refer: 228 58621 S 1 0 0 1 492 252 2
 Refer: 369 58779 N 1 0 0 1 -60 207 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 482 428 m 0,0,1
@@ -24490,7 +24317,7 @@ LayerCount: 3
 Fore
 Refer: 369 58779 N 1 0 0 1 -60 196 2
 Refer: 229 58622 N 1 0 0 1 484 316 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 428 450 m 0,0,1
@@ -24577,7 +24404,7 @@ LayerCount: 3
 Fore
 Refer: 369 58779 N 1 0 0 1 -63 219 2
 Refer: 232 58625 N 1 0 0 1 447 177 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 558 200 m 0,0,1
@@ -24651,7 +24478,7 @@ LayerCount: 3
 Fore
 Refer: 369 58779 N 1 0 0 1 -24 219 2
 Refer: 233 58626 N 1 0 0 1 537 189 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 2164 554 m 0,0,1
@@ -24743,11 +24570,10 @@ Width: 1812
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 234 58628 N 1 0 0 1 425 138 2
 Refer: 366 58773 N 1 0 0 1 42 34 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 485 294 m 0,0,1
@@ -24797,11 +24623,10 @@ Width: 1793
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 235 58629 N 1 0 0 1 471 76 2
 Refer: 366 58773 N 1 0 0 1 44 38 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 619 208 m 0,0,1
@@ -24857,13 +24682,12 @@ Width: 1999
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 1570 -150 2
 Refer: 190 58579 N 1 0 0 1 1400 52 2
 Refer: 235 58629 N 1 0 0 1 400 34 2
 Refer: 366 58773 N 1 0 0 1 36 16 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1666 -218 m 0,0,1
@@ -24934,14 +24758,13 @@ Width: 2133
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 1646 -295 2
 Refer: 366 58773 N 1 0 0 1 1591 -90 2
 Refer: 190 58579 N 1 0 0 1 1520 95 2
 Refer: 235 58629 N 1 0 0 1 505 43 2
 Refer: 366 58773 N 1 0 0 1 12 3 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1519 -345 m 4,0,1
@@ -25019,7 +24842,7 @@ LayerCount: 3
 Fore
 Refer: 366 58773 N 1 0 0 1 26 -12 2
 Refer: 243 58637 N 1 0 0 1 390 110 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 485 64 m 0,0,1
@@ -25078,12 +24901,11 @@ Width: 2028
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 1624 83 2
 Refer: 190 58579 N 1 0 0 1 1561 343 2
 Refer: 301 58702 N 1 0 0 1 0 0 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1588 131 m 0,0,1
@@ -25153,13 +24975,12 @@ Width: 2157
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 83 -21 2
 Refer: 235 58629 N 1 0 0 1 525 73 2
 Refer: 384 58795 N 1 0 0 1 1458 168 2
 Refer: 384 58795 S 1 0 0 1 1520 -83 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1581 -27 m 0,0,1
@@ -25241,7 +25062,6 @@ Width: 2184
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 242 58636 S 1 0 0 1 591 62 2
 Refer: 366 58773 N 1 0 0 1 93 36 2
@@ -25310,7 +25130,7 @@ LayerCount: 3
 Fore
 Refer: 366 58773 N 1 0 0 1 104 16 2
 Refer: 246 58640 N 1 0 0 1 552 134 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 674 158 m 0,0,1
@@ -25377,7 +25197,7 @@ LayerCount: 3
 Fore
 Refer: 366 58773 N 1 0 0 1 88 20 2
 Refer: 247 58641 N 1 0 0 1 518 158 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 723 258 m 0,0,1
@@ -25447,7 +25267,6 @@ Width: 1530
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 1 58368 N 1 0 0 1 660 633 2
 Refer: 366 58773 N 1 0 0 1 230 237 2
@@ -25508,7 +25327,7 @@ Fore
 Refer: 366 58773 N 1 0 0 1 67 -17 2
 Refer: 366 58773 N 1 0 0 1 355 233 2
 Refer: 35 58405 N 1 0 0 1 687 485 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1171 566 m 0,0,1
@@ -25557,7 +25376,7 @@ Fore
 Refer: 366 58773 N 1 0 0 1 26 -17 2
 Refer: 366 58773 N 1 0 0 1 286 213 2
 Refer: 44 58418 N 1 0 0 1 626 415 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 913 458 m 0,0,1
@@ -25638,12 +25457,11 @@ Width: 1684
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 337 58741 N 1 0 0 1 697 367 2
 Refer: 190 58579 N 1 0 0 1 281 156 2
 Refer: 190 58579 N 1 0 0 1 1 -39 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 853 592 m 0,0,1
@@ -25697,7 +25515,7 @@ Refer: 366 58773 N 1 0 0 1 89 -23 2
 Refer: 366 58773 N 1 0 0 1 327 171 2
 Refer: 366 58773 N 1 0 0 1 639 353 2
 Refer: 412 58824 N 1 0 0 1 1141 598 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1188 564 m 0,0,1
@@ -25742,7 +25560,7 @@ Refer: 366 58773 S 1 0 0 1 87 -23 2
 Refer: 366 58773 S 1 0 0 1 325 171 2
 Refer: 366 58773 S 1 0 0 1 637 353 2
 Refer: 428 58848 S 1 0 0 1 972 488 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1655 684 m 0,0,1
@@ -25795,7 +25613,7 @@ Refer: 366 58773 N 1 0 0 1 49 27 2
 Refer: 366 58773 N 1 0 0 1 287 221 2
 Refer: 366 58773 N 1 0 0 1 599 403 2
 Refer: 431 58852 N 1 0 0 1 982 687 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1157 1268 m 0,0,1
@@ -25847,12 +25665,11 @@ Width: 1591
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 412 58824 N 1 0 0 1 802 514 2
 Refer: 366 58773 N 1 0 0 1 492 202 2
 Refer: 366 58773 N 1 0 0 1 227 -29 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 891 630 m 0,0,1
@@ -25924,7 +25741,7 @@ Fore
 Refer: 366 58773 N 1 0 0 1 408 290 2
 Refer: 366 58773 N 1 0 0 1 143 59 2
 Refer: 428 58848 N 1 0 0 1 696 460 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1029 488 m 0,0,1
@@ -25995,12 +25812,11 @@ Width: 1186
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 278 248 2
 Refer: 366 58773 N 1 0 0 1 41 -13 2
 Refer: 431 58852 N 1 0 0 1 580 577 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 878 1082 m 0,0,1
@@ -26044,7 +25860,6 @@ Width: 352
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 43 116 m 28
@@ -26099,7 +25914,6 @@ Width: 429
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 296 -136 m 4
@@ -26237,7 +26051,6 @@ Width: 407
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 115 -42 m 28
@@ -26293,7 +26106,6 @@ Width: 849
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 322 274 m 4
@@ -26383,7 +26195,6 @@ Width: 820
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 547 -346 m 0
@@ -26489,7 +26300,6 @@ Width: 1053
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 N 1 0 0 1 764 634 2
 Refer: 321 58724 N 1 0 0 1 8 -5 2
@@ -26564,7 +26374,7 @@ Fore
 Refer: 130 58512 N 1 0 0 1 957 848 2
 Refer: 94 58476 N 1 0 0 1 -7 404 2
 Refer: 321 58724 N 1 0 0 1 377 59 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1105 796 m 0,0,1
@@ -26630,7 +26440,7 @@ LayerCount: 3
 Fore
 Refer: 321 58724 N 1 0 0 1 20 4 2
 Refer: 130 58512 N 1 0 0 1 420 970 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 336 1182 m 0,0,1
@@ -26703,7 +26513,7 @@ LayerCount: 3
 Fore
 Refer: 366 58773 N 1 0 0 1 951 30 2
 Refer: 332 58736 N 1 0 0 1 0 57 2
-Validated: 98313
+Validated: 32777
 Layer: 2
 SplineSet
 1535 158 m 0,0,1
@@ -26781,88 +26591,87 @@ Width: 1392
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
-684 489 m 0
- 674 511 660 519 636 522 c 0
- 634 522 633 522 631 522 c 0
- 603 522 567 493 547 474 c 0
- 514 443 502 407 486 364 c 0
- 472 326 477 302 471 262 c 0
- 467 235 464 216 450 193 c 24
- 424 151 412 130 372 102 c 0
- 324 68 296 42 237 36 c 16
- 228 35 219 34 211 34 c 0
- 172 34 142 47 107 74 c 0
- 80 95 64 120 64 151 c 0
- 64 157 65 163 66 170 c 8
- 75 214 109 226 143 257 c 24
- 158 271 170 278 190 283 c 24
- 195 284 195 276 195 271 c 16
- 195 260 191 253 191 243 c 0
- 191 241 191 240 191 238 c 8
- 193 221 194 210 205 197 c 24
- 218 181 230 177 248 168 c 24
- 270 156 284 149 308 144 c 0
- 310 144 312 143 314 143 c 0
- 324 143 336 147 339 154 c 0
- 366 211 363 248 388 306 c 0
- 414 367 421 404 463 456 c 0
- 510 515 546 539 608 583 c 24
- 646 610 670 624 714 636 c 16
- 721 638 728 639 734 639 c 0
- 746 639 758 635 768 626 c 8
- 795 604 807 584 816 551 c 16
- 820 538 821 527 821 516 c 0
- 821 500 818 485 813 466 c 8
- 803 427 787 409 771 372 c 24
- 763 352 755 341 752 320 c 16
- 752 317 752 315 752 312 c 0
- 752 303 753 295 761 290 c 0
- 768 285 776 282 783 282 c 0
- 800 287 l 8
- 819 298 824 312 835 331 c 24
- 869 393 878 427 915 494 c 0
- 958 571 989 624 1010 652 c 0
- 1024 672 1037 688 1078 736 c 0
- 1098 759 1098 759 1152 803 c 0
- 1176 822 1233 855 1236 856 c 0
- 1247 861 1256 863 1264 863 c 0
- 1268 863 1273 863 1276 861 c 0
- 1283 858 1294 847 1305 828 c 0
- 1313 814 1315 802 1315 793 c 0
- 1315 786 1314 755 1300 722 c 0
- 1266 641 1210 520 1133 361 c 0
- 1132 359 1126 351 1115 339 c 0
- 1107 331 1103 326 1102 326 c 0
- 1101 325 1090 323 1071 320 c 0
- 1058 318 1052 317 1051 317 c 0
- 1040 317 1033 318 1030 321 c 0
- 1026 325 1026 331 1029 339 c 0
- 1033 350 1043 367 1057 390 c 0
- 1088 440 1141 524 1153 555 c 0
- 1165 585 1175 616 1181 647 c 0
- 1182 653 1183 659 1183 665 c 0
- 1183 674 1182 684 1180 693 c 0
- 1179 702 1176 712 1169 717 c 0
- 1165 720 1159 717 1155 715 c 0
- 1149 712 1143 705 1138 700 c 0
- 1125 686 1113 671 1102 655 c 0
- 1088 634 1074 613 1062 591 c 0
- 1047 564 1035 536 1021 509 c 0
- 978 428 957 398 912 329 c 24
- 892 299 884 278 857 255 c 24
- 817 221 791 204 742 185 c 16
- 723 178 708 173 691 173 c 0
- 680 173 669 175 657 179 c 8
- 640 184 637 201 635 218 c 16
- 634 224 634 229 634 234 c 0
- 634 258 640 276 646 303 c 0
- 652 329 657 323 661 350 c 0
- 661 352 684 411 684 413 c 0
- 687 430 691 444 691 459 c 0
- 691 469 689 478 684 489 c 0
+684 489 m 4
+ 674 511 660 519 636 522 c 4
+ 634 522 633 522 631 522 c 4
+ 603 522 567 493 547 474 c 4
+ 514 443 502 407 486 364 c 4
+ 472 326 477 302 471 262 c 4
+ 467 235 464 216 450 193 c 28
+ 424 151 412 130 372 102 c 4
+ 324 68 296 42 237 36 c 20
+ 228 35 219 34 211 34 c 4
+ 172 34 142 47 107 74 c 4
+ 80 95 64 120 64 151 c 4
+ 64 157 65 163 66 170 c 12
+ 75 214 109 226 143 257 c 28
+ 158 271 170 278 190 283 c 28
+ 195 284 195 276 195 271 c 20
+ 195 260 191 253 191 243 c 4
+ 191 241 191 240 191 238 c 12
+ 193 221 194 210 205 197 c 28
+ 218 181 230 177 248 168 c 28
+ 270 156 284 149 308 144 c 4
+ 310 144 312 143 314 143 c 4
+ 324 143 336 147 339 154 c 4
+ 366 211 363 248 388 306 c 4
+ 414 367 421 404 463 456 c 4
+ 510 515 546 539 608 583 c 28
+ 646 610 670 624 714 636 c 20
+ 721 638 728 639 734 639 c 4
+ 746 639 758 635 768 626 c 12
+ 795 604 807 584 816 551 c 20
+ 820 538 821 527 821 516 c 4
+ 821 500 818 485 813 466 c 12
+ 803 427 787 409 771 372 c 28
+ 763 352 755 341 752 320 c 20
+ 752 317 752 315 752 312 c 4
+ 752 303 753 295 761 290 c 4
+ 768 285 776 282 783 282 c 4
+ 800 287 l 12
+ 819 298 824 312 835 331 c 28
+ 869 393 878 427 915 494 c 4
+ 958 571 989 624 1010 652 c 4
+ 1024 672 1037 688 1078 736 c 4
+ 1098 759 1098 759 1152 803 c 4
+ 1176 822 1233 855 1236 856 c 4
+ 1247 861 1256 863 1264 863 c 4
+ 1268 863 1273 863 1276 861 c 4
+ 1283 858 1294 847 1305 828 c 4
+ 1313 814 1315 802 1315 793 c 4
+ 1315 786 1314 755 1300 722 c 4
+ 1266 641 1210 520 1133 361 c 4
+ 1132 359 1126 351 1115 339 c 4
+ 1107 331 1103 326 1102 326 c 4
+ 1101 325 1090 323 1071 320 c 4
+ 1058 318 1052 317 1051 317 c 4
+ 1040 317 1033 318 1030 321 c 4
+ 1026 325 1026 331 1029 339 c 4
+ 1033 350 1043 367 1057 390 c 4
+ 1088 440 1141 524 1153 555 c 4
+ 1165 585 1175 616 1181 647 c 4
+ 1182 653 1183 659 1183 665 c 4
+ 1183 674 1182 684 1180 693 c 4
+ 1179 702 1176 712 1169 717 c 4
+ 1165 720 1159 717 1155 715 c 4
+ 1149 712 1143 705 1138 700 c 4
+ 1125 686 1113 671 1102 655 c 4
+ 1088 634 1074 613 1062 591 c 4
+ 1047 564 1035 536 1021 509 c 4
+ 978 428 957 398 912 329 c 28
+ 892 299 884 278 857 255 c 28
+ 817 221 791 204 742 185 c 20
+ 723 178 708 173 691 173 c 4
+ 680 173 669 175 657 179 c 12
+ 640 184 637 201 635 218 c 20
+ 634 224 634 229 634 234 c 4
+ 634 258 640 276 646 303 c 4
+ 652 329 657 323 661 350 c 4
+ 661 352 684 411 684 413 c 4
+ 687 430 691 444 691 459 c 4
+ 691 469 689 478 684 489 c 4
 EndSplineSet
 Validated: 33
 Layer: 2
@@ -26910,59 +26719,128 @@ EndChar
 
 StartChar: toEclEcl
 Encoding: 58731 58731 328
-Width: 2058
+Width: 1889
 VWidth: 0
 Flags: HW
 LayerCount: 3
 Fore
 SplineSet
-926 454 m 0
- 883 373 845 328 777 263 c 24
- 757 243 735 247 707 244 c 24
- 679 241 661 239 635 249 c 24
- 619 255 610 265 606 282 c 24
- 601 303 608 316 613 337 c 16
- 615 346 616 355 616 363 c 0
- 616 382 611 397 601 417 c 8
- 590 438 576 452 552 455 c 16
- 546 456 541 456 536 456 c 0
- 515 456 497 449 479 433 c 8
- 446 402 436 375 420 332 c 24
- 406 294 411 270 405 230 c 0
- 401 203 398 184 384 161 c 24
- 358 119 346 98 306 70 c 0
- 258 36 230 10 171 4 c 16
- 162 3 153 2 145 2 c 0
- 106 2 76 15 41 42 c 0
- 14 63 -2 88 -2 119 c 0
- -2 125 -1 131 0 138 c 8
- 9 182 43 194 77 225 c 24
- 92 239 104 246 124 251 c 24
- 129 252 129 244 129 239 c 16
- 129 228 125 221 125 211 c 0
- 125 209 125 208 125 206 c 8
- 127 189 128 178 139 165 c 24
- 152 149 164 145 182 136 c 24
- 204 124 218 117 242 112 c 0
- 244 112 246 111 248 111 c 0
- 258 111 270 115 273 122 c 0
- 300 179 297 216 322 274 c 0
- 348 335 355 372 397 424 c 0
- 444 483 480 507 542 551 c 24
- 580 578 604 592 648 604 c 16
- 655 606 662 607 668 607 c 0
- 680 607 692 603 702 594 c 8
- 729 572 741 552 750 519 c 16
- 754 506 755 494 755 483 c 0
- 755 468 752 453 747 434 c 8
- 743 418 739 408 743 392 c 24
- 745 384 752.176957114 381.607680962 760 379 c 0
- 766 377 779 378 786 385 c 24
- 804 403 810.506493506 422 820 439 c 0
- 823.436329196 445.153426699 826.79602221 451.153581035 830.080099767 456.999952645 c 0
- 867.890843728 524.311292329 895.678207282 571.237609709 915 597 c 1024
+1138 363 m 4
+ 1138 360 1138 358 1138 355 c 4
+ 1138 346 1139 338 1147 333 c 4
+ 1154 328 1162 325 1169 325 c 4
+ 1186 330 l 12
+ 1205 341 1210 355 1221 374 c 28
+ 1255 436 1264 470 1301 537 c 4
+ 1344 614 1375 667 1396 695 c 4
+ 1410 715 1423 731 1464 779 c 4
+ 1484 802 1484 802 1538 846 c 4
+ 1562 865 1619 898 1622 899 c 4
+ 1633 904 1642 906 1650 906 c 4
+ 1654 906 1659 906 1662 904 c 4
+ 1669 901 1680 890 1691 871 c 4
+ 1699 857 1701 845 1701 836 c 4
+ 1701 829 1700 798 1686 765 c 4
+ 1652 684 1596 563 1519 404 c 4
+ 1518 402 1512 394 1501 382 c 4
+ 1493 374 1489 369 1488 369 c 4
+ 1487 368 1476 366 1457 363 c 4
+ 1444 361 1438 360 1437 360 c 4
+ 1426 360 1419 361 1416 364 c 4
+ 1412 368 1412 374 1415 382 c 4
+ 1419 393 1429 410 1443 433 c 4
+ 1474 483 1527 567 1539 598 c 4
+ 1551 628 1561 659 1567 690 c 4
+ 1568 696 1569 702 1569 708 c 4
+ 1569 717 1568 727 1566 736 c 4
+ 1565 745 1562 755 1555 760 c 4
+ 1551 763 1545 760 1541 758 c 4
+ 1535 755 1529 748 1524 743 c 4
+ 1511 729 1499 714 1488 698 c 4
+ 1474 677 1460 656 1448 634 c 4
+ 1433 607 1421 579 1407 552 c 4
+ 1364 471 1343 441 1298 372 c 28
+ 1278 342 1270 321 1243 298 c 28
+ 1203 264 1177 247 1128 228 c 20
+ 1109 221 1094 216 1077 216 c 4
+ 1066 216 1055 218 1043 222 c 12
+ 1026 227 1023 244 1021 261 c 20
+ 1020 267 1020 272 1020 277 c 4
+ 1020 301 1026 319 1032 346 c 4
+ 1034.04388846 354.856849976 1089 502 1101 533 c 4
+ 1113 563 1123 594 1129 625 c 4
+ 1130 631 1131 637 1131 643 c 4
+ 1131 652 1130 662 1128 671 c 4
+ 1127 680 1124 690 1117 695 c 4
+ 1113 698 1107 695 1103 693 c 4
+ 1097 690 1091 683 1086 678 c 4
+ 1073 664 1061 649 1050 633 c 4
+ 1036 612 1022 591 1010 569 c 4
+ 995 542 983 514 969 487 c 4
+ 926 406 905 376 860 307 c 28
+ 840 277 832 256 805 233 c 28
+ 765 199 739 182 690 163 c 20
+ 671 156 656 151 639 151 c 4
+ 628 151 617 153 605 157 c 12
+ 588 162 585 179 583 196 c 20
+ 582 202 582 207 582 212 c 4
+ 582 236 588 254 594 281 c 4
+ 600 307 605 301 609 328 c 4
+ 609 330 632 389 632 391 c 4
+ 635 408 639 422 639 437 c 4
+ 639 447 637 456 632 467 c 4
+ 622 489 608 497 584 500 c 4
+ 582 500 581 500 579 500 c 4
+ 551 500 515 471 495 452 c 4
+ 462 421 450 385 434 342 c 4
+ 420 304 425 280 419 240 c 4
+ 415 213 412 194 398 171 c 28
+ 372 129 360 108 320 80 c 4
+ 272 46 244 20 185 14 c 20
+ 176 13 167 12 159 12 c 4
+ 120 12 90 25 55 52 c 4
+ 28 73 12 98 12 129 c 4
+ 12 135 13 141 14 148 c 12
+ 23 192 57 204 91 235 c 28
+ 106 249 118 256 138 261 c 28
+ 143 262 143 254 143 249 c 20
+ 143 238 139 231 139 221 c 4
+ 139 219 139 218 139 216 c 12
+ 141 199 142 188 153 175 c 28
+ 166 159 178 155 196 146 c 28
+ 218 134 232 127 256 122 c 4
+ 258 122 260 121 262 121 c 4
+ 272 121 284 125 287 132 c 4
+ 314 189 311 226 336 284 c 4
+ 362 345 369 382 411 434 c 4
+ 458 493 494 517 556 561 c 28
+ 594 588 618 602 662 614 c 20
+ 669 616 676 617 682 617 c 4
+ 694 617 706 613 716 604 c 12
+ 743 582 755 562 764 529 c 20
+ 768 516 769 505 769 494 c 4
+ 769 478 766 463 761 444 c 12
+ 751 405 735 387 719 350 c 28
+ 711 330 703 319 700 298 c 20
+ 700 295 700 293 700 290 c 4
+ 700 281 701 273 709 268 c 4
+ 716 263 724 260 731 260 c 4
+ 748 265 l 12
+ 767 276 772 290 783 309 c 28
+ 817 371 826 405 863 472 c 4
+ 906 549 937 602 958 630 c 4
+ 972 650 985 666 1026 714 c 4
+ 1046 737 1046 737 1100 781 c 4
+ 1124 800 1181 833 1184 834 c 4
+ 1195 839 1204 841 1212 841 c 4
+ 1216 841 1221 841 1224 839 c 4
+ 1231 836 1242 825 1253 806 c 4
+ 1261 792 1263 780 1263 771 c 4
+ 1263 764 1262 733 1248 700 c 4
+ 1214 619 1182 530 1146 420 c 20
+ 1143.30477422 411.914322652 1141.49904746 404.866394164 1140.29741488 398 c 4
+ 1138.37818533 387.033098172 1138 376.529290397 1138 363 c 4
 EndSplineSet
-Validated: 35
 Layer: 2
 SplineSet
 86 43 m 0,0,1
@@ -27018,59 +26896,164 @@ EndChar
 
 StartChar: toEclEclEcl
 Encoding: 58732 58732 329
-Width: 2640
+Width: 2316
 VWidth: 0
 Flags: HW
 LayerCount: 3
 Fore
 SplineSet
-926 454 m 0
- 883 373 845 328 777 263 c 24
- 757 243 735 247 707 244 c 24
- 679 241 661 239 635 249 c 24
- 619 255 610 265 606 282 c 24
- 601 303 608 316 613 337 c 16
- 615 346 616 355 616 363 c 0
- 616 382 611 397 601 417 c 8
- 590 438 576 452 552 455 c 16
- 546 456 541 456 536 456 c 0
- 515 456 497 449 479 433 c 8
- 446 402 436 375 420 332 c 24
- 406 294 411 270 405 230 c 0
- 401 203 398 184 384 161 c 24
- 358 119 346 98 306 70 c 0
- 258 36 230 10 171 4 c 16
- 162 3 153 2 145 2 c 0
- 106 2 76 15 41 42 c 0
- 14 63 -2 88 -2 119 c 0
- -2 125 -1 131 0 138 c 8
- 9 182 43 194 77 225 c 24
- 92 239 104 246 124 251 c 24
- 129 252 129 244 129 239 c 16
- 129 228 125 221 125 211 c 0
- 125 209 125 208 125 206 c 8
- 127 189 128 178 139 165 c 24
- 152 149 164 145 182 136 c 24
- 204 124 218 117 242 112 c 0
- 244 112 246 111 248 111 c 0
- 258 111 270 115 273 122 c 0
- 300 179 297 216 322 274 c 0
- 348 335 355 372 397 424 c 0
- 444 483 480 507 542 551 c 24
- 580 578 604 592 648 604 c 16
- 655 606 662 607 668 607 c 0
- 680 607 692 603 702 594 c 8
- 729 572 741 552 750 519 c 16
- 754 506 755 494 755 483 c 0
- 755 468 752 453 747 434 c 8
- 743 418 739 408 743 392 c 24
- 745 384 752.176957114 381.607680962 760 379 c 0
- 766 377 779 378 786 385 c 24
- 804 403 810.506493506 422 820 439 c 0
- 823.436329196 445.153426699 826.79602221 451.153581035 830.080099767 456.999952645 c 0
- 867.890843728 524.311292329 895.678207282 571.237609709 915 597 c 1024
+1539 598 m 0
+ 1551 628 1561.80905154 658.854309222 1567 690 c 0
+ 1568 696 1569 702 1569 708 c 0
+ 1569 717 1568 727 1566 736 c 0
+ 1565 745 1562 755 1555 760 c 0
+ 1551 763 1545 760 1541 758 c 0
+ 1535 755 1529 748 1524 743 c 0
+ 1511 729 1499 714 1488 698 c 0
+ 1474 677 1460 656 1448 634 c 0
+ 1433 607 1421 579 1407 552 c 0
+ 1364 471 1343 441 1298 372 c 24
+ 1278 342 1270 321 1243 298 c 24
+ 1203 264 1177 247 1128 228 c 16
+ 1109 221 1094 216 1077 216 c 0
+ 1066 216 1055 218 1043 222 c 8
+ 1026 227 1023 244 1021 261 c 16
+ 1020 267 1020 272 1020 277 c 0
+ 1020 301 1026 319 1032 346 c 0
+ 1034.04388846 354.856849976 1089 502 1101 533 c 0
+ 1113 563 1123 594 1129 625 c 0
+ 1130 631 1131 637 1131 643 c 0
+ 1131 652 1130 662 1128 671 c 0
+ 1127 680 1124 690 1117 695 c 0
+ 1113 698 1107 695 1103 693 c 0
+ 1097 690 1091 683 1086 678 c 0
+ 1073 664 1061 649 1050 633 c 0
+ 1036 612 1022 591 1010 569 c 0
+ 995 542 983 514 969 487 c 0
+ 926 406 905 376 860 307 c 24
+ 840 277 832 256 805 233 c 24
+ 765 199 739 182 690 163 c 16
+ 671 156 656 151 639 151 c 0
+ 628 151 617 153 605 157 c 8
+ 588 162 585 179 583 196 c 16
+ 582 202 582 207 582 212 c 0
+ 582 236 588 254 594 281 c 0
+ 600 307 605 301 609 328 c 0
+ 609 330 632 389 632 391 c 0
+ 635 408 639 422 639 437 c 0
+ 639 447 637 456 632 467 c 0
+ 622 489 608 497 584 500 c 0
+ 582 500 581 500 579 500 c 0
+ 551 500 515 471 495 452 c 0
+ 462 421 450 385 434 342 c 0
+ 420 304 425 280 419 240 c 0
+ 415 213 412 194 398 171 c 24
+ 372 129 360 108 320 80 c 0
+ 272 46 244 20 185 14 c 16
+ 176 13 167 12 159 12 c 0
+ 120 12 90 25 55 52 c 0
+ 28 73 12 98 12 129 c 0
+ 12 135 13 141 14 148 c 8
+ 23 192 57 204 91 235 c 24
+ 106 249 118 256 138 261 c 24
+ 143 262 143 254 143 249 c 16
+ 143 238 139 231 139 221 c 0
+ 139 219 139 218 139 216 c 8
+ 141 199 142 188 153 175 c 24
+ 166 159 178 155 196 146 c 24
+ 218 134 232 127 256 122 c 0
+ 258 122 260 121 262 121 c 0
+ 272 121 284 125 287 132 c 0
+ 314 189 311 226 336 284 c 0
+ 362 345 369 382 411 434 c 0
+ 458 493 494 517 556 561 c 24
+ 594 588 618 602 662 614 c 16
+ 669 616 676 617 682 617 c 0
+ 694 617 706 613 716 604 c 8
+ 743 582 755 562 764 529 c 16
+ 768 516 769 505 769 494 c 0
+ 769 478 766 463 761 444 c 8
+ 751 405 735 387 719 350 c 24
+ 711 330 703 319 700 298 c 16
+ 700 295 700 293 700 290 c 0
+ 700 281 701 273 709 268 c 0
+ 716 263 724 260 731 260 c 0
+ 748 265 l 8
+ 767 276 772 290 783 309 c 24
+ 817 371 826 405 863 472 c 0
+ 906 549 937 602 958 630 c 0
+ 972 650 985 666 1026 714 c 0
+ 1046 737 1046 737 1100 781 c 0
+ 1124 800 1181 833 1184 834 c 0
+ 1195 839 1204 841 1212 841 c 0
+ 1216 841 1221 841 1224 839 c 0
+ 1231 836 1242 825 1253 806 c 0
+ 1261 792 1263 780 1263 771 c 0
+ 1263 764 1262 733 1248 700 c 0
+ 1214 619 1182 530 1146 420 c 16
+ 1143.30477422 411.914322652 1141.49904746 404.866394164 1140.29741488 398 c 0
+ 1138.37818533 387.033098172 1138 376.529290397 1138 363 c 0
+ 1138 360 1138 358 1138 355 c 0
+ 1138 346 1139 338 1147 333 c 0
+ 1154 328 1162 325 1169 325 c 0
+ 1186 330 l 8
+ 1205 341 1210 355 1221 374 c 24
+ 1255 436 1264 470 1301 537 c 0
+ 1344 614 1375 667 1396 695 c 0
+ 1410 715 1423 731 1464 779 c 0
+ 1484 802 1484 802 1538 846 c 0
+ 1562 865 1619 898 1622 899 c 0
+ 1633 904 1642 906 1650 906 c 0
+ 1654 906 1659 906 1662 904 c 0
+ 1669 901 1680 890 1691 871 c 0
+ 1699 857 1701 845 1701 836 c 0
+ 1701 829 1700 798 1686 765 c 0
+ 1652 684 1620 595 1584 485 c 16
+ 1581.3046875 476.9140625 1579.49902344 469.866210938 1578.29785156 463 c 0
+ 1576.37792969 452.033203125 1576 441.529296875 1576 428 c 0
+ 1576 425 1576 423 1576 420 c 0
+ 1576 411 1577 403 1585 398 c 0
+ 1592 393 1600 390 1607 390 c 0
+ 1624 395 l 8
+ 1643 406 1648 420 1659 439 c 24
+ 1693 501 1702 535 1739 602 c 0
+ 1782 679 1813 732 1834 760 c 0
+ 1848 780 1861 796 1902 844 c 0
+ 1922 867 1922 867 1976 911 c 0
+ 2000 930 2057 963 2060 964 c 0
+ 2071 969 2080 971 2088 971 c 0
+ 2092 971 2097 971 2100 969 c 0
+ 2107 966 2118 955 2129 936 c 0
+ 2137 922 2139 910 2139 901 c 0
+ 2139 894 2138 863 2124 830 c 0
+ 2090 749 2034 628 1957 469 c 0
+ 1956 467 1950 459 1939 447 c 0
+ 1931 439 1927 434 1926 434 c 0
+ 1925 433 1914 431 1895 428 c 0
+ 1882 426 1876 425 1875 425 c 0
+ 1864 425 1857 426 1854 429 c 0
+ 1850 433 1850 439 1853 447 c 0
+ 1857 458 1867 475 1881 498 c 0
+ 1912 548 1965 632 1977 663 c 0
+ 1989 693 1999 724 2005 755 c 0
+ 2006 761 2007 767 2007 773 c 0
+ 2007 782 2006 792 2004 801 c 0
+ 2003 810 2000 820 1993 825 c 0
+ 1989 828 1983 825 1979 823 c 0
+ 1973 820 1967 813 1962 808 c 0
+ 1949 794 1937 779 1926 763 c 0
+ 1912 742 1898 721 1886 699 c 0
+ 1871 672 1859 644 1845 617 c 0
+ 1802 536 1781 506 1736 437 c 24
+ 1716 407 1708 386 1681 363 c 24
+ 1641 329 1615 312 1566 293 c 16
+ 1547 286 1532 281 1515 281 c 0
+ 1504 281 1493 283 1481 287 c 8
+ 1464 292 1461 309 1459 326 c 16
+ 1458 332 1458 337 1458 342 c 0
+ 1458 366 1464 384 1470 411 c 0
+ 1472.04394531 419.856445312 1527 567 1539 598 c 0
 EndSplineSet
-Validated: 35
 Layer: 2
 SplineSet
 160 18 m 0,0,1
@@ -27141,59 +27124,184 @@ EndChar
 
 StartChar: toEclNEclN
 Encoding: 58734 58734 330
-Width: 2825
+Width: 1579
 VWidth: 0
-Flags: HW
+Flags: HWO
 LayerCount: 3
 Fore
 SplineSet
-926 454 m 0
- 883 373 845 328 777 263 c 24
- 757 243 735 247 707 244 c 24
- 679 241 661 239 635 249 c 24
- 619 255 610 265 606 282 c 24
- 601 303 608 316 613 337 c 16
- 615 346 616 355 616 363 c 0
- 616 382 611 397 601 417 c 8
- 590 438 576 452 552 455 c 16
- 546 456 541 456 536 456 c 0
- 515 456 497 449 479 433 c 8
- 446 402 436 375 420 332 c 24
- 406 294 411 270 405 230 c 0
- 401 203 398 184 384 161 c 24
- 358 119 346 98 306 70 c 0
- 258 36 230 10 171 4 c 16
- 162 3 153 2 145 2 c 0
- 106 2 76 15 41 42 c 0
- 14 63 -2 88 -2 119 c 0
- -2 125 -1 131 0 138 c 8
- 9 182 43 194 77 225 c 24
- 92 239 104 246 124 251 c 24
- 129 252 129 244 129 239 c 16
- 129 228 125 221 125 211 c 0
- 125 209 125 208 125 206 c 8
- 127 189 128 178 139 165 c 24
- 152 149 164 145 182 136 c 24
- 204 124 218 117 242 112 c 0
- 244 112 246 111 248 111 c 0
- 258 111 270 115 273 122 c 0
- 300 179 297 216 322 274 c 0
- 348 335 355 372 397 424 c 0
- 444 483 480 507 542 551 c 24
- 580 578 604 592 648 604 c 16
- 655 606 662 607 668 607 c 0
- 680 607 692 603 702 594 c 8
- 729 572 741 552 750 519 c 16
- 754 506 755 494 755 483 c 0
- 755 468 752 453 747 434 c 8
- 743 418 739 408 743 392 c 24
- 745 384 752.176957114 381.607680962 760 379 c 0
- 766 377 779 378 786 385 c 24
- 804 403 810.506493506 422 820 439 c 0
- 823.436329196 445.153426699 826.79602221 451.153581035 830.080099767 456.999952645 c 0
- 867.890843728 524.311292329 895.678207282 571.237609709 915 597 c 1024
+1021 621 m 0
+ 1024.43311766 624.635065763 1030 632 1036 641 c 128
+ 1042 650 1048 657 1053 662 c 0
+ 1062 671 1071 677 1078 679 c 0
+ 1085 681 1091 682 1096 682 c 0
+ 1103 682 1107 680 1110 677 c 0
+ 1113 674 1115 668 1115 661 c 0
+ 1115 655 1113.85449219 649.03515625 1112 641 c 0
+ 1109 628 1094 553 1083 524 c 0
+ 1068 482 1071 475 1073 443 c 24
+ 1074 421 1077 409 1090 390 c 24
+ 1099 376 1108 366 1125 366 c 24
+ 1180 364 1210.71386719 374.342773438 1264 385 c 0
+ 1284 389 1298.50683594 395.337890625 1316 407 c 16
+ 1337 421 1353.2421875 432.802734375 1363 445 c 0
+ 1367 450 1371 456 1374 465 c 128
+ 1377 474 1379 480 1382 484 c 0
+ 1389 497 1399 513 1412 532 c 128
+ 1425 551 1435 566 1442 579 c 0
+ 1446 585 1449 592 1458 610 c 128
+ 1466 625 1471 637 1478 646 c 0
+ 1488 659 1502 675 1520 694 c 128
+ 1538 713 1548 725 1553 730 c 0
+ 1556 734 1562 741 1568 750 c 128
+ 1574 759 1580 766 1585 771 c 0
+ 1594 780 1603 786 1610 788 c 0
+ 1617 790 1623 791 1628 791 c 0
+ 1635 791 1639 789 1642 786 c 0
+ 1645 783 1647 777 1647 770 c 0
+ 1647 764 1646 758 1644 750 c 0
+ 1641 737 1635 717 1624 688 c 0
+ 1609 646 1597 615 1588 596 c 0
+ 1576 569 1564 547 1553 530 c 0
+ 1544 516 1530 498 1512 477 c 128
+ 1494 456 1481 437 1471 422 c 0
+ 1463 411 1461 402 1465 397 c 0
+ 1468 392 1476 393 1487 398 c 0
+ 1525 417 1551 433 1565 446 c 0
+ 1585 465 1604 490 1622 522 c 0
+ 1672 612 1710 690 1737 757 c 0
+ 1740 762 1741 771 1740 786 c 128
+ 1739 801 1740 811 1741 817 c 0
+ 1742 824 1744 832 1748 840 c 128
+ 1752 848 1755 854 1756 858 c 0
+ 1757 860 1757 863 1758 868 c 128
+ 1759 873 1761 877 1762 880 c 0
+ 1768 893 1773 900 1777 902 c 0
+ 1777 904 1781 905 1788 904 c 128
+ 1795 903 1799 902 1800 902 c 0
+ 1855 901 1886 900 1893 900 c 0
+ 1933 901 1959 903 1971 905 c 0
+ 1984 906 1995 910 2006 917 c 0
+ 2012 921 2017 927 2021 934 c 0
+ 2022 936 2024 945 2027 961 c 0
+ 2028 968 2029 972 2029 973 c 0
+ 2028 978 2025 982 2021 984 c 0
+ 2017 985 2011 986 2003 986 c 128
+ 1995 986 1989 985 1985 986 c 0
+ 1942 991 1886 998 1817 1007 c 128
+ 1748 1016 1692 1022 1648 1027 c 0
+ 1621 1030 1606 1031 1601 1031 c 0
+ 1592 1031 1586 1029 1581 1024 c 0
+ 1559 1003 1541 980 1526 957 c 0
+ 1523 954 1526 950 1533 947 c 0
+ 1540 944 1548 942 1558 940 c 128
+ 1568 938 1574 937 1578 936 c 0
+ 1606 929 1623 924 1628 922 c 0
+ 1629 922 1630 922 1632 921 c 0
+ 1638 920 1642 917 1641 914 c 0
+ 1640 910 1640 906 1638 903 c 128
+ 1636 900 1633 896 1630 892 c 128
+ 1627 888 1624 884 1623 882 c 0
+ 1611 864 1602 852 1595 847 c 0
+ 1589 843 1580 839 1568 834 c 128
+ 1556 829 1547 824 1540 819 c 0
+ 1495 783 1467 739 1438 700 c 0
+ 1421 677 1403 649 1388 626 c 128
+ 1373 603 1357 584 1347 568 c 128
+ 1337 552 1322 531 1306 504 c 0
+ 1301.68554688 496.71875 1297.60839844 490.055664062 1293.265625 484 c 0
+ 1283.82226562 470.831054688 1273.125 460.53515625 1256 453 c 0
+ 1235.08789062 443.798828125 1217 445 1197 457 c 24
+ 1182 466 1182 481 1180 499 c 24
+ 1178 513 1184 521 1187 535 c 24
+ 1193 564 1199 580 1203 609 c 24
+ 1207 636 1209 662 1208 677 c 128
+ 1207 692 1208 702 1209 708 c 0
+ 1210 715 1212 723 1216 731 c 128
+ 1220 739 1223 745 1224 749 c 0
+ 1225 751 1225 754 1226 759 c 128
+ 1227 764 1229 768 1230 771 c 0
+ 1236 784 1241 791 1245 793 c 0
+ 1245 795 1249 796 1256 795 c 128
+ 1263 794 1267 793.018554688 1268 793 c 0
+ 1323 792 1336.00195312 794.825195312 1343 795 c 0
+ 1383 796 1380.87011719 799.067382812 1393 800 c 0
+ 1406 801 1417.15136719 807.767578125 1428 815 c 0
+ 1434 819 1439 825 1443 832 c 0
+ 1444 834 1446 843 1449 859 c 0
+ 1450 866 1451 870 1451 871 c 0
+ 1450 876 1447 880 1443 882 c 0
+ 1439 883 1433 884 1425 884 c 128
+ 1422.98925781 884 1409.85253906 884.994140625 1401 885.583007812 c 0
+ 1396.92382812 885.853515625 1393.75585938 886.038085938 1393 886 c 0
+ 1388.86523438 885.791015625 1365.59277344 888.698242188 1363 889 c 0
+ 1320 894 1354 889 1285 898 c 128
+ 1216 907 1160 913 1116 918 c 0
+ 1089 921 1074 922 1069 922 c 0
+ 1060 922 1054 920 1049 915 c 0
+ 1027 894 1009 871 994 848 c 0
+ 991 845 994 841 1001 838 c 0
+ 1008 835 1016 833 1026 831 c 128
+ 1036 829 1042 828 1046 827 c 0
+ 1074 820 1091 815 1096 813 c 0
+ 1097 813 1098 813 1100 812 c 0
+ 1106 811 1110 808 1109 805 c 0
+ 1108 801 1108 797 1106 794 c 128
+ 1104 791 1101 787 1098 783 c 128
+ 1095 779 1092 775 1091 773 c 0
+ 1079 755 1070 743 1063 738 c 0
+ 1057 734 1048 730 1036 725 c 128
+ 1024 720 1014.71728749 715.373829992 1008 710 c 0
+ 963 674 938.887530563 633.083129585 910 594 c 0
+ 893 571 878 541 863 518 c 128
+ 848 495 837.19921875 474.473632812 828 458 c 128
+ 818.506835938 441 804 403 786 385 c 0
+ 779 378 766 377 760 379 c 0
+ 752.176957114 381.607680962 745 384 743 392 c 24
+ 739 408 743 418 747 434 c 16
+ 752 453 755 468 755 483 c 0
+ 755 494 754 506 750 519 c 8
+ 741 552 729 572 702 594 c 16
+ 692 603 680 607 668 607 c 0
+ 662 607 655 606 648 604 c 8
+ 604 592 580 578 542 551 c 24
+ 480 507 444 483 397 424 c 0
+ 355 372 348 335 322 274 c 0
+ 297 216 300 179 273 122 c 0
+ 270 115 258 111 248 111 c 0
+ 246 111 244 112 242 112 c 0
+ 218 117 204 124 182 136 c 24
+ 164 145 152 149 139 165 c 24
+ 128 178 127 189 125 206 c 16
+ 125 208 125 209 125 211 c 0
+ 125 221 129 228 129 239 c 8
+ 129 244 129 252 124 251 c 24
+ 104 246 92 239 77 225 c 24
+ 43 194 9 182 0 138 c 16
+ -1 131 -2 125 -2 119 c 0
+ -2 88 14 63 41 42 c 0
+ 76 15 106 2 145 2 c 0
+ 153 2 162 3 171 4 c 8
+ 230 10 258 36 306 70 c 0
+ 346 98 358 119 384 161 c 24
+ 398 184 401 203 405 230 c 0
+ 411 270 406 294 420 332 c 24
+ 436 375 446 402 479 433 c 16
+ 497 449 515 456 536 456 c 0
+ 541 456 546 456 552 455 c 8
+ 576 452 590 438 601 417 c 16
+ 611 397 616 382 616 363 c 0
+ 616 355 615 346 613 337 c 8
+ 608 316 601 303 606 282 c 24
+ 610 265 619 255 635 249 c 24
+ 661 239 679 241 707 244 c 24
+ 735 247 756.554072869 243.456099066 777 263 c 0
+ 830.316496871 313.96429848 834.69921875 326.6328125 868 380 c 0
+ 877.170898438 394.697265625 883.71484375 406.509765625 893 424 c 0
+ 906 443 912.809570312 459.71484375 921 472 c 0
+ 925 478 927.641871439 485.183562931 937 503 c 128
+ 965.888888889 558 976.611111111 574 1021 621 c 0
 EndSplineSet
-Validated: 35
 Layer: 2
 SplineSet
 114 76 m 0,0,1
@@ -27389,7 +27497,7 @@ SplineSet
  601 303 608 316 613 337 c 16
 EndSplineSet
 Refer: 496 58913 N 1 0 0 1 1772 480 2
-Validated: 623649
+Validated: 33825
 Layer: 2
 SplineSet
 1665 88 m 0,0,1
@@ -27542,7 +27650,7 @@ SplineSet
  1097 739 1081 727 1054 708 c 24
  1000 669 967 647 922 597 c 16
 EndSplineSet
-Validated: 524329
+Validated: 41
 Layer: 2
 SplineSet
 87 33 m 0,0,1
@@ -27757,7 +27865,6 @@ Width: 1047
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 785 554 m 16
@@ -27827,7 +27934,7 @@ SplineSet
  772 587 772 586 772 584 c 8
  773 571 784 567 785 554 c 16
 EndSplineSet
-Validated: 524321
+Validated: 33
 Layer: 2
 SplineSet
 114 12 m 0,0,1
@@ -27962,7 +28069,7 @@ SplineSet
  383 340 406.418945312 510.6640625 448 563 c 0
  482.1640625 606 525 638 579 683 c 0
 EndSplineSet
-Validated: 525345
+Validated: 1057
 Layer: 2
 SplineSet
 69 36 m 0,0,1
@@ -28012,7 +28119,6 @@ Width: 1382
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 581 478 m 24
@@ -28116,7 +28222,6 @@ Width: 945
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 360 283 m 0
@@ -28269,7 +28374,6 @@ Width: 1177
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 551 528 m 4
@@ -28376,7 +28480,6 @@ Width: 1666
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 755 562 m 0
@@ -28511,7 +28614,6 @@ Width: 986
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 11 52 m 0
@@ -28599,12 +28701,11 @@ Width: 1070
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 787 -72 2
 Refer: 190 58579 N 1 0 0 1 652 156 2
 Refer: 340 58744 N 1 0 0 1 1 74 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 795 0 m 0,0,1
@@ -28673,7 +28774,6 @@ Width: 1593
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 688 493 m 0
@@ -28769,7 +28869,6 @@ Width: 1792
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1339 632 m 0
@@ -28878,7 +28977,6 @@ Width: 1372
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 374 117 m 4
@@ -28958,7 +29056,6 @@ Width: 1156
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 585 293 m 4
@@ -29047,11 +29144,10 @@ Width: 1262
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 130 58512 N 1 0 0 1 489 656 2
 Refer: 345 58749 N 1 0 0 1 43 50 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 652 476 m 0,0,1
@@ -29323,7 +29419,7 @@ SplineSet
  589 423 588 433 586 442 c 0
 EndSplineSet
 Refer: 496 58913 N 1 0 0 1 1453 498 2
-Validated: 98337
+Validated: 32801
 Layer: 2
 SplineSet
 1342 252 m 0,0,1
@@ -29379,7 +29475,6 @@ Width: 1605
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1205 206 m 0
@@ -29537,7 +29632,6 @@ Width: 1782
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1042 638 m 24
@@ -29829,7 +29923,6 @@ Width: 1372
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 412 223 m 24
@@ -29971,11 +30064,10 @@ Width: 1687
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 172 58559 N 1 0 0 1 562 159 2
 Refer: 366 58773 N 1 0 0 1 37 -17 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 602 562 m 0,0,1
@@ -30020,7 +30112,6 @@ Width: 1086
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 320 58723 N 1 0 0 1 634 -116 2
 Refer: 357 58762 N 1 0 0 1 7 84 2
@@ -30070,7 +30161,6 @@ Width: 950
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 558 -464 2
 Refer: 190 58579 N 1 0 0 1 450 -214 2
@@ -30165,7 +30255,6 @@ Width: 1206
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 592 420 m 12
@@ -30274,7 +30363,7 @@ LayerCount: 3
 Fore
 Refer: 412 58824 N 1 0 0 1 1042 136 2
 Refer: 357 58762 N 1 0 0 1 -148 -41 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1251 160 m 0,0,1
@@ -30321,7 +30410,6 @@ Width: 1016
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 755 42 m 28
@@ -30455,11 +30543,10 @@ Width: 991
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 501 -16 2
 Refer: 357 58762 N 1 0 0 1 -16 151 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 484 24 m 0,0,1
@@ -30520,7 +30607,6 @@ Width: 1256
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 452 505 m 0
@@ -30648,7 +30734,7 @@ LayerCount: 3
 Fore
 Refer: 361 58766 N 1 0 0 1 15 118 2
 Refer: 130 58512 N 1 0 0 1 247 1043 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 539 1014 m 0,0,1
@@ -30717,7 +30803,6 @@ Width: 1608
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1389 818 m 0
@@ -30847,12 +30932,11 @@ Width: 1542
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 1108 41 2
 Refer: 190 58579 N 1 0 0 1 895 270 2
 Refer: 363 58768 N 1 0 0 1 -247 34 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1044 -26 m 0,0,1
@@ -30902,7 +30986,6 @@ Width: 1482
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 569 417 m 8
@@ -31054,7 +31137,6 @@ Width: 404
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 242 124 m 0
@@ -31104,11 +31186,10 @@ Width: 1179
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 35 58405 N 1 0 0 1 551 136 2
 Refer: 366 58773 N 1 0 0 1 39 15 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 528 127 m 0,0,1
@@ -31146,7 +31227,7 @@ Fore
 Refer: 366 58773 S 1 0 0 1 -200 80 2
 Refer: 190 58579 S 1 0 0 1 -51 -200 2
 Refer: 190 58579 S 1 0 0 1 44 -459 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 44 -368 m 0,0,1
@@ -31241,7 +31322,7 @@ LayerCount: 3
 Fore
 Refer: 366 58773 S 1 0 0 1 -215 -18 2
 Refer: 366 58773 S 1 0 0 1 -128 -270 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 110 -116 m 0,0,1
@@ -31278,7 +31359,7 @@ Fore
 Refer: 366 58773 S 1 0 0 1 -231 -14 2
 Refer: 366 58773 S 1 0 0 1 -184 -212 2
 Refer: 88 58470 S 1 0 0 1 17 -399 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 396 -350 m 0,0,1
@@ -31320,7 +31401,7 @@ Refer: 366 58773 S 1 0 0 1 -261 -15 2
 Refer: 366 58773 S 1 0 0 1 -214 -213 2
 Refer: 190 58579 S 1 0 0 1 -47 -499 2
 Refer: 190 58579 S 1 0 0 1 30 -730 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 268 -394 m 0,0,1
@@ -31399,7 +31480,7 @@ Fore
 Refer: 366 58773 S 1 0 0 1 -245 -12 2
 Refer: 366 58773 S 1 0 0 1 -176 -227 2
 Refer: 366 58773 S 1 0 0 1 -103 -445 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 278 -238 m 0,0,1
@@ -31438,7 +31519,7 @@ Refer: 366 58773 S 1 0 0 1 -220 -12 2
 Refer: 366 58773 S 1 0 0 1 -151 -227 2
 Refer: 366 58773 S 1 0 0 1 -78 -445 2
 Refer: 86 58468 S 1 0 0 1 45 -634 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 160 -706 m 0,0,1
@@ -31482,7 +31563,7 @@ Refer: 366 58773 S 1 0 0 1 -199 -20 2
 Refer: 366 58773 S 1 0 0 1 -130 -235 2
 Refer: 366 58773 S 1 0 0 1 -57 -453 2
 Refer: 88 58470 S 1 0 0 1 90 -646 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 556 -408 m 0,0,1
@@ -31578,7 +31659,7 @@ Refer: 366 58773 S 1 0 0 1 -234 -14 2
 Refer: 366 58773 S 1 0 0 1 -186 -212 2
 Refer: 366 58773 S 1 0 0 1 -139 -410 2
 Refer: 366 58773 S 1 0 0 1 -91 -608 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 475 -564 m 0,0,1
@@ -31670,7 +31751,6 @@ Width: 712
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 N 1 0 0 1 441 360 2
 Refer: 366 58773 N 1 0 0 1 -43 -9 2
@@ -31777,7 +31857,7 @@ LayerCount: 3
 Fore
 Refer: 366 58773 S 1 0 0 1 -180 -15 2
 Refer: 320 58723 S 1 0 0 1 -77 -295 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 246 64 m 5,0,1
@@ -31806,7 +31886,6 @@ Width: 598
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 63 -16 m 0
@@ -31958,7 +32037,7 @@ LayerCount: 3
 Fore
 Refer: 384 58795 S 1 0 0 1 -386 39 2
 Refer: 384 58795 S 1 0 0 1 -297 -228 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 51 -27 m 0,0,1
@@ -32188,13 +32267,12 @@ Width: 1595
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 1134 -5 2
 Refer: 190 58579 N 1 0 0 1 974 208 2
 Refer: 412 58824 N 1 0 0 1 650 209 2
 Refer: 384 58795 N 1 0 0 1 48 46 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1318 306 m 0,0,1
@@ -32273,14 +32351,13 @@ Width: 1965
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 N 1 0 0 1 53 18 2
 Refer: 412 58824 N 1 0 0 1 754 175 2
 Refer: 190 58579 N 1 0 0 1 1021 94 2
 Refer: 190 58579 N 1 0 0 1 1190 -93 2
 Refer: 94 58476 N 1 0 0 1 1527 426 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1693 1340 m 0,0,1
@@ -32345,7 +32422,7 @@ Refer: 366 58773 N 1 0 0 1 132 55 2
 Refer: 412 58824 N 1 0 0 1 562 351 2
 Refer: 190 58579 N 1 0 0 1 873 341 2
 Refer: 190 58579 N 1 0 0 1 1018 106 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1021 250 m 0,0,1
@@ -32385,14 +32462,13 @@ Width: 1608
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 N 1 0 0 1 1253 1001 2
 Refer: 190 58579 N 1 0 0 1 920 320 2
 Refer: 190 58579 N 1 0 0 1 1124 40 2
 Refer: 412 58824 N 1 0 0 1 578 355 2
 Refer: 366 58773 N 1 0 0 1 51 52 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1271 1450 m 0,0,1
@@ -32449,7 +32525,7 @@ Refer: 366 58773 N 1 0 0 1 129 16 2
 Refer: 412 58824 S 1 0 0 1 604 312 2
 Refer: 190 58579 N 1 0 0 1 1002 257 2
 Refer: 366 58773 N 1 0 0 1 1159 61 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1255 96 m 0,0,1
@@ -32496,7 +32572,7 @@ Refer: 384 58795 S 1 0 0 1 -372 62 2
 Refer: 384 58795 S 1 0 0 1 -294 -165 2
 Refer: 190 58579 S 1 0 0 1 -100 -515 2
 Refer: 190 58579 S 1 0 0 1 -1 -744 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 490 -380 m 0,0,1
@@ -32541,7 +32617,7 @@ Fore
 Refer: 190 58579 S 1 0 0 1 -179 -629 2
 Refer: 190 58579 S 1 0 0 1 -243 -365 2
 Refer: 384 58795 S 1 0 0 1 -330 76 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 222 -360 m 0,0,1
@@ -32603,7 +32679,7 @@ Fore
 Refer: 190 58579 S 1 0 0 1 -96 -587 2
 Refer: 190 58579 S 1 0 0 1 -134 -333 2
 Refer: 85 58467 S 1 0 0 1 -275 63 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 293 -358 m 0,0,1
@@ -32644,7 +32720,6 @@ Width: 717
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 205 208 2
 Refer: 190 58579 N 1 0 0 1 -81 -91 2
@@ -32701,7 +32776,7 @@ Fore
 Refer: 384 58795 N 1 0 0 1 542 -23 2
 Refer: 85 58467 S 1 0 0 1 294 386 2
 Refer: 190 58579 N 1 0 0 1 66 -78 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 659 -108 m 0,0,1
@@ -32901,7 +32976,6 @@ Width: 937
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 427 -34 2
 Refer: 190 58579 N 1 0 0 1 220 222 2
@@ -32959,7 +33033,6 @@ Width: 1164
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 S 1 0 0 1 290 230 2
 Refer: 190 58579 N 1 0 0 1 322 525 2
@@ -33003,7 +33076,6 @@ Width: 1082
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 541 -222 2
 Refer: 366 58773 N 1 0 0 1 460 31 2
@@ -33077,7 +33149,6 @@ Width: 1014
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 317 58720 S 1 0 0 1 627 150 2
 Refer: 317 58720 N 1 0 0 1 32 93 2
@@ -33241,7 +33312,6 @@ Width: 1163
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 318 58721 S 1 0 0 1 610 204 2
 Refer: 317 58720 N 1 0 0 1 -52 89 2
@@ -33305,7 +33375,6 @@ Width: 1076
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 320 58723 N 1 0 0 1 655 203 2
 Refer: 317 58720 S 1 0 0 1 324 221 2
@@ -33366,7 +33435,7 @@ Fore
 Refer: 412 58824 N 1 0 0 1 743 23 2
 Refer: 412 58824 N 1 0 0 1 451 80 2
 Refer: 412 58824 N 1 0 0 1 101 97 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 751 -38 m 0,0,1
@@ -33420,12 +33489,11 @@ Width: 1503
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 428 58848 N 1 0 0 1 256 -9 2
 Refer: 428 58848 N 1 0 0 1 -8 28 2
 Refer: 428 58848 N 1 0 0 1 536 -54 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 665 -92 m 0,0,1
@@ -33521,7 +33589,6 @@ Width: 788
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 -41 18 m 0
@@ -33577,11 +33644,10 @@ Width: 924
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 N 1 0 0 1 736 551 2
 Refer: 412 58824 N 1 0 0 1 -7 34 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 713 767 m 0,0,1
@@ -33627,7 +33693,7 @@ LayerCount: 3
 Fore
 Refer: 412 58824 N 1 0 0 1 184 62 2
 Refer: 130 58512 N 1 0 0 1 122 710 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 284 734 m 0,0,1
@@ -33733,7 +33799,7 @@ LayerCount: 3
 Fore
 Refer: 58 58439 S 1 0 0 1 772 748 2
 Refer: 428 58848 N 1 0 0 1 -29 -40 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1541 664 m 0,0,1
@@ -33784,7 +33850,6 @@ Width: 1944
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 139 58521 N 1 0 0 1 851 654 2
 Refer: 428 58848 N 1 0 0 1 30 0 2
@@ -33841,11 +33906,10 @@ Width: 1952
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 172 58559 N 1 0 0 1 860 656 2
 Refer: 428 58848 N 1 0 0 1 -2 -42 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1236 508 m 0,0,1
@@ -33958,7 +34022,7 @@ Fore
 Refer: 412 58824 N 1 0 0 1 1772 1216 2
 Refer: 412 58824 N 1 0 0 1 876 616 2
 Refer: 428 58848 N 1 0 0 1 -36 -84 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1733 998 m 0,0,1
@@ -34001,11 +34065,10 @@ Width: 1893
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 139 58521 S 1 0 0 1 867 378 2
 Refer: 412 58824 N 1 0 0 1 64 26 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 805 236 m 0,0,1
@@ -34045,7 +34108,7 @@ Refer: 412 58824 N 1 0 0 1 67 108 2
 Refer: 190 58579 N 1 0 0 1 371 32 2
 Refer: 366 58773 N 1 0 0 1 570 -140 2
 Refer: 320 58723 S 1 0 0 1 593 -422 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 609 -368 m 0,0,1
@@ -34090,13 +34153,12 @@ Width: 1362
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 689 -374 2
 Refer: 366 58773 N 1 0 0 1 634 -134 2
 Refer: 190 58579 N 1 0 0 1 499 129 2
 Refer: 412 58824 S 1 0 0 1 207 211 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 883 -258 m 0,0,1
@@ -34143,7 +34205,7 @@ Fore
 Refer: 85 58467 N 1 0 0 1 400 -146 2
 Refer: 190 58579 S 1 0 0 1 435 54 2
 Refer: 412 58824 N 1 0 0 1 59 80 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 813.173 -54 m 0,0,1
@@ -34187,13 +34249,12 @@ Width: 1160
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 683 -434 2
 Refer: 190 58579 N 1 0 0 1 551 -173 2
 Refer: 366 58773 S 1 0 0 1 476 102 2
 Refer: 412 58824 N 1 0 0 1 163 38 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 584 -368 m 0,0,1
@@ -34241,7 +34302,7 @@ Refer: 190 58579 N 1 0 0 1 553 -528 2
 Refer: 190 58579 N 1 0 0 1 503 -242 2
 Refer: 85 58467 N 1 0 0 1 346 104 2
 Refer: 412 58824 N 1 0 0 1 151 138 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 801 -358 m 0,0,1
@@ -34292,11 +34353,10 @@ Width: 1751
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 412 58824 N 1 0 0 1 -39 -22 2
 Refer: 412 58824 S 1 0 0 1 898 590 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 839 748 m 0,0,1
@@ -34320,7 +34380,6 @@ Width: 838
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 76 185 m 4
@@ -34392,7 +34451,6 @@ Width: 1432
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 130 58512 N 1 0 0 1 603 584 2
 Refer: 428 58848 S 1 0 0 1 -38 -87 2
@@ -34441,12 +34499,11 @@ Width: 2431
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 412 58824 N 1 0 0 1 1536 1356 2
 Refer: 428 58848 N 1 0 0 1 -30 -81 2
 Refer: 428 58848 S 1 0 0 1 714 606 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1440 1306 m 0,0,1
@@ -34494,7 +34551,6 @@ Width: 715
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 342 596 m 28
@@ -34575,7 +34631,6 @@ Width: 1052
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 433 611 m 24
@@ -34687,7 +34742,6 @@ Width: 1122
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 273 414 m 0
@@ -34765,11 +34819,10 @@ Width: 1246
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 94 58476 S 1 0 0 1 847 915 2
 Refer: 433 58854 N 1 0 0 1 83 -13 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1007 1190 m 0,0,1
@@ -34842,7 +34895,7 @@ LayerCount: 3
 Fore
 Refer: 433 58854 N 1 0 0 1 -142 -137 2
 Refer: 130 58512 N 1 0 0 1 209 885 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 450 804 m 0,0,1
@@ -34893,7 +34946,6 @@ Width: 1045
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 349 722 m 24
@@ -35119,7 +35171,6 @@ Width: 1476
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 910 1002 m 28
@@ -35246,7 +35297,6 @@ Width: 1369
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 238 -51 m 24
@@ -35374,12 +35424,11 @@ Width: 1219
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 843 -130 2
 Refer: 190 58579 N 1 0 0 1 719 83 2
 Refer: 174 58561 N 1 0 0 1 -15 -22 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 738 -158 m 0,0,1
@@ -35427,7 +35476,6 @@ Width: 1048
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 500 -336 2
 Refer: 366 58773 N 1 0 0 1 492 -125 2
@@ -35479,7 +35527,6 @@ Width: 1227
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 539 -51 2
 Refer: 190 58579 S 1 0 0 1 407 99 2
@@ -35526,7 +35573,6 @@ Width: 1288
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 860 -250 2
 Refer: 190 58579 N 1 0 0 1 679 2 2
@@ -35573,7 +35619,6 @@ Width: 1350
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 798 -50 2
 Refer: 190 58579 N 1 0 0 1 652 112 2
@@ -35687,13 +35732,12 @@ Width: 1280
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 805 -272 2
 Refer: 366 58773 S 1 0 0 1 750 -82 2
 Refer: 366 58773 S 1 0 0 1 710 114 2
 Refer: 153 58539 S 1 0 0 1 2 -66 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 813 -310 m 0,0,1
@@ -35747,7 +35791,6 @@ Width: 1365
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 648 -110 2
 Refer: 190 58579 N 1 0 0 1 515 40 2
@@ -35794,7 +35837,7 @@ Fore
 Refer: 428 58848 S 1 0 0 1 1424 870 2
 Refer: 428 58848 N 1 0 0 1 40 -106 2
 Refer: 622 -1 N 0.939693 -0.34202 0.34202 0.939693 547 601 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1706 750 m 1,0,1
@@ -35853,7 +35896,7 @@ Fore
 Refer: 190 58579 S 1 0 0 1 -266 -31 2
 Refer: 190 58579 S 1 0 0 1 -150 -286 2
 Refer: 366 58773 S 1 0 0 1 -6 -541 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 333 -222 m 0,0,1
@@ -35886,7 +35929,7 @@ Fore
 Refer: 190 58579 S 1 0 0 1 -240 -40 2
 Refer: 190 58579 S 1 0 0 1 -156 -276 2
 Refer: 88 58470 S 1 0 0 1 -32 -416 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 247 -176 m 0,0,1
@@ -35923,12 +35966,11 @@ Width: 1369
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 320 58723 S 1 0 0 1 864 -219 2
 Refer: 366 58773 N 1 0 0 1 797 52 2
 Refer: 219 58611 N 1 0 0 1 24 3 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 970 -144 m 0,0,1
@@ -35984,12 +36026,11 @@ Width: 1438
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 955 -152 2
 Refer: 366 58773 N 1 0 0 1 915 63 2
 Refer: 234 58628 S 1 0 0 1 -90 31 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1031 -183 m 0,0,1
@@ -36051,12 +36092,11 @@ Width: 1314
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 816 -161 2
 Refer: 366 58773 N 1 0 0 1 751 45 2
 Refer: 220 58612 N 1 0 0 1 62 19 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 802 -106 m 0,0,1
@@ -36113,14 +36153,13 @@ Width: 1718
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 1251 -378 2
 Refer: 366 58773 N 1 0 0 1 1212 -170 2
 Refer: 190 58579 N 1 0 0 1 1180 12 2
 Refer: 220 58612 N 1 0 0 1 453 2 2
 Refer: 366 58773 N 1 0 0 1 50 -10 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1210 -350 m 0,0,1
@@ -36189,13 +36228,12 @@ Width: 1378
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 1005 -442 2
 Refer: 366 58773 N 1 0 0 1 925 -220 2
 Refer: 190 58579 N 1 0 0 1 870 48 2
 Refer: 220 58612 N 1 0 0 1 13 22 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 730 -350 m 0,0,1
@@ -36257,7 +36295,6 @@ Width: 2010
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 3 -2 2
 Refer: 457 58878 N 1 0 0 1 410 88 2
@@ -36323,7 +36360,6 @@ Width: 1593
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 665 133 m 24
@@ -36612,7 +36648,7 @@ SplineSet
  1112 80 1105 72 1082 72 c 0
  1074 72 1064 73 1051 75 c 0
 EndSplineSet
-Validated: 525345
+Validated: 1057
 Layer: 2
 SplineSet
 58 24 m 0,0,1
@@ -36910,7 +36946,6 @@ Width: 1738
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 653 374 m 0
@@ -37296,7 +37331,6 @@ Width: 1288
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 365 279 m 0
@@ -37429,7 +37463,6 @@ Width: 1256
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 504 63 m 24
@@ -37605,7 +37638,6 @@ Width: 1352
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 320 58723 N 1 0 0 1 810 -42 2
 Refer: 190 58579 N 1 0 0 1 619 193 2
@@ -37654,12 +37686,11 @@ Width: 2051
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 412 58824 N 1 0 0 1 1111 911 2
 Refer: 622 -1 N 0.939693 -0.34202 0.34202 0.939693 213 565 2
 Refer: 412 58824 N 1 0 0 1 -40 -9 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1065 902 m 0,0,1
@@ -37702,13 +37733,12 @@ Width: 1289
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 412 58824 N 1 0 0 1 60 125 2
 Refer: 190 58579 N 1 0 0 1 430 131 2
 Refer: 190 58579 N 1 0 0 1 623 -106 2
 Refer: 320 58723 N 1 0 0 1 773 -334 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 921 -344 m 1,0,1
@@ -37754,7 +37784,6 @@ Width: 1445
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 736 679 m 24
@@ -37872,12 +37901,11 @@ Width: 1426
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 86 58468 N 1 0 0 1 806 42 2
 Refer: 190 58579 S 1 0 0 1 649 139 2
 Refer: 153 58539 N 1 0 0 1 14 79 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 934 -72 m 0,0,1
@@ -37987,7 +38015,7 @@ Fore
 Refer: 153 58539 N 1 0 0 1 32 22 2
 Refer: 86 58468 N 1 0 0 1 809 147 2
 Refer: 86 58468 N 1 0 0 1 1140 -232 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1281 -304 m 0,0,1
@@ -38037,12 +38065,11 @@ Width: 1390
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 320 58723 S 1 0 0 1 927 -112 2
 Refer: 190 58579 N 1 0 0 1 804 133 2
 Refer: 220 58612 N 1 0 0 1 48 85 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1013 -20 m 0,0,1
@@ -38099,11 +38126,10 @@ Width: 2372
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 475 58892 S 1 0 0 1 394 -56 2
 Refer: 366 58773 N 1 0 0 1 91 24 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1834 -132 m 0,0,1
@@ -38197,7 +38223,7 @@ LayerCount: 3
 Fore
 Refer: 481 58898 N 1 0 0 1 1074 -8 2
 Refer: 235 58629 S 1 0 0 1 109 240 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1329 -132 m 0,0,1
@@ -38281,12 +38307,11 @@ Width: 1872
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 2 58369 N 1 0 0 1 740 698 2
 Refer: 623 -1 N 1 0 0 1 -52 96 2
 Refer: 190 58579 N 1 0 0 1 50 -64 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 834 664 m 0,0,1
@@ -38350,7 +38375,6 @@ Width: 1092
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 S 1 0 0 1 331 279 2
 Refer: 384 58795 S 1 0 0 1 433 45 2
@@ -38409,7 +38433,6 @@ Width: 1164
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 S 1 0 0 1 522 -156 2
 Refer: 384 58795 S 1 0 0 1 441 77 2
@@ -38478,14 +38501,13 @@ Width: 1258
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 428 58848 N 1 0 0 1 34 64 2
 Refer: 366 58773 S 1 0 0 1 515 213 2
 Refer: 366 58773 S 1 0 0 1 562 15 2
 Refer: 366 58773 S 1 0 0 1 610 -183 2
 Refer: 366 58773 S 1 0 0 1 657 -381 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 720 -480 m 1,0,1
@@ -38553,7 +38575,7 @@ LayerCount: 3
 Fore
 Refer: 86 58468 S 1 0 0 1 -293 93 2
 Refer: 86 58468 S 1 0 0 1 28 -255 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 341 -154 m 4,0,1
@@ -38588,7 +38610,7 @@ Fore
 Refer: 366 58773 S 0.992546 0.121869 -0.121869 0.992546 -187 -13 2
 Refer: 366 58773 S 0.992546 0.121869 -0.121869 0.992546 -101 -256 2
 Refer: 384 58795 S 1 0 0 1 -185 -426 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 159 -132 m 0,0,1
@@ -38635,7 +38657,7 @@ Fore
 Refer: 384 58795 S 1 0 0 1 -263 -423 2
 Refer: 384 58795 S 1 0 0 1 -344 -190 2
 Refer: 384 58795 S 1 0 0 1 -415 50 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 220 -256 m 0,0,1
@@ -38681,13 +38703,12 @@ Width: 1109
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 676 -324 2
 Refer: 190 58579 N 1 0 0 1 580 -69 2
 Refer: 366 58773 N 1 0 0 1 557 210 2
 Refer: 428 58848 N 1 0 0 1 75 94 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 865 -368 m 0,0,1
@@ -38741,12 +38762,11 @@ Width: 1355
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 717 225 2
 Refer: 366 58773 N 1 0 0 1 747 -5 2
 Refer: 357 58762 N 1 0 0 1 165 410 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1012 -58 m 0,0,1
@@ -38805,7 +38825,7 @@ LayerCount: 3
 Fore
 Refer: 497 58914 N 1 0 0 1 1682 134 2
 Refer: 493 58910 N 1 0 0 1 0 0 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1650 -242 m 0,0,1
@@ -38902,13 +38922,12 @@ Width: 1966
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 N 1 0 0 1 1208 -353 2
 Refer: 384 58795 N 1 0 0 1 1121 -82 2
 Refer: 190 58579 N 1 0 0 1 1189 99 2
 Refer: 235 58629 N 1 0 0 1 246 155 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1638 -558 m 1,0,1
@@ -38993,7 +39012,6 @@ Width: 1446
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 S 1 0 0 1 611 -67 2
 Refer: 190 58579 N 1 0 0 1 639 109 2
@@ -39043,7 +39061,6 @@ Width: 1298
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 569 -478 2
 Refer: 190 58579 S 1 0 0 1 596 -720 2
@@ -39105,14 +39122,13 @@ Width: 1692
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 -4 -59 2
 Refer: 190 58579 N 1 0 0 1 173 117 2
 Refer: 174 58561 N 1 0 0 1 430 341 2
 Refer: 190 58579 N 1 0 0 1 1155 445 2
 Refer: 320 58723 N 1 0 0 1 1318 220 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1472 184 m 4,0,1
@@ -39172,7 +39188,6 @@ Width: 1016
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 594 437 m 12
@@ -39259,7 +39274,7 @@ Fore
 Refer: 174 58561 N 1 0 0 1 39 17 2
 Refer: 190 58579 N 1 0 0 1 709 57 2
 Refer: 320 58723 S 1 0 0 1 861 -154 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 945 -90 m 0,0,1
@@ -39312,7 +39327,7 @@ LayerCount: 3
 Fore
 Refer: 497 58914 S 1 0 0 1 1208 -44 2
 Refer: 494 58911 N 1 0 0 1 0 0 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1224.91 -378 m 0,0,1
@@ -39776,12 +39791,11 @@ Width: 2155
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 623 -1 N 0.939693 -0.34202 0.34202 0.939693 416 839 2
 Refer: 412 58824 N 1 0 0 1 1309 1113 2
 Refer: 412 58824 N 1 0 0 1 76 232 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1426 1082 m 0,0,1
@@ -39818,12 +39832,11 @@ Width: 1216
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 610 -98 2
 Refer: 190 58579 N 1 0 0 1 551 98 2
 Refer: 153 58539 S 1 0 0 1 -59 76 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 658.762 -64.29 m 0,0,1
@@ -39867,13 +39880,12 @@ Width: 1234
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 707 -303 2
 Refer: 366 58773 N 1 0 0 1 667 -101 2
 Refer: 190 58579 N 1 0 0 1 521 109 2
 Refer: 153 58539 N 1 0 0 1 -131 103 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 630 -292 m 0,0,1
@@ -39922,13 +39934,12 @@ Width: 1259
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 153 58539 N 1 0 0 1 -56 58 2
 Refer: 190 58579 N 1 0 0 1 551 30 2
 Refer: 384 58795 N 1 0 0 1 495 -110 2
 Refer: 384 58795 N 1 0 0 1 573 -335 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 647 -374 m 0,0,1
@@ -39986,7 +39997,6 @@ Width: 1019
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 186 58574 N 1 0 0 1 52 50 2
 Refer: 190 58579 S 1 0 0 1 705 -194 2
@@ -40032,7 +40042,7 @@ Fore
 Refer: 168 58555 N 1 0 0 1 -45 81 2
 Refer: 190 58579 N 1 0 0 1 664 191 2
 Refer: 190 58579 N 1 0 0 1 809 -44 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1017 -52 m 0,0,1
@@ -40082,14 +40092,13 @@ Width: 1891
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 1419 243 2
 Refer: 366 58773 N 1 0 0 1 1329 480 2
 Refer: 219 58611 N 1 0 0 1 592 475 2
 Refer: 366 58773 S 1 0 0 1 252 235 2
 Refer: 366 58773 S 1 0 0 1 32 13 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1335 262 m 0,0,1
@@ -40154,13 +40163,12 @@ Width: 1518
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 1086 -240 2
 Refer: 366 58773 S 1 0 0 1 916 -64 2
 Refer: 366 58773 S 1 0 0 1 761 120 2
 Refer: 220 58612 S 1 0 0 1 42 20 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 843 -364 m 0,0,1
@@ -40222,13 +40230,12 @@ Width: 2019
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 S 1 0 0 1 1313 -11 2
 Refer: 190 58579 N 1 0 0 1 1366 164 2
 Refer: 235 58629 N 1 0 0 1 354 104 2
 Refer: 366 58773 N 1 0 0 1 -16 6 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1397 -50 m 1,0,1
@@ -40301,14 +40308,13 @@ Width: 1990
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 1682 -323 2
 Refer: 190 58579 S 1 0 0 1 1567 -53 2
 Refer: 190 58579 S 1 0 0 1 1457 221 2
 Refer: 235 58629 N 1 0 0 1 498 203 2
 Refer: 366 58773 N 1 0 0 1 6 21 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1743 -234 m 0,0,1
@@ -40380,14 +40386,13 @@ Width: 2147
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 1635 -121 2
 Refer: 366 58773 N 1 0 0 1 1553 106 2
 Refer: 366 58773 N 1 0 0 1 1728 -333 2
 Refer: 234 58628 N 1 0 0 1 474 80 2
 Refer: 366 58773 N 1 0 0 1 82 -86 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1535 -300 m 0,0,1
@@ -40458,7 +40463,6 @@ Width: 2490
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 525 58940 S 1 0 0 1 759 306 2
 Refer: 370 58780 N 1 0 0 1 -30 474 2
@@ -40559,12 +40563,11 @@ Width: 1426
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 952 -171 2
 Refer: 190 58579 N 1 0 0 1 911 69 2
 Refer: 235 58629 S 1 0 0 1 -62 55 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 987 -144 m 0,0,1
@@ -40627,11 +40630,10 @@ Width: 1896
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 204 58595 S 1 0 0 1 1442 356 2
 Refer: 243 58637 N 1 0 0 1 -68 104 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1211 84 m 0,0,1
@@ -40699,11 +40701,10 @@ Width: 1916
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 249 58643 S 1 0 0 1 118 248 2
 Refer: 495 58912 N 1 0 0 1 -4 272 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1089 672 m 0,0,1
@@ -40746,7 +40747,6 @@ Width: 979
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 359 58764 N 1 0 0 1 -18 17 2
 Refer: 190 58579 S 1 0 0 1 475 -251 2
@@ -40799,7 +40799,6 @@ Width: 1028
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 560 -468 2
 Refer: 190 58579 N 1 0 0 1 505 -227 2
@@ -40857,7 +40856,6 @@ Width: 1164
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 359 58764 N 1 0 0 1 112 9 2
 Refer: 384 58795 S 0.996195 -0.0871557 0.0871557 0.996195 530 -115 2
@@ -40930,7 +40928,6 @@ Width: 1259
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1005 566 m 0
@@ -41048,12 +41045,11 @@ Width: 1784
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 1324 65 2
 Refer: 366 58773 S 1 0 0 1 1265 254 2
 Refer: 342 58746 N 1 0 0 1 -5 -37 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1327 74 m 0,0,1
@@ -41104,7 +41100,6 @@ Width: 938
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 505 -336 2
 Refer: 366 58773 S 1 0 0 1 465 -152 2
@@ -41158,7 +41153,7 @@ LayerCount: 3
 Fore
 Refer: 527 58942 S 1 0 0 1 606 16 2
 Refer: 428 58848 N 1 0 0 1 11 -68 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 403.322 -159.075 m 0,0,1
@@ -41229,7 +41224,6 @@ Width: 984
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 614 -391 2
 Refer: 190 58579 N 1 0 0 1 509 -151 2
@@ -41276,12 +41270,11 @@ Width: 1225
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 788 -145 2
 Refer: 366 58773 N 1 0 0 1 764 105 2
 Refer: 219 58611 S 1 0 0 1 12 53 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 695.903 -148.408 m 0,0,1
@@ -41332,12 +41325,11 @@ Width: 1508
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 N 1 0 0 1 845 -139 2
 Refer: 190 58579 N 1 0 0 1 870 6 2
 Refer: 235 58629 N 1 0 0 1 -51 42 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 988.438 -114.066 m 1,0,1
@@ -41404,11 +41396,10 @@ Width: 1481
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 204 58595 S 1 0 0 1 1134 32 2
 Refer: 235 58629 N 1 0 0 1 -49 23 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1224.26 -369.899 m 0,0,1
@@ -41475,13 +41466,12 @@ Width: 1410
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 1013 -368 2
 Refer: 366 58773 N 1 0 0 1 1003 -158 2
 Refer: 366 58773 N 1 0 0 1 953 37 2
 Refer: 234 58628 S 1 0 0 1 -61 58 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 909.049 -353.724 m 0,0,1
@@ -41636,7 +41626,7 @@ Refer: 190 58579 S 1 0 0 1 -58 -927 2
 Refer: 190 58579 S 1 0 0 1 -158 -625 2
 Refer: 85 58467 S 1 0 0 1 -356 -265 2
 Refer: 190 58579 S 1 0 0 1 -322 -41 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 542.275 -773.554 m 0,0,1
@@ -41684,7 +41674,7 @@ LayerCount: 3
 Fore
 Refer: 366 58773 S 0.992546 0.121869 -0.121869 0.992546 -204 -25 2
 Refer: 384 58795 S 1 0 0 1 -244 -180 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 81.6445 -141.441 m 0,0,1
@@ -41783,7 +41773,7 @@ LayerCount: 3
 Fore
 Refer: 530 58945 S 1 0 0 1 956 208 2
 Refer: 139 58521 N 1 0 0 1 155 240 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1447 -456 m 0,0,1
@@ -41843,7 +41833,7 @@ Fore
 Refer: 366 58773 S 1 0 0 1 32 -638 2
 Refer: 190 58579 S 1 0 0 1 -123 -391 2
 Refer: 85 58467 S 1 0 0 1 -397 48 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 667 -456 m 0,0,1
@@ -41889,7 +41879,7 @@ LayerCount: 3
 Fore
 Refer: 449 58870 S 1 0 0 1 1300 702 2
 Refer: 258 58652 N 1 0 0 1 26 20 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1515 -86 m 0,0,1
@@ -41995,7 +41985,7 @@ LayerCount: 3
 Fore
 Refer: 412 58824 N 1 0 0 1 604 89 2
 Refer: 139 58521 N 1 0 0 1 10 45 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 545 22 m 0,0,1
@@ -42081,7 +42071,7 @@ Fore
 Refer: 190 58579 S 1 0 0 1 -269 -14 2
 Refer: 190 58579 S 1 0 0 1 -176 -278 2
 Refer: 320 58723 S 1 0 0 1 -80 -542 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 127 -398 m 0,0,1
@@ -42344,7 +42334,7 @@ SplineSet
  612 326 626 371 602 438 c 0
 EndSplineSet
 Refer: 200 58589 N 1 0 0 1 1442 196 2
-Validated: 98337
+Validated: 32801
 Layer: 2
 SplineSet
 1646.14 -57.9238 m 0,0,1
@@ -42494,11 +42484,10 @@ Width: 1461
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 541 58953 S 1 0 0 1 882 356 2
 Refer: 153 58539 N 1 0 0 1 -15 47 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 943 -28 m 0,0,1
@@ -42588,7 +42577,6 @@ Width: 1780
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 333 7 m 20
@@ -42783,7 +42771,6 @@ Width: 1340
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 387 199 m 16
@@ -42922,7 +42909,6 @@ Width: 1068
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 S 0.992546 -0.121869 0.121869 0.992546 417 16 2
 Refer: 359 58764 N 1 0 0 1 29 138 2
@@ -43129,11 +43115,10 @@ Width: 1414
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 449 58870 N 1 0 0 1 796 198 2
 Refer: 139 58521 N 1 0 0 1 5 171 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1221 -286 m 0,0,1
@@ -43195,7 +43180,7 @@ LayerCount: 3
 Fore
 Refer: 194 58583 N 1 0 0 1 806 296 2
 Refer: 139 58521 N 1 0 0 1 2 186 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1367 -378 m 1,0,1
@@ -43246,7 +43231,6 @@ Width: 1176
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 723 -108 2
 Refer: 366 58773 N 1 0 0 1 710 137 2
@@ -43308,13 +43292,12 @@ Width: 1303
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 S 1 0 0 1 878 -486 2
 Refer: 190 58579 N 1 0 0 1 768 -198 2
 Refer: 384 58795 N 1 0 0 1 548 207 2
 Refer: 153 58539 N 1 0 0 1 -59 59 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 885 -394 m 0,0,1
@@ -43377,12 +43360,11 @@ Width: 1540
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 880 -105 2
 Refer: 190 58579 N 1 0 0 1 767 77 2
 Refer: 172 58559 N 1 0 0 1 88 84 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 987 -126 m 0,0,1
@@ -43434,7 +43416,7 @@ Refer: 361 58766 N 1 0 0 1 17 41 2
 Refer: 190 58579 N 1 0 0 1 884 76 2
 Refer: 190 58579 N 1 0 0 1 1029 -159 2
 Refer: 190 58579 N 1 0 0 1 1174 -395 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1413 -378 m 0,0,1
@@ -43494,12 +43476,11 @@ Width: 1526
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 1053 -283 2
 Refer: 190 58579 N 1 0 0 1 898 -38 2
 Refer: 219 58611 S 1 0 0 1 137 46 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1239 -226 m 0,0,1
@@ -43554,7 +43535,7 @@ LayerCount: 3
 Fore
 Refer: 554 58966 N 1 0 0 1 454 168 2
 Refer: 366 58773 N 1 0 0 1 66 48 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1772 256 m 0,0,1
@@ -43625,12 +43606,11 @@ Width: 1503
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 190 58579 N 1 0 0 1 1042 -153 2
 Refer: 190 58579 N 1 0 0 1 897 46 2
 Refer: 234 58628 N 1 0 0 1 -68 116 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1302.94 -72.3398 m 0,0,1
@@ -43694,11 +43674,10 @@ Width: 1972
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 412 58824 N 1 0 0 1 1138 786 2
 Refer: 142 58525 S 1 0 0 1 7 43 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1099 758 m 5,0,1
@@ -43741,11 +43720,10 @@ Width: 1036
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 396 58807 S 1 0 0 1 556 -176 2
 Refer: 32 58402 N 1 0 0 1 33 30 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 583 -934 m 0,0,1
@@ -43805,12 +43783,11 @@ Width: 2274
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 561 58973 S 1 0 0 1 1640 232 2
 Refer: 220 58612 N 1 0 0 1 611 180 2
 Refer: 366 58773 N 1 0 0 1 122 -12 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1496 -560 m 0,0,1
@@ -43898,11 +43875,10 @@ Width: 2906
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 562 58974 S 1 0 0 1 653 134 2
 Refer: 366 58773 N 1 0 0 1 127 5 2
-Validated: 98309
+Validated: 32773
 Layer: 2
 SplineSet
 2304 -82 m 0,0,1
@@ -43977,13 +43953,12 @@ Width: 2708
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 622 -1 N 0.984808 -0.173648 0.173648 0.984808 476 348 2
 Refer: 366 58773 N 1 0 0 1 108 9 2
 Refer: 366 58773 N 1 0 0 1 461 241 2
 Refer: 412 58824 N 1 0 0 1 1439 754 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1736 946 m 1,0,1
@@ -44040,7 +44015,7 @@ Refer: 384 58795 N 1 0 0 1 886 327 2
 Refer: 190 58579 N 1 0 0 1 1045 -155 2
 Refer: 366 58773 N 1 0 0 1 996 -347 2
 Refer: 366 58773 N 1 0 0 1 985 -561 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 899.268 -603.876 m 0,0,1
@@ -44126,7 +44101,7 @@ Refer: 366 58773 S 1 0 0 1 -308 -441 2
 Refer: 366 58773 S 1 0 0 1 -310 -639 2
 Refer: 190 58579 S 1 0 0 1 -269 -275 2
 Refer: 384 58795 S 1 0 0 1 -414 70 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 27.7012 -824.235 m 0,0,1
@@ -44174,7 +44149,7 @@ LayerCount: 3
 Fore
 Refer: 194 58583 S 1 0 0 1 1258 432 2
 Refer: 464 58615 N 1 0 0 1 28 16 2
-Validated: 98309
+Validated: 32773
 Layer: 2
 SplineSet
 1616.21 -226.363 m 0,0,1
@@ -44242,12 +44217,11 @@ Width: 2153
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 622 -1 N 0.984808 -0.173648 0.173648 0.984808 249 87 2
 Refer: 366 58773 N 1 0 0 1 246 -6 2
 Refer: 412 58824 N 1 0 0 1 1197 489 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1177.5 669.383 m 1,0,1
@@ -44302,7 +44276,6 @@ Width: 1011
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 621 -1 S 1 0 0 1 46 52 2
 Refer: 366 58773 S 1 0 0 1 422 -8 2
@@ -44405,7 +44378,6 @@ Width: 1996
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 568 58980 S 1 0 0 1 456 33 2
 Refer: 366 58773 N 1 0 0 1 68 -6 2
@@ -44667,11 +44639,10 @@ Width: 1493
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 570 58982 S 1 0 0 1 48 36 2
 Refer: 130 58512 N 1 0 0 1 351 963 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 708 942 m 0,0,1
@@ -44768,7 +44739,7 @@ LayerCount: 3
 Fore
 Refer: 26 58395 N 1 0 0 1 -1 9 2
 Refer: 190 58579 S 1 0 0 1 1096 -171 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1218 -132 m 0,0,1
@@ -44842,7 +44813,6 @@ Width: 1427
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 152 58538 N 1 0 0 1 39 67 2
 Refer: 366 58773 S 1 0 0 1 767 127 2
@@ -44905,11 +44875,10 @@ Width: 1199
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 482 58899 S 1 0 0 1 816 88 2
 Refer: 412 58824 N 1 0 0 1 203 97 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 577 -409 m 0,0,1
@@ -44991,13 +44960,12 @@ Width: 2125
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 576 58988 S 1 0 0 1 1638 990 2
 Refer: 366 58773 N 1 0 0 1 51 6 2
 Refer: 366 58773 N 1 0 0 1 267 260 2
 Refer: 152 58538 N 1 0 0 1 593 607 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1456 -116 m 0,0,1
@@ -45117,7 +45085,6 @@ Width: 2107
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 S 1 0 0 1 180 6 2
 Refer: 366 58773 S 1 0 0 1 396 260 2
@@ -45192,7 +45159,7 @@ LayerCount: 3
 Fore
 Refer: 576 58988 S 1 0 0 1 1112 482 2
 Refer: 152 58538 N 1 0 0 1 11 71 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 790.666 -697.541 m 0,0,1
@@ -45361,12 +45328,11 @@ Width: 2236
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 412 58824 S 1 0 0 1 1320 902 2
 Refer: 622 -1 N 0.939693 -0.34202 0.34202 0.939693 344 582 2
 Refer: 428 58848 N 1 0 0 1 -35 -93 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1327 953 m 0,0,1
@@ -45429,7 +45395,6 @@ Width: 1309
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 320 58723 N 1 0 0 1 808 632 2
 Refer: 317 58720 N 1 0 0 1 460 650 2
@@ -45485,7 +45450,6 @@ Width: 1853
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 660 379 m 0
@@ -45695,7 +45659,6 @@ Width: 1854
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1122 764 m 24
@@ -45916,7 +45879,6 @@ Width: 1230
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 428 58848 S 1 0 0 1 14 60 2
 Refer: 190 58579 N 1 0 0 1 478 172 2
@@ -45970,7 +45932,6 @@ Width: 1867
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 622 -1 N 0.984808 -0.173648 0.173648 0.984808 -36 126 2
 Refer: 190 58579 N 1 0 0 1 34 16 2
@@ -46050,7 +46011,6 @@ Width: 1164
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 584 58996 S 1 0 0 1 838 391 2
 Refer: 428 58848 N 1 0 0 1 148 64 2
@@ -46179,7 +46139,6 @@ Width: 1020
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 593 -29 m 24
@@ -46322,7 +46281,6 @@ Width: 1549
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 553 153 m 24
@@ -46509,11 +46467,10 @@ Width: 1626
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 589 59001 N 1 0 0 1 772 -4 2
 Refer: 4 58371 S 1 0 0 1 211 -15 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 982 -694 m 0,0,1
@@ -46734,11 +46691,10 @@ Width: 2275
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 591 59003 S 1 0 0 1 788 672 2
 Refer: 370 58780 N 1 0 0 1 -54 609 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1572 -128 m 0,0,1
@@ -46865,7 +46821,7 @@ LayerCount: 3
 Fore
 Refer: 412 58824 N 1.05906 0 0 1.05429 158 193 2
 Refer: 592 59004 S 1 0 0 1 849 214 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 676.373 -860 m 0,0,1
@@ -46972,7 +46928,7 @@ Refer: 384 58795 S 1 0 0 1 -365 -169 2
 Refer: 384 58795 S 1 0 0 1 -328 -416 2
 Refer: 384 58795 S 1 0 0 1 -280 -670 2
 Refer: 384 58795 S 1 0 0 1 -235 -927 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 253.822 -987.634 m 0,0,1
@@ -47064,11 +47020,10 @@ Width: 1452
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 122 58504 N 1 0 0 1 386 -418 2
 Refer: 594 59006 N 1 0 0 1 0 0 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 502 -290 m 0,0,1
@@ -47371,11 +47326,10 @@ Width: 1804
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 105 58487 S 1 0 0 1 618 -289 2
 Refer: 598 59010 N 1 0 0 1 0 0 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 672.475585938 64.79296875 m 0,0,1
@@ -47488,7 +47442,6 @@ Width: 1811
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 586 488 m 4
@@ -47693,7 +47646,6 @@ Width: 1545
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1337 390 m 0
@@ -47852,14 +47804,13 @@ Encoding: 59012 59012 600
 Width: 1886
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 67 159 2
 Refer: 235 58629 N 1 0 0 1 441 353 2
 Refer: 366 58773 N 1 0 0 1 1403 377 2
 Refer: 366 58773 N 1 0 0 1 1476 169 2
 Refer: 190 58579 S 1 0 0 1 1535 -173 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 549.701171875 318.532226562 m 128,-1,1
@@ -48004,7 +47955,6 @@ Width: 1640
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 656 447 m 12
@@ -48199,7 +48149,6 @@ Width: 1127
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 679 371 m 24
@@ -48345,7 +48294,6 @@ Width: 1410
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1280 101 m 4
@@ -48551,7 +48499,6 @@ Width: 1505
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 493 112 m 24
@@ -48703,7 +48650,6 @@ Width: 1850
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1461 328 m 0
@@ -48895,7 +48841,7 @@ LayerCount: 3
 Fore
 Refer: 496 58913 S 1 0 0 1 1474 113 2
 Refer: 349 58753 N 1 0 0 1 0 0 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 87 96 m 0,0,1
@@ -48983,7 +48929,6 @@ Width: 922
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 621 -1 N 1 0 0 1 57 199 2
 Refer: 190 58579 S 1 0 0 1 464 74 2
@@ -49060,7 +49005,6 @@ Encoding: 59020 59020 608
 Width: 1016
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 550 -424 2
 Refer: 366 58773 S 1 0 0 1 528 -174 2
@@ -49130,13 +49074,12 @@ Encoding: 59021 59021 609
 Width: 2198
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 1609 -121 2
 Refer: 190 58579 N 1 0 0 1 1478 84 2
 Refer: 235 58629 S 1 0 0 1 457 95 2
 Refer: 366 58773 N 1 0 0 1 -44 -28 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1397 -50 m 1,0,1
@@ -49208,11 +49151,10 @@ Encoding: 59022 59022 610
 Width: 1330
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 375 58786 S 1 0 0 1 1015 55 2
 Refer: 219 58611 N 1 0 0 1 48 2 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 909.049 -353.724 m 0,0,1
@@ -49275,12 +49217,11 @@ Encoding: 59023 59023 611
 Width: 1954
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 375 58786 S 1 0 0 1 1601 155 2
 Refer: 219 58611 N 1 0 0 1 588 92 2
 Refer: 366 58773 N 1 0 0 1 93 3 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1535 -300 m 0,0,1
@@ -49350,14 +49291,13 @@ Encoding: 59024 59024 612
 Width: 2030
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 1583 10 2
 Refer: 190 58579 N 1 0 0 1 1421 140 2
 Refer: 190 58579 N 1 0 0 1 1244 315 2
 Refer: 219 58611 N 1 0 0 1 471 307 2
 Refer: 366 58773 N 1 0 0 1 62 63 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1772 256 m 0,0,1
@@ -49427,13 +49367,12 @@ Encoding: 59025 59025 613
 Width: 1688
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 1163 -210 2
 Refer: 190 58579 N 1 0 0 1 1001 -80 2
 Refer: 190 58579 N 1 0 0 1 824 95 2
 Refer: 219 58611 N 1 0 0 1 51 87 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1239 -226 m 0,0,1
@@ -49484,12 +49423,11 @@ Encoding: 59026 59026 614
 Width: 1540
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 S 1 0 0 1 862 -47 2
 Refer: 190 58579 N 1 0 0 1 871 130 2
 Refer: 172 58559 N 1 0 0 1 167 87 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 987 -126 m 0,0,1
@@ -49535,12 +49473,11 @@ Encoding: 59027 59027 615
 Width: 2039
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 623 -1 N 0.939693 -0.34202 0.34202 0.939693 314 -188 2
 Refer: 412 58824 N 1 0 0 1 -75 -749 2
 Refer: 428 58848 N 1 0 0 1 1140 -5 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1426 1082 m 0,0,1
@@ -49576,12 +49513,11 @@ Encoding: 59028 59028 616
 Width: 1795
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 623 -1 N 0.939693 -0.34202 0.34202 0.939693 37 226 2
 Refer: 366 58773 N 1 0 0 1 165 22 2
 Refer: 412 58824 N 1 0 0 1 894 558 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 1177.5 669.383 m 1,0,1
@@ -49624,11 +49560,10 @@ Encoding: 59029 59029 617
 Width: 1728
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 371 58781 N 1 0 0 1 1414 242 2
 Refer: 343 58747 N 1 0 0 1 -60 -40 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 95 140 m 0,0,1
@@ -49672,13 +49607,12 @@ Encoding: 59030 59030 618
 Width: 1118
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 N 1 0 0 1 459 -235 2
 Refer: 384 58795 N 1 0 0 1 379 30 2
 Refer: 190 58579 S 1 0 0 1 317 274 2
 Refer: 190 58579 N 1 0 0 1 56 -23 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 549 -368 m 0,0,1
@@ -49721,7 +49655,6 @@ Width: 1934
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 1685 411 m 0
@@ -49941,7 +49874,6 @@ Width: 1412
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 SplineSet
 526 78 m 24
@@ -50236,11 +50168,10 @@ Encoding: 59033 59033 624
 Width: 1917
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 370 58780 N 1 0 0 1 -36 66 2
 Refer: 234 58628 N 1 0 0 1 633 20 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 371.5234375 -226 m 0,0,1
@@ -50323,12 +50254,11 @@ Encoding: 59034 59034 625
 Width: 2361
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 371 58781 S 1 0 0 1 1948 116 2
 Refer: 370 58780 N 1 0 0 1 58 126 2
 Refer: 235 58629 N 1 0 0 1 725 40 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 371.5234375 -226 m 0,0,1
@@ -50406,11 +50336,10 @@ Encoding: 59035 59035 626
 Width: 2035
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 370 58780 N 1 0 0 1 58 126 2
 Refer: 235 58629 N 1 0 0 1 725 40 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 371.5234375 -226 m 0,0,1
@@ -50519,11 +50448,10 @@ Encoding: 59036 59036 627
 Width: 2131
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 232 58625 N 1 0 0 1 699 -21 2
 Refer: 370 58780 N 1 0 0 1 -44 33 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 371.5234375 -226 m 0,0,1
@@ -50599,12 +50527,11 @@ Encoding: 59037 59037 628
 Width: 1499
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 172 58559 N 1 0 0 1 540 -134 2
 Refer: 190 58579 N 1 0 0 1 232 -379 2
 Refer: 190 58579 N 1 0 0 1 12 -534 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 218.452148438 -272 m 0,0,1
@@ -50674,12 +50601,11 @@ Encoding: 59038 59038 629
 Width: 978
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 35 58405 N 1 0 0 1 0 0 2
 Refer: 122 58504 N 1 0 0 1 187 688 2
 Refer: 94 58476 N 1 0 0 1 686 475 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 -27 25 m 0,0,1
@@ -50718,11 +50644,10 @@ Width: 2140
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 370 58780 N 1 0 0 1 -44 118 2
 Refer: 236 58630 N 1 0 0 1 614 2 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 371.5234375 -226 m 0,0,1
@@ -50802,11 +50727,10 @@ Width: 2028
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 227 58620 N 1 0 0 1 736 -20 2
 Refer: 370 58780 N 1 0 0 1 -44 118 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 371.5234375 -226 m 0,0,1
@@ -50873,7 +50797,6 @@ Encoding: 59041 59041 632
 Width: 1807
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 370 58780 S 1 0 0 1 24 -78 2
 Refer: 48 58423 N 1 0 0 1 682 -164 2
@@ -50948,11 +50871,10 @@ Width: 1232
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 200 58589 S 1 0 0 1 1072 24 2
 Refer: 4 58371 N 1 0 0 1 36 -60 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 302 14 m 0,0,1
@@ -51025,11 +50947,10 @@ Width: 2293
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 369 58779 N 1 0 0 1 -60 -10 2
 Refer: 248 58642 N 1 0 0 1 456 -106 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 94 -183 m 0,0,1
@@ -51103,12 +51024,11 @@ Encoding: 59044 59044 635
 Width: 956
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 35 58405 N 1 0 0 1 0 0 2
 Refer: 109 58491 S 1 0 0 1 186 789 2
 Refer: 94 58476 N 1 0 0 1 638 799 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 -27 25 m 0,0,1
@@ -51146,11 +51066,10 @@ Encoding: 59045 59045 636
 Width: 2236
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 370 58780 N 1 0 0 1 -38 48 2
 Refer: 452 58873 N 1 0 0 1 654 -56 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 371.5234375 -226 m 0,0,1
@@ -51228,11 +51147,10 @@ Encoding: 59046 59046 637
 Width: 1089
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 147 58531 N 1 0 0 1 -48 18 2
 Refer: 94 58476 N 1 0 0 1 732 753 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 851 -88 m 0,0,1
@@ -51288,11 +51206,10 @@ Width: 1332
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 199 58588 N 1 0 0 1 24 75 2
 Refer: 321 58724 N 1 0 0 1 537 -21 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 218.452148438 -272 m 0,0,1
@@ -51355,11 +51272,10 @@ Encoding: 59048 59048 639
 Width: 1965
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 366 58773 N 1 0 0 1 84 -198 2
 Refer: 224 58617 N 1 0 0 1 588 -68 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 94 -183 m 0,0,1
@@ -51415,11 +51331,10 @@ Width: 1405
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 58 58439 N 1 0 0 1 390 90 2
 Refer: 199 58588 N 1 0 0 1 87 123 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 218.452148438 -272 m 0,0,1
@@ -51479,11 +51394,10 @@ Width: 1817
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 369 58779 N 1 0 0 1 -14 -2 2
 Refer: 221 58613 N 1 0 0 1 588 -40 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 94 -183 m 0,0,1
@@ -51543,13 +51457,12 @@ Encoding: 59051 59051 642
 Width: 1134
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 384 58795 N 1 0 0 1 392 -91 2
 Refer: 190 58579 N 1 0 0 1 433 99 2
 Refer: 412 58824 N 1 0 0 1 136 172 2
 Refer: 94 58476 N 1 0 0 1 803 888 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 663 -80 m 0,0,1
@@ -51592,11 +51505,10 @@ Width: 1520
 VWidth: 0
 Flags: HW
 LayerCount: 3
-Back
 Fore
 Refer: 105 58487 S 1 0 0 1 680 -295 2
 Refer: 599 59011 N 1 0 0 1 0 0 2
-Validated: 98305
+Validated: 32769
 Layer: 2
 SplineSet
 817 -166 m 0,0,1
@@ -51670,7 +51582,7 @@ LayerCount: 3
 Fore
 Refer: 375 58786 N 1 0 0 1 1282 266 2
 Refer: 235 58629 N 1 0 0 1 7 150 2
-Validated: 98305
+Validated: 32769
 EndChar
 
 StartChar: qiEvssut2
