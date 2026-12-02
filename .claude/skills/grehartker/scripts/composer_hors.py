@@ -99,11 +99,13 @@ def cen(e):
     return (e[1] + e[3]) / 2, (e[2] + e[4]) / 2
 
 
-def mesurer(f, dec):
+def mesurer(f, dec, cho):
+    """Écarts relevés sur les composés placés d'après leur exemplaire choisi (autrefois repérés à
+    leur couleur bleue, que marteo a passée en vert après révision, 2 décembre 2026)."""
     box = boxes(f)
     m = {k: collections.defaultdict(list) for k in ("first", "step", "pre", "prestep")}
     for g in f.glyphs():
-        if g.color != COMPOSE_HARTKER or not g.references or g.glyphname not in dec:
+        if g.glyphname not in cho or not g.references or g.glyphname not in dec:
             continue
         el = elements(f, g, parts_of(dec[g.glyphname]), box)
         if not el:
@@ -279,7 +281,7 @@ def main():
                 and not f[n].references and r["statut"] not in ("base", "ligature")
                 and "+" in r["decomposition"] and n not in SAUF
                 and not ligature(n)]
-    m = mesurer(f, dec)
+    m = mesurer(f, dec, cho)
     box = boxes(f)
     tg = f["tg"]
     el = elements(f, tg, ["pu", "pu", "pu"], box) if tg.references else None

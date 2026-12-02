@@ -5,7 +5,9 @@ Usage (avec le Python de FontForge) :
 
 Bloquant (ERREUR) :
 - paramètres de police différents (em, ascent/descent, métriques OS/2 et hhea) ;
-- glyphe de gregall absent, ou encodage différent ;
+- glyphe documenté dans GregorioNabcRef absent : la table de la doc réunit gregall et gresgmodern
+  (zone U+E400–U+EFFF), hors alias de gregoriotex-nabc.lua (gregallaliases) ; les points de
+  code ne sont pas contrôlés : gregoriotex retrouve les glyphes par leur nom ;
 - chasse (advance width) réduite, élargie de plus de 20 %, ou élargie sur un glyphe qui
   n'est pas détouré (rouge) ; l'élargissement est réservé aux contours qui dépassent de la
   chasse plus que gregall (S/caler.py) ;
@@ -25,6 +27,9 @@ Signalé (ATTENTION), seulement pour les glyphes refaits (couleur verte), hors `
 Pour information : liste des chasses élargies.
 """
 import csv
+import glob
+import os
+import re
 import sys
 
 import fontforge
@@ -32,6 +37,8 @@ import fontforge
 from commun import fore_bbox, parse
 
 DONE, WIP, TODO = 0x80FF80, 0xFFFF80, 0xFF8080
+GRESGMODERN = ["/usr/share/texlive/texmf-dist/fonts/source/gregoriotex/gresgmodern.sfd",
+               "/usr/local/texlive/*/texmf-dist/fonts/source/gregoriotex/gresgmodern.sfd"]
 PARAMS = ["em", "ascent", "descent", "os2_typoascent", "os2_typodescent", "os2_typolinegap",
           "os2_winascent", "os2_windescent", "hhea_ascent", "hhea_descent", "hhea_linegap",
           "os2_use_typo_metrics", "italicangle"]
@@ -56,14 +63,17 @@ def main(ref_path, new_path, usage_path=None, report_path=None):
                 usage[r["glyphname"]] = int(r["uses"])
 
     new_names = {g.glyphname for g in new.glyphs()}
+    absents = manquants_gresgmodern(ref_path, new_names)
+    if absents is None:
+        warnings.append("gresgmodern.sfd introuvable : glyphes hors gregall de GregorioNabcRef non contrôlés")
+    for n in absents or []:
+        errors.append("glyphe manquant (gresgmodern, documenté dans GregorioNabcRef) : %s" % n)
     for g in ref.glyphs():
         n = g.glyphname
         if n not in new_names:
             errors.append("glyphe manquant : %s" % n)
             continue
         h = new[n]
-        if h.encoding != g.encoding:
-            errors.append("%s : encodage %d au lieu de %d" % (n, h.encoding, g.encoding))
         status = {DONE: "fait", WIP: "en cours"}.get(h.color, "à faire")
         if h.width < g.width or h.width > g.width * (1 + MAX_WIDEN):
             errors.append("%s : chasse %d hors de [%d, %d]" % (n, h.width, g.width, g.width * (1 + MAX_WIDEN)))
@@ -123,6 +133,25 @@ def main(ref_path, new_path, usage_path=None, report_path=None):
             w.writeheader()
             w.writerows(sorted(rows, key=lambda r: -r["usages_NR"]))
     return 1 if errors else 0
+
+
+def manquants_gresgmodern(ref_path, new_names):
+    """Glyphes de gresgmodern documentés dans GregorioNabcRef (hors gregall et hors alias) absents."""
+    sfd = next((p for pat in GRESGMODERN for p in glob.glob(pat)), None)
+    if sfd is None:
+        return None
+    lua = os.path.join(os.path.dirname(os.path.abspath(ref_path)), "gregoriotex-nabc.lua")
+    aliases = set()
+    if os.path.exists(lua):
+        with open(lua, encoding="utf-8") as fh:
+            m = re.search(r"gregallaliases\s*=\s*\{(.*?)\n\}", fh.read(), re.S)
+        if m:
+            aliases = set(re.findall(r'\["([^"]+)"\]\s*=', m.group(1)))
+    f = fontforge.open(sfd)
+    names = {g.glyphname for g in f.glyphs() if 0xE400 <= g.unicode < 0xF000}
+    f.close()
+    nabc = lambda n: n.replace("B", ">").replace("N", "-").replace("E", "!").replace("T", "~")
+    return sorted(n for n in names - new_names if nabc(n) not in aliases)
 
 
 if __name__ == "__main__":

@@ -23,7 +23,7 @@ CHAR = re.compile(r"^StartChar: (\S+)\r?\nEncoding: (-?\d+) (-?\d+) .*?^EndChar"
 SRC = re.compile(r"Hartker (csg-\d+) p\. (\d+), boite (\d+),(\d+),(\d+),(\d+)")
 ROW = re.compile(r"^\\texttt\{([^}]*)\} & \\hneume\{([^}]*)\} & (.*?)\\\\\s*$")
 SG = re.compile(r"^SG(\d+) p\. (\d+)")
-SANS_FOND = ("Composed synthetically", "Carried over from gregall", "Manual ligature", "Original design")
+SANS_FOND = ("Composed synthetically", "Carried over from gregall", "Manual ligature", "Original design", "Not yet drawn")
 NUM = ["x", "y", "w", "h", "gauche", "haut", "echelle"]
 
 

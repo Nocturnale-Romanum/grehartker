@@ -564,3 +564,30 @@ ts	ts	tslsx6	st + st + st + lsx@6	glyphe nu + lettre (26 novembre 2026)
 vi	vi	vilst1	vi + lst@1	glyphe nu + lettre (26 novembre 2026)	
 cl	cl	clEpisu1lst2	clEpi + pu + lst@2	glyphe nu + lettre (26 novembre 2026)	
 sa	sa	saEclS1lsc2	saEclS1 + lsc@2	glyphe nu + lettre (26 novembre 2026)	
+clivis	cl	clNppt1	ta + clN	grammaire du nom, hors gregall (gresgmodern, 2 décembre 2026)	0
+clivis	cl	clSsut1sux1	clS + ta + stB	grammaire du nom, hors gregall (gresgmodern, 2 décembre 2026)	0
+clivis	cl	clSsux1	clS + stB	grammaire du nom, hors gregall (gresgmodern, 2 décembre 2026)	0
+pes	pe	peBppt1	ta + peB	grammaire du nom, hors gregall (gresgmodern, 2 décembre 2026)	0
+pf	pf	pfMsuu1	pfM + taN	grammaire du nom, hors gregall (gresgmodern, 2 décembre 2026)	0
+pp	pp	pp5	pu + pu + pu + pu + pu	grammaire du nom, hors gregall (gresgmodern, 2 décembre 2026)	0
+su	su	sut1su1sux1	ta + pu + stB	grammaire du nom, hors gregall (gresgmodern, 2 décembre 2026)	0
+su	su	sut2sux1	ta + ta + stB	grammaire du nom, hors gregall (gresgmodern, 2 décembre 2026)	0
+virga	vi	viNsu2suw1	viN + pu + pu + gr	grammaire du nom, hors gregall (gresgmodern, 2 décembre 2026)	0
+virga	vi	viNsut1sux1	viN + ta + stB	grammaire du nom, hors gregall (gresgmodern, 2 décembre 2026)	0
+virga	vi	viNsut2sux1	viN + ta + ta + stB	grammaire du nom, hors gregall (gresgmodern, 2 décembre 2026)	0
+virga	vi	visu2sut1	vi + pu + pu + ta	grammaire du nom, hors gregall (gresgmodern, 2 décembre 2026)	0
+virga	vi	visut2sux1	vi + ta + ta + stB	grammaire du nom, hors gregall (gresgmodern, 2 décembre 2026)	0
+po	po	poG1	cl + vi	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
+po	po	poGN1	cl + viN	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
+virga	sc	scM	vi + vi + vi	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
+virga	sc	scN1	viN + viN + viN	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
+to	to	toM2	vi + cl	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
+to	to	toM2N	vi + clN	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
+to	to	toMN	viN + clN	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
+sf	sf	sfB	pu + pu + clB	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
+sf	sf	sfM1	pu + pu + clM	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
+sf	sf	sfG	ta + to	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
+sf	sf	sfG1	pe + cl	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
+sa	sa	saB1	vi + ortilde + viB	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
+pi	pi	piM	orpi + gr	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
+tg	tg	tgS2	pu + ta + pu	marteo (2 décembre 2026), hors gregall (gresgmodern)	0
