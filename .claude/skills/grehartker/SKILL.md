@@ -247,6 +247,7 @@ Ci-dessous, `S` désigne `scripts/`, `K` la racine du skill, `F` le fichier
 | `python -I S/gregall_sources.py [GregorioNabcRef.tex]` | provenance des glyphes de gregall d'après la doc de Gregorio : `reference/gregall_sources.tsv` |
 | `SKILL=<skill> python manage.py shell < S/export_pieces_nr.py` | (dans le site NR, venv activé) page de Hartker de chaque pièce NR : `sources/pieces_nr.tsv` |
 | `texlua S/nabc_occurrences.lua <gregoriotex-nabc.lua> S/gregall_metrics.lua cache/nabc_occurrences.tsv gabc/*_marteo.gabc` | glyphes posés par pièce et syllabe (refait automatiquement s'il manque) |
+| `python -I S/conformite.py <grehartker>` | conformité police / manifeste des fonds (`fonds.tsv`) / doc (`doc/grehartker.tex`) : glyphes manquants ou en trop, codes NABC, sources (lecture seule) |
 | `python -I S/calibrate.py` | recalcule l'échelle d'après `sources/calibration.csv` (fait : 10 u/px) |
 | `ffpython S/dump_metrics.py <police.sfd> <dossier>` | paramètres et métriques par glyphe |
 | `ffpython S/init_grehartker.py GA <nouveau.sfd>` | crée une police de travail depuis gregall (déjà fait) |
