@@ -22,7 +22,7 @@ OS2Version: 4
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1388509729
-ModificationTime: 1796334162
+ModificationTime: 1796334577
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -747,11 +747,11 @@ DisplaySize: -96
 AntiAlias: 1
 FitToEm: 1
 ExtremaBound: 10
-WinInfo: 58634 19 7
+WinInfo: 58995 19 7
 BeginPrivate: 0
 EndPrivate
 TeXData: 1 0 0 346030 173015 115343 717226 1048576 115343 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
-BeginChars: 65539 683
+BeginChars: 65539 684
 
 StartChar: space
 Encoding: 32 32 0
@@ -44188,7 +44188,7 @@ StartChar: qiEvssu1sut2
 Encoding: 58655 58655 562
 Width: 2228
 VWidth: 0
-Flags: HWO
+Flags: HW
 LayerCount: 3
 Fore
 Refer: 194 58830 N 1 0 0 1 1298 266 2
@@ -52139,6 +52139,17 @@ Refer: 366 58880 N 1 0 0 1 505 -51 2
 Refer: 412 58995 N 1 0 0 1 57 27 2
 Comment: "Hors gregall : glyphe de gresgmodern document+AOkA dans GregorioNabcRef ; gabarit gresgmodern dans le calque gregall+AAoA-Compos+AOkA hors Hartker (composer_hors.py, +AOkA-carts typiques), +AOAA v+AOkA-rifier"
 Colour: 80ff80
+EndChar
+
+StartChar: prNsu1
+Encoding: 59081 59081 683
+Width: 1139
+VWidth: 0
+Flags: HWO
+LayerCount: 3
+Fore
+Refer: 200 58841 N 1 0 0 1 984 432 2
+Refer: 436 59075 N 1 0 0 1 8 14 2
 EndChar
 EndChars
 EndSplineFont
