@@ -22,7 +22,7 @@ OS2Version: 4
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1388509729
-ModificationTime: 1797626240
+ModificationTime: 1797634349
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -17161,7 +17161,7 @@ EndChar
 
 StartChar: qiEclB
 Encoding: 58644 58644 216
-Width: 1379
+Width: 1422
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -17331,7 +17331,7 @@ EndChar
 
 StartChar: qiEcl
 Encoding: 58643 58643 217
-Width: 1154
+Width: 1210
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -17453,7 +17453,7 @@ EndChar
 
 StartChar: qiEclN
 Encoding: 58646 58646 218
-Width: 1288
+Width: 1460
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -17614,7 +17614,7 @@ EndChar
 
 StartChar: qi
 Encoding: 58640 58640 219
-Width: 1074
+Width: 1115
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -17723,7 +17723,7 @@ EndChar
 
 StartChar: qiN
 Encoding: 58660 58660 220
-Width: 1149
+Width: 1232
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -17835,7 +17835,7 @@ EndChar
 
 StartChar: qiNsu2
 Encoding: 58666 58666 221
-Width: 1153
+Width: 1252
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -17892,7 +17892,7 @@ EndChar
 
 StartChar: qiB
 Encoding: 58641 58641 222
-Width: 1248
+Width: 1264
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -18084,7 +18084,7 @@ EndChar
 
 StartChar: qiEpo
 Encoding: 58649 58649 224
-Width: 1472
+Width: 1549
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -18223,7 +18223,7 @@ EndChar
 
 StartChar: qlEclB
 Encoding: 58684 58684 225
-Width: 1482
+Width: 1529
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -18629,7 +18629,7 @@ EndChar
 
 StartChar: qlEcl
 Encoding: 58683 58683 227
-Width: 1334
+Width: 1380
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -18769,7 +18769,7 @@ EndChar
 
 StartChar: qlEclM
 Encoding: 58691 58691 228
-Width: 1348
+Width: 1374
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -19245,7 +19245,7 @@ EndChar
 
 StartChar: qlEpf
 Encoding: 58707 58707 230
-Width: 1784
+Width: 1792
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -19502,7 +19502,7 @@ EndChar
 
 StartChar: qlEclN
 Encoding: 58693 58693 232
-Width: 1516
+Width: 1590
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -19682,7 +19682,7 @@ EndChar
 
 StartChar: qlEclEpi
 Encoding: 58689 58689 233
-Width: 1957
+Width: 2009
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -19892,7 +19892,7 @@ EndChar
 
 StartChar: ql
 Encoding: 58680 58680 234
-Width: 1322
+Width: 1410
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -20029,7 +20029,7 @@ EndChar
 
 StartChar: qlN
 Encoding: 58724 58724 235
-Width: 1378
+Width: 1431
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -20208,7 +20208,7 @@ EndChar
 
 StartChar: qlNsu2
 Encoding: 58746 58746 236
-Width: 1694
+Width: 2000
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -20276,7 +20276,7 @@ EndChar
 
 StartChar: qlNsu1sut2
 Encoding: 58741 58741 237
-Width: 1486
+Width: 1528
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -20349,7 +20349,7 @@ EndChar
 
 StartChar: qlNsu1sux1
 Encoding: 58745 58745 238
-Width: 1473
+Width: 1494
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -20786,7 +20786,7 @@ EndChar
 
 StartChar: qlEvs
 Encoding: 58717 58717 243
-Width: 1632
+Width: 1674
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -20934,7 +20934,7 @@ EndChar
 
 StartChar: qlEvssu2
 Encoding: 58721 58721 244
-Width: 1596
+Width: 1629
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -21001,7 +21001,7 @@ EndChar
 
 StartChar: qlEvssut2
 Encoding: 58723 58723 245
-Width: 1695
+Width: 1735
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -21069,7 +21069,7 @@ EndChar
 
 StartChar: qlEpo
 Encoding: 58709 58709 246
-Width: 1755
+Width: 1888
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -21232,7 +21232,7 @@ EndChar
 
 StartChar: qlEpoN1
 Encoding: 58712 58712 247
-Width: 1902
+Width: 2047
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -21419,7 +21419,7 @@ EndChar
 
 StartChar: qlEpoB
 Encoding: 58710 58710 248
-Width: 1896
+Width: 1929
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -23729,7 +23729,7 @@ EndChar
 
 StartChar: qippt1
 Encoding: 58670 58670 284
-Width: 1731
+Width: 1767
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -23772,7 +23772,7 @@ EndChar
 
 StartChar: qiBppt1
 Encoding: 58642 58642 285
-Width: 1719
+Width: 1788
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -23831,7 +23831,7 @@ EndChar
 
 StartChar: qiEvsppt1
 Encoding: 58654 58654 286
-Width: 1831
+Width: 1922
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -23882,7 +23882,7 @@ EndChar
 
 StartChar: qiEvsppt1su2
 Encoding: 58656 58656 287
-Width: 1965
+Width: 1987
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -24092,7 +24092,7 @@ EndChar
 
 StartChar: qlEclBppt1
 Encoding: 58686 58686 290
-Width: 1918
+Width: 1946
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -24230,7 +24230,7 @@ EndChar
 
 StartChar: qlEclppt1
 Encoding: 58705 58705 292
-Width: 1854
+Width: 1922
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -24296,7 +24296,7 @@ EndChar
 
 StartChar: qlEclMppt1
 Encoding: 58692 58692 293
-Width: 1829
+Width: 1870
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -24364,7 +24364,7 @@ EndChar
 
 StartChar: qlEclEclBppt1
 Encoding: 58688 58688 294
-Width: 2511
+Width: 2579
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -24451,7 +24451,7 @@ EndChar
 
 StartChar: qlEclNppt1
 Encoding: 58696 58696 295
-Width: 1843
+Width: 2114
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -24525,7 +24525,7 @@ EndChar
 
 StartChar: qlEclEpippt1
 Encoding: 58690 58690 296
-Width: 2541
+Width: 2636
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -24620,7 +24620,7 @@ EndChar
 
 StartChar: qlppt1
 Encoding: 58753 58753 297
-Width: 1812
+Width: 1890
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -24673,7 +24673,7 @@ EndChar
 
 StartChar: qlNppt1
 Encoding: 58726 58726 298
-Width: 1835
+Width: 1984
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -24808,7 +24808,7 @@ EndChar
 
 StartChar: qlNppt1su1sut2
 Encoding: 58728 58728 300
-Width: 2133
+Width: 2187
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -24888,7 +24888,7 @@ EndChar
 
 StartChar: qlEvsppt1
 Encoding: 58718 58718 301
-Width: 1890
+Width: 2025
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -24950,7 +24950,7 @@ EndChar
 
 StartChar: qlEvsppt1su2
 Encoding: 58719 58719 302
-Width: 2028
+Width: 2052
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -25024,7 +25024,7 @@ EndChar
 
 StartChar: qlNppt1suu2
 Encoding: 58735 58735 303
-Width: 2157
+Width: 2177
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -25243,7 +25243,7 @@ EndChar
 
 StartChar: qlEpoN1ppt1
 Encoding: 58713 58713 306
-Width: 2395
+Width: 2547
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -36137,7 +36137,7 @@ EndChar
 
 StartChar: qiNsut2
 Encoding: 58667 58667 453
-Width: 1314
+Width: 1322
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -36273,7 +36273,7 @@ EndChar
 
 StartChar: qiNsu1sut2
 Encoding: 58664 58664 455
-Width: 1378
+Width: 1454
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -36340,7 +36340,7 @@ EndChar
 
 StartChar: qlEpoTppt1
 Encoding: 58715 58715 456
-Width: 2010
+Width: 2016
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -36405,7 +36405,7 @@ EndChar
 
 StartChar: qlEpoT
 Encoding: 58714 58714 457
-Width: 1593
+Width: 1605
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -37508,7 +37508,7 @@ EndChar
 
 StartChar: qiEvs
 Encoding: 58653 58653 464
-Width: 1256
+Width: 1394
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -40205,7 +40205,7 @@ EndChar
 
 StartChar: qiNsut3
 Encoding: 58668 58668 505
-Width: 1518
+Width: 1550
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -40349,7 +40349,7 @@ EndChar
 
 StartChar: qlNppt1su3
 Encoding: 58732 58732 507
-Width: 1990
+Width: 2002
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -40427,7 +40427,7 @@ EndChar
 
 StartChar: qlppt1sut3
 Encoding: 58755 58755 508
-Width: 2147
+Width: 2177
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -41311,7 +41311,7 @@ EndChar
 
 StartChar: qisut2
 Encoding: 58677 58677 521
-Width: 1225
+Width: 1250
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -41437,7 +41437,7 @@ EndChar
 
 StartChar: qlNsu3
 Encoding: 58747 58747 523
-Width: 1481
+Width: 1501
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -41507,7 +41507,7 @@ EndChar
 
 StartChar: qlsut3
 Encoding: 58760 58760 524
-Width: 1410
+Width: 1459
 VWidth: 0
 Flags: HW
 LayerCount: 3
@@ -50373,7 +50373,7 @@ EndChar
 
 StartChar: qlNppt2
 Encoding: 58736 58736 626
-Width: 2035
+Width: 2102
 Flags: HW
 LayerCount: 3
 Fore
